@@ -3,6 +3,7 @@ import { z } from "zod";
 import type { AppData, JournalEntry, Plant, Settings, Task } from "./types";
 
 const KEY = "seynatura:v1";
+const BACKUP_KEY = "seynatura:v1:backup";
 
 export const DEFAULT_SETTINGS: Settings = {
   displayName: "",
@@ -90,18 +91,43 @@ const listeners = new Set<() => void>();
 
 function load(): AppData {
   if (cache) return cache;
-  try {
-    const txt = window.localStorage.getItem(KEY);
-    cache = txt ? parseBackup(txt) : emptyData();
-  } catch {
-    cache = emptyData();
+  const primary = window.localStorage.getItem(KEY);
+  if (primary) {
+    try {
+      cache = parseBackup(primary);
+      return cache;
+    } catch {
+      // Try the previous known-good snapshot before showing an empty garden.
+    }
   }
+  const backup = window.localStorage.getItem(BACKUP_KEY);
+  if (backup) {
+    try {
+      cache = parseBackup(backup);
+      // Restore the main key when possible; keep the backup untouched.
+      try { window.localStorage.setItem(KEY, backup); } catch { /* read-only recovery */ }
+      return cache;
+    } catch {
+      // Both snapshots are unusable; do not overwrite either automatically.
+    }
+  }
+  cache = emptyData();
   return cache;
 }
 
 export class StorageFullError extends Error {}
 
 function save(next: AppData) {
+  const previous = window.localStorage.getItem(KEY);
+  if (previous) {
+    try {
+      // Keep the last saved garden as a recovery point before replacing it.
+      parseBackup(previous);
+      window.localStorage.setItem(BACKUP_KEY, previous);
+    } catch {
+      // A damaged old snapshot must never replace a usable recovery copy.
+    }
+  }
   try {
     window.localStorage.setItem(KEY, JSON.stringify(next));
   } catch {
@@ -116,7 +142,7 @@ function save(next: AppData) {
 function subscribe(l: () => void) {
   listeners.add(l);
   const onStorage = (e: StorageEvent) => {
-    if (e.key === KEY) {
+    if (e.key === KEY || e.key === BACKUP_KEY) {
       cache = null;
       l();
     }
