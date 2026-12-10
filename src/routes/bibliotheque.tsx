@@ -25,7 +25,7 @@ function Bibliotheque() {
       <PageHeader title="Bibliothèque botanique" subtitle={`${LIBRARY.length} fiches sur ${LIBRARY_CAPACITY} prévues`} />
       <div role="note" className="mb-5 flex gap-3 rounded-xl border border-wood/40 bg-accent/40 p-4 text-sm text-accent-foreground">
         <Info className="mt-0.5 size-4 shrink-0" aria-hidden />
-        <p>Contenu de démonstration : ces fiches ne présentent que des noms. Les conseils d'entretien seront ajoutés uniquement après vérification sur des sources fiables.</p>
+        <p>La bibliothèque comprend des fiches vérifiées avec conseils et sources, ainsi que des entrées de catalogue encore en cours de documentation. Seules les fiches marquées « Vérifiée » présentent des conseils horticoles contrôlés et sourcés.</p>
       </div>
       <input className={`${fieldClass} mb-3`} placeholder="Rechercher (nom commun, nom latin)" aria-label="Rechercher dans la bibliothèque" value={q} onChange={(e) => setQ(e.target.value)} />
       <div role="group" aria-label="Filtrer par catégorie" className="mb-5 flex flex-wrap gap-2">
