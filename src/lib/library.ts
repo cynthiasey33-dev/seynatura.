@@ -1830,12 +1830,75 @@ const entries = [
   }
 ];
 
-export const LIBRARY: LibrarySheet[] = entries.map((entry) => ({
-  ...entry,
-  status: "demo",
-  summary: "Fiche de catalogue : les conseils détaillés seront ajoutés après vérification botanique et horticole sur des sources fiables.",
-  sources: [],
-}));
+const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "sources">> = {
+  "interieur-001-monstera-deliciosa": {
+    summary: "Plante tropicale grimpante au feuillage découpé. Elle apprécie la chaleur, une lumière vive sans soleil direct brûlant et une humidité ambiante régulière.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Laisser le substrat presque sécher en surface, puis arroser abondamment et laisser s'égoutter. Ne pas laisser le pot tremper dans l'eau.",
+      soil: "Substrat pour plantes d'intérieur légèrement acide à neutre, aéré et drainant.",
+      hardiness: "Plante tropicale à cultiver à l'intérieur sous climat tempéré ; éviter le froid et les courants d'air.",
+    },
+    sources: [{ title: "RHS – Swiss cheese plants (Monstera)", url: "https://www.rhs.org.uk/plants/swiss-cheese-plants" }],
+  },
+  "interieur-002-ficus-elastica": {
+    summary: "Arbre tropical persistant cultivé comme plante d'intérieur pour ses grandes feuilles épaisses et brillantes.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Pendant la croissance, arroser modérément. En hiver, réduire les apports et laisser le substrat sécher davantage entre deux arrosages.",
+      soil: "Terreau pour plantes d'intérieur, maintenu frais mais bien drainé.",
+      hardiness: "Plante frileuse à conserver en intérieur ; éviter les températures basses.",
+      pruning: "Taille légère possible pour maîtriser la silhouette ; supprimer les parties mortes ou abîmées.",
+    },
+    sources: [{ title: "RHS – Ficus elastica", url: "https://www.rhs.org.uk/plants/95720/ficus-elastica/details" }],
+  },
+  "agrumes-001-citrus-limon": {
+    summary: "Agrume persistant aux fleurs blanches parfumées et aux fruits jaunes. En pot, il peut être sorti en situation ensoleillée et abritée aux beaux jours, puis protégé du froid.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "En période chaude, arroser régulièrement pour garder le substrat légèrement humide. En hiver, laisser sécher partiellement la surface avant d'arroser ; vider la soucoupe.",
+      soil: "Substrat spécial agrumes ou mélange fertile et très drainant, avec un contenant percé.",
+      hardiness: "Non rustique de façon fiable : rentrer ou protéger avant les nuits froides. La température minimale dépend du type d'agrume.",
+    },
+    sources: [{ title: "RHS – How to grow citrus fruit", url: "https://www.rhs.org.uk/fruit/citrus/grow-your-own" }],
+  },
+  "aromatiques-007-salvia-rosmarinus": {
+    summary: "Arbrisseau méditerranéen persistant et aromatique, adapté aux expositions chaudes et aux sols drainants. Supporte la sécheresse une fois installé.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "En pleine terre, arroser les jeunes plants pendant les périodes sèches de leur première année. Une fois établi, les arrosages sont rarement nécessaires ; en pot, surveiller davantage en période sèche.",
+      soil: "Sol pauvre à modérément fertile, très bien drainé. Éviter les terres durablement humides.",
+      hardiness: "Rustique dans de nombreuses régions tempérées, mais l'humidité hivernale et les fortes gelées peuvent l'endommager.",
+      pruning: "Après floraison, raccourcir légèrement les pousses vertes pour garder une forme compacte. Ne pas rabattre dans le vieux bois.",
+    },
+    sources: [
+      { title: "RHS – How to grow rosemary", url: "https://www.rhs.org.uk/herbs/rosemary/grow-your-own" },
+      { title: "RHS – Salvia rosmarinus", url: "https://www.rhs.org.uk/plants/16099/rosmarinus-officinalis/details" },
+    ],
+  },
+  "rosiers-001-rosa-pierre-de-ronsard": {
+    summary: "Rosier grimpant vigoureux pouvant atteindre environ 2,5 m, aux grandes fleurs très doubles crème nuancé de rose. Floraison répétée pendant l'été et jusqu'à l'automne selon les conditions.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Maintenir le sol frais sans excès, surtout pendant l'installation et les périodes sèches. Arroser au pied plutôt que sur le feuillage.",
+      soil: "Sol fertile, riche en matière organique, frais mais bien drainé. Un emplacement contre un mur chaud lui convient.",
+      hardiness: "Bonne rusticité indiquée par la RHS ; les valeurs de rusticité publiées sont établies selon les conditions britanniques.",
+      pruning: "Rosier grimpant : suivre le groupe de taille 17 de la RHS. Attacher et guider les longues branches sur leur support.",
+    },
+    sources: [{ title: "RHS – Rosa [Pierre de Ronsard]", url: "https://www.rhs.org.uk/plants/282464/rosa-pierre-de-ronsard/details" }],
+  },
+};
+
+export const LIBRARY: LibrarySheet[] = entries.map((entry) => {
+  const verified = verifiedSheets[entry.id];
+  return {
+    ...entry,
+    status: verified ? "verifiee" : "demo",
+    summary: verified?.summary ?? "Fiche de catalogue : les conseils détaillés seront ajoutés après vérification botanique et horticole sur des sources fiables.",
+    ...(verified?.care ? { care: verified.care } : {}),
+    sources: verified?.sources ?? [],
+  };
+});
 
 const norm = (s: string) => s.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
 
