@@ -60,6 +60,8 @@ function Index() {
       <div className="grid gap-6 lg:grid-cols-2">
         <Panel title="À faire">
           {toWater.length > 0 && (
+            <>
+            <p className="mb-3 text-xs text-muted-foreground">Rappel indicatif : vérifiez l’humidité du terreau avant d’arroser, surtout en pot.</p>
             <ul className="mb-4 space-y-2" aria-label="Arrosages à faire">
               {toWater.map(({ plant, days }) => (
                 <li key={plant.id} className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 rounded-lg bg-muted p-3">
@@ -73,6 +75,7 @@ function Index() {
                 </li>
               ))}
             </ul>
+            </>
           )}
           <ul className="space-y-1" aria-label="Tâches">
             {openTasks.map((t) => (
@@ -87,9 +90,9 @@ function Index() {
             ))}
           </ul>
           {hydrated && toWater.length === 0 && openTasks.length === 0 && <Empty>Rien à faire pour l'instant.</Empty>}
-          <form onSubmit={addTask} className="mt-4 grid grid-cols-[minmax(0,1fr)_auto] gap-2 sm:grid-cols-[minmax(0,1fr)_9.5rem_auto]">
-            <input className={fieldClass} value={title} onChange={(e) => setTitle(e.target.value)} placeholder="Nouvelle tâche" aria-label="Nouvelle tâche" />
-            <input type="date" className={`${fieldClass} hidden sm:block`} value={due} onChange={(e) => setDue(e.target.value)} aria-label="Échéance" />
+          <form onSubmit={addTask} className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-[minmax(0,1fr)_9.5rem_auto]">
+            <input className={`${fieldClass} col-span-2 sm:col-span-1`} value={title} onChange={(e) => setTitle(e.target.value)} placeholder="Nouvelle tâche" aria-label="Nouvelle tâche" />
+            <input type="date" className={fieldClass} value={due} onChange={(e) => setDue(e.target.value)} aria-label="Échéance" />
             <Button type="submit" aria-label="Ajouter la tâche"><Plus /></Button>
           </form>
         </Panel>
