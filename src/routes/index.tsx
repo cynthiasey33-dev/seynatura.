@@ -77,12 +77,12 @@ function Index() {
           <ul className="space-y-1" aria-label="Tâches">
             {openTasks.map((t) => (
               <li key={t.id} className="grid grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-3 rounded-lg px-2 py-1.5 hover:bg-muted">
-                <input type="checkbox" className="size-4 accent-primary" checked={t.done} onChange={() => actions.toggleTask(t.id)} aria-label={`Terminer : ${t.title}`} />
+                <input type="checkbox" className="size-4 accent-primary" checked={t.done} onChange={() => safeWrite(() => actions.toggleTask(t.id), (m) => toast.error(m))} aria-label={`Terminer : ${t.title}`} />
                 <span className="min-w-0">
                   <span className="block truncate">{t.title}</span>
                   {t.dueDate && <span className={`text-xs ${t.dueDate < today ? "text-destructive" : "text-muted-foreground"}`}>{fmtDay(t.dueDate)}</span>}
                 </span>
-                <Button size="icon" variant="ghost" className="size-8" onClick={() => actions.deleteTask(t.id)} aria-label={`Supprimer la tâche ${t.title}`}><Trash2 /></Button>
+                <Button size="icon" variant="ghost" className="size-8" onClick={() => safeWrite(() => actions.deleteTask(t.id), (m) => toast.error(m))} aria-label={`Supprimer la tâche ${t.title}`}><Trash2 /></Button>
               </li>
             ))}
           </ul>
