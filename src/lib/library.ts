@@ -1887,6 +1887,59 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     },
     sources: [{ title: "RHS – Rosa [Pierre de Ronsard]", url: "https://www.rhs.org.uk/plants/282464/rosa-pierre-de-ronsard/details" }],
   },
+  "interieur-003-spathiphyllum-wallisii": {
+    summary: "Plante tropicale persistante appréciée pour ses feuilles brillantes et ses inflorescences blanches. Elle préfère une lumière tamisée et un substrat qui reste légèrement humide.",
+    care: {
+      exposure: "mi-ombre",
+      watering: "Pendant la croissance, arroser régulièrement et maintenir le substrat légèrement humide, sans laisser d'eau stagner dans la soucoupe.",
+      soil: "Substrat pour plantes d'intérieur, fertile et bien drainé.",
+      hardiness: "Plante tropicale à garder en intérieur ; ne supporte pas le gel.",
+    },
+    sources: [{ title: "RHS – Spathiphyllum wallisii", url: "https://www.rhs.org.uk/plants/17623/spathiphyllum-wallisii/details" }],
+  },
+  "interieur-008-chlorophytum-comosum": {
+    summary: "Plante d'intérieur robuste au feuillage rubané, souvent panaché, qui produit de longues tiges portant de jeunes plantules faciles à multiplier.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Arroser lorsque la surface du substrat commence à sécher. Arroser régulièrement en croissance, sans laisser le pot détrempé.",
+      soil: "Terreau universel pour plantes d'intérieur, dans un pot percé et bien drainé.",
+      hardiness: "À cultiver à l'intérieur sous climat tempéré ; peut être sorti à la belle saison à l'abri du soleil brûlant.",
+    },
+    sources: [{ title: "RHS – How to grow spider plants", url: "https://www.rhs.org.uk/plants/spider-plants/growing-guide" }],
+  },
+  "aromatiques-001-ocimum-basilicum": {
+    summary: "Plante aromatique annuelle sous climat tempéré, gourmande en chaleur et en lumière. Elle se cultive facilement en pot ou en pleine terre pendant la belle saison.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Garder le substrat régulièrement humide, surtout en pot et par temps chaud. Éviter de mouiller le feuillage et arroser de préférence le matin.",
+      soil: "Terreau fertile et drainant. En pot, choisir un contenant d'au moins 20 cm de profondeur et de largeur avec des trous de drainage.",
+      hardiness: "Très sensible au froid : installer dehors après les dernières gelées et rentrer ou protéger avant les nuits fraîches.",
+      pruning: "Pincer et récolter régulièrement les extrémités des pousses. Supprimer les hampes florales si l'objectif est de prolonger la production de feuilles.",
+    },
+    sources: [{ title: "RHS – How to grow basil", url: "https://www.rhs.org.uk/herbs/basil/grow-your-own" }],
+  },
+  "aromatiques-004-thymus-vulgaris": {
+    summary: "Sous-arbrisseau aromatique méditerranéen persistant, adapté aux emplacements chauds et ensoleillés. Il redoute surtout les sols lourds et durablement humides.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Peu d'arrosages en pleine terre une fois installé. En pot, arroser lorsque le substrat a séché ; éviter les excès d'eau, particulièrement en hiver.",
+      soil: "Sol léger et très drainant. En terre lourde ou humide, préférer une culture en pot ou en bac surélevé avec un substrat additionné de matériau drainant.",
+      hardiness: "Rustique selon les variétés, mais sensible à l'humidité hivernale persistante ; protéger les pots des pluies excessives.",
+      pruning: "Tailler légèrement au printemps ou après la floraison pour conserver une forme compacte. Éviter de couper sévèrement dans le vieux bois.",
+    },
+    sources: [{ title: "RHS – How to grow thyme", url: "https://www.rhs.org.uk/herbs/thyme/grow-your-own" }],
+  },
+  "rosiers-002-rosa-graham-thomas": {
+    summary: "Rosier anglais vigoureux aux fleurs doubles jaune pur, légèrement parfumées, qui se renouvellent de l'été jusqu'à l'automne dans de bonnes conditions.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Arroser au pied pendant l'installation et les périodes sèches, en maintenant le sol frais sans le détremper.",
+      soil: "Sol fertile, frais et bien drainé. La RHS indique une tolérance à plusieurs types de sols, dont l'argile, sous réserve d'un drainage correct.",
+      hardiness: "Rosier de jardin adapté aux conditions tempérées ; éviter les sols gorgés d'eau.",
+      pruning: "Pour un rosier arbustif remontant, tailler en fin d'hiver en supprimant le bois mort et en raccourcissant les tiges selon la forme souhaitée.",
+    },
+    sources: [{ title: "RHS – Rosa 'Graham Thomas' ('Ausmas')", url: "https://www.rhs.org.uk/plants/90507/rosa-graham-thomas-ausmas-s/details" }],
+  },
 };
 
 export const LIBRARY: LibrarySheet[] = entries.map((entry) => {
