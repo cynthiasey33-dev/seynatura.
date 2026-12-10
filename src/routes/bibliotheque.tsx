@@ -46,6 +46,16 @@ function Bibliotheque() {
             <h2 className="text-2xl font-semibold text-primary">{s.commonName}</h2>
             <p className="text-sm italic text-muted-foreground">{s.latinName}</p>
             <p className="text-sm">{s.summary}</p>
+            {s.care && (
+              <div className="mt-1 space-y-2 rounded-xl bg-secondary/60 p-3 text-sm">
+                {s.care.exposure && <p><strong>Exposition :</strong> {s.care.exposure === "plein-soleil" ? "Plein soleil" : s.care.exposure === "mi-ombre" ? "Mi-ombre" : s.care.exposure === "ombre" ? "Ombre" : "Lumière vive indirecte"}</p>}
+                {s.care.watering && <p><strong>Arrosage :</strong> {s.care.watering}</p>}
+                {s.care.soil && <p><strong>Sol / substrat :</strong> {s.care.soil}</p>}
+                {s.care.hardiness && <p><strong>Rusticité :</strong> {s.care.hardiness}</p>}
+                {s.care.pruning && <p><strong>Taille :</strong> {s.care.pruning}</p>}
+              </div>
+            )}
+            {s.sources.length > 0 && <p className="text-xs text-muted-foreground">Source{ s.sources.length > 1 ? "s" : "" } : {s.sources.map((source, i) => <a key={source.url ?? i} href={source.url} target="_blank" rel="noreferrer" className="underline underline-offset-2">{source.title}</a>).reduce((prev, curr) => <>{prev} · {curr}</>)}</p>}
             <Button asChild size="sm" variant="outline" className="mt-auto self-start">
               <Link to="/plantes" search={{ depuis: s.id }}><Plus /> Ajouter à mes plantes</Link>
             </Button>
