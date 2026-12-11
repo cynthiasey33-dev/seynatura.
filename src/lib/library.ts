@@ -2123,7 +2123,7 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
       pruning: "En fin d'hiver, supprimer le bois mort et éclaircir légèrement. Une taille légère permet de conserver un port compact.",
     },
     sources: [{ title: "RHS – Rosa 'Fairy Rose' (The Fairy)", url: "https://www.rhs.org.uk/plants/127388/rosa-fairy-rose/details" }],
-  },,
+  },
 
   "interieur-010-goeppertia-orbifolia": {
     summary: "Plante tropicale au large feuillage rond argenté et vert. Elle apprécie une lumière indirecte, une atmosphère humide et un substrat qui reste légèrement frais sans être détrempé.",
