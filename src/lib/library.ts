@@ -2020,18 +2020,24 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     ]
   },
   "aromatiques-023-origanum-vulgare": {
-    summary: "Plante aromatique vivace, appréciée pour ses feuilles parfumées et ses fleurs estivales attractives pour les pollinisateurs. Elle préfère les emplacements ensoleillés et les sols drainants.",
-    care: {
-      exposure: "plein-soleil",
-      watering: "Arroser à la plantation puis pendant les périodes sèches prolongées. Une fois installé, l'origan supporte des périodes plus sèches ; éviter les excès d'eau en hiver.",
-      soil: "Sol bien drainé, même relativement pauvre. En sol argileux lourd, améliorer fortement le drainage ou privilégier une culture en pot.",
-      hardiness: "Vivace rustique dans de nombreuses régions tempérées ; protéger surtout les racines de l'humidité stagnante hivernale.",
-      pruning: "Récolter les jeunes tiges pendant la croissance. Couper les anciennes tiges florales au début du printemps.",
+    "summary": "L'origan est une vivace aromatique formant une touffe ou un petit couvre-sol, avec des tiges florales appréciées des pollinisateurs. Il donne le meilleur de son parfum au soleil et dans une terre drainée.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser à l'installation puis modérément ; laisser sécher la terre entre deux arrosages. Tolère bien la sécheresse une fois établi.",
+      "soil": "Sol léger, caillouteux ou sableux, drainé et plutôt pauvre. Éviter les terres lourdes et humides.",
+      "hardiness": "Vivace rustique en sol drainé ; la souche peut souffrir d'un excès d'humidité hivernale.",
+      "pruning": "Récolter les tiges avant ou au début de la floraison. Rabattre légèrement après floraison pour garder une touffe compacte."
     },
-    sources: [
-      { title: "RHS – How to grow oregano", url: "https://www.rhs.org.uk/herbs/oregano/grow-your-own" },
-      { title: "RHS – Origanum vulgare", url: "https://www.rhs.org.uk/plants/11923/origanum-vulgare/details" },
-    ],
+    "sources": [
+      {
+        "title": "RHS – Oregano: grow your own",
+        "url": "https://www.rhs.org.uk/herbs/oregano/grow-your-own"
+      },
+      {
+        "title": "Kew – Origanum vulgare",
+        "url": "https://powo.science.kew.org/results?q=Origanum%20vulgare"
+      }
+    ]
   },
   "rosiers-003-rosa-iceberg": {
     summary: "Rosier buissonnant florifère aux bouquets de fleurs blanches doubles, légèrement parfumées, qui se renouvellent en été et en automne. La RHS indique qu'il peut pousser dans des sols argileux si le drainage est adapté.",
@@ -3938,103 +3944,184 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     ]
   },
   "aromatiques-021-artemisia-dracunculus": {
-    summary: "Estragon français (Artemisia dracunculus) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    "summary": "L'estragon français est une vivace aromatique appréciée pour ses feuilles au parfum anisé. Il préfère une exposition ensoleillée, une terre légère et drainée, et se multiplie généralement par division ou boutures car il produit peu de graines viables.",
+    "care": {
+      "exposure": "soleil",
+      "watering": "Arroser après plantation puis modérément ; laisser sécher légèrement la surface entre deux apports. Éviter l'humidité stagnante en hiver.",
+      "soil": "Sol léger, fertile et bien drainé, plutôt neutre. En sol lourd, améliorer le drainage ou cultiver en bac.",
+      "hardiness": "Vivace assez rustique en sol drainé ; protéger la souche en cas d'hiver très froid et humide.",
+      "pruning": "Récolter les jeunes tiges au fur et à mesure. Rabattre les tiges sèches en fin d'hiver et diviser la touffe au printemps si elle s'épuise."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    "sources": [
+      {
+        "title": "RHS – Tarragon: grow your own",
+        "url": "https://www.rhs.org.uk/herbs/tarragon/grow-your-own"
+      },
+      {
+        "title": "Kew – Artemisia dracunculus",
+        "url": "https://powo.science.kew.org/results?q=Artemisia%20dracunculus"
+      }
+    ]
   },
   "aromatiques-022-allium-fistulosum": {
-    summary: "Ciboule (Allium fistulosum) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    "summary": "La ciboule est une vivace ou bisannuelle cultivée pour ses feuilles creuses et ses petits renflements blancs à la base. Elle forme des touffes faciles à récolter et apprécie un sol fertile qui reste frais.",
+    "care": {
+      "exposure": "soleil-mi-ombre",
+      "watering": "Arroser régulièrement en période de croissance pour maintenir une légère fraîcheur. Éviter les excès d'eau et laisser le sol respirer.",
+      "soil": "Sol fertile, meuble, humifère et bien drainé. En pot, prévoir un contenant profond et percé.",
+      "hardiness": "Rustique et généralement persistante en climat doux ; la végétation ralentit en hiver et repart au printemps.",
+      "pruning": "Couper les feuilles au fur et à mesure sans raser toute la touffe. Diviser les touffes devenues trop denses au printemps."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    "sources": [
+      {
+        "title": "NC State Extension – Allium fistulosum",
+        "url": "https://plants.ces.ncsu.edu/plants/allium-fistulosum/"
+      },
+      {
+        "title": "Kew – Allium fistulosum",
+        "url": "https://powo.science.kew.org/results?q=Allium%20fistulosum"
+      }
+    ]
   },
   "aromatiques-024-origanum-majorana": {
-    summary: "Marjolaine (Origanum majorana) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    "summary": "La marjolaine est une aromatique au parfum doux, proche de l'origan, cultivée pour ses feuilles. Plus frileuse que l'origan commun, elle apprécie une exposition chaude et un sol drainant.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser modérément lorsque le substrat sèche, sans laisser d'eau stagnante. En pot, réduire les apports en hiver.",
+      "soil": "Sol léger, fertile mais drainé, plutôt neutre à calcaire. En pot, utiliser un mélange aéré.",
+      "hardiness": "Peu rustique face aux fortes gelées ; cultiver en pot à hiverner hors gel ou protéger dans les régions froides.",
+      "pruning": "Pincer les extrémités pour favoriser une touffe ramifiée et récolter les jeunes feuilles avant la floraison."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    "sources": [
+      {
+        "title": "RHS – Marjoram: grow your own",
+        "url": "https://www.rhs.org.uk/herbs/marjoram/grow-your-own"
+      },
+      {
+        "title": "Kew – Origanum majorana",
+        "url": "https://powo.science.kew.org/results?q=Origanum%20majorana"
+      }
+    ]
   },
   "aromatiques-025-satureja-hortensis": {
-    summary: "Sarriette des jardins (Satureja hortensis) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    "summary": "La sarriette des jardins est une annuelle aromatique au feuillage fin, appréciée pour sa saveur poivrée. Elle pousse rapidement au soleil dans une terre légère et drainée.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser au semis et pendant l'installation, puis modérément. Laisser sécher légèrement la surface entre les arrosages.",
+      "soil": "Sol léger, meuble et bien drainé, de fertilité modérée. Éviter les terres lourdes et gorgées d'eau.",
+      "hardiness": "Annuelle non adaptée aux fortes gelées ; semer au printemps après les périodes de gel.",
+      "pruning": "Pincer les jeunes tiges pour favoriser la ramification et récolter les rameaux avant la floraison."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    "sources": [
+      {
+        "title": "RHS – Summer savory",
+        "url": "https://www.rhs.org.uk/herbs/savoury/grow-your-own"
+      },
+      {
+        "title": "Kew – Satureja hortensis",
+        "url": "https://powo.science.kew.org/results?q=Satureja%20hortensis"
+      }
+    ]
   },
   "aromatiques-026-satureja-montana": {
-    summary: "Sarriette vivace (Satureja montana) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    "summary": "La sarriette vivace est un petit sous-arbrisseau persistant au feuillage très aromatique. Elle aime les situations chaudes, ensoleillées et les sols pauvres à caillouteux, bien drainés.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser après plantation puis peu fréquemment ; laisser sécher la terre entre les arrosages. En pot, éviter toute eau stagnante.",
+      "soil": "Sol léger, caillouteux ou sableux, pauvre à modérément fertile et parfaitement drainé.",
+      "hardiness": "Rustique en sol sec et drainé ; redoute surtout les sols lourds et humides en hiver.",
+      "pruning": "Tailler légèrement après floraison ou au printemps pour conserver une forme compacte ; ne pas couper profondément dans le vieux bois."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    "sources": [
+      {
+        "title": "RHS – Winter savory",
+        "url": "https://www.rhs.org.uk/herbs/savoury/grow-your-own"
+      },
+      {
+        "title": "Kew – Satureja montana",
+        "url": "https://powo.science.kew.org/results?q=Satureja%20montana"
+      }
+    ]
   },
   "aromatiques-027-melissa-officinalis": {
-    summary: "Mélisse (Melissa officinalis) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    "summary": "La mélisse est une vivace aromatique au parfum citronné, appréciant les sols frais et riches. Elle forme une touffe vigoureuse et peut se ressemer spontanément si l'on laisse mûrir ses graines.",
+    "care": {
+      "exposure": "soleil-mi-ombre",
+      "watering": "Maintenir une fraîcheur régulière, surtout en été et en pot. Arroser lorsque la surface sèche, sans saturer la terre.",
+      "soil": "Sol humifère, fertile, frais et bien drainé. Tolère une gamme de sols mais pousse mieux dans une terre enrichie en compost.",
+      "hardiness": "Vivace rustique ; les tiges sèchent ou disparaissent en hiver puis repartent de souche au printemps.",
+      "pruning": "Couper les tiges avant ou au début de la floraison pour obtenir de jeunes feuilles parfumées. Rabattre après floraison pour limiter les semis spontanés."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    "sources": [
+      {
+        "title": "RHS – Lemon balm: grow your own",
+        "url": "https://www.rhs.org.uk/herbs/lemon-balm/grow-your-own"
+      },
+      {
+        "title": "NC State Extension – Melissa officinalis",
+        "url": "https://plants.ces.ncsu.edu/plants/melissa-officinalis/"
+      }
+    ]
   },
   "aromatiques-028-aloysia-citrodora": {
-    summary: "Verveine citronnelle (Aloysia citrodora) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    "summary": "La verveine citronnelle est un arbuste caduc au feuillage fortement citronné. Elle aime la chaleur et le soleil, mais reste sensible au gel ; en climat froid, une culture en pot facilite l'hivernage.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser régulièrement pendant la croissance, surtout en pot, sans détremper la motte. Réduire les apports en hiver lorsque la plante perd ses feuilles.",
+      "soil": "Sol léger, fertile et drainant. En pot, utiliser un mélange aéré et un contenant percé.",
+      "hardiness": "Frileuse ; protéger la souche en pleine terre dans les régions douces et hiverner les pots à l'abri du gel dans un endroit lumineux ou frais.",
+      "pruning": "Tailler au printemps après les risques de gel pour stimuler les nouvelles pousses. Récolter les feuilles pendant la saison de croissance."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    "sources": [
+      {
+        "title": "RHS – Aloysia citrodora",
+        "url": "https://www.rhs.org.uk/plants/1053/aloysia-citrodora/details"
+      },
+      {
+        "title": "Kew – Aloysia citrodora",
+        "url": "https://powo.science.kew.org/results?q=Aloysia%20citrodora"
+      }
+    ]
   },
   "aromatiques-029-lavandula-angustifolia": {
-    summary: "Lavande vraie (Lavandula angustifolia) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    "summary": "La lavande vraie est un sous-arbrisseau persistant à floraison parfumée, adapté aux sols pauvres, secs et calcaires. Elle exige le plein soleil et un drainage irréprochable, particulièrement en hiver.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser à la plantation puis modérément pendant l'installation. Une fois établie, elle supporte la sécheresse et ne demande que peu d'arrosages.",
+      "soil": "Sol léger, caillouteux ou sableux, calcaire possible et très bien drainé. Éviter les sols lourds et l'humidité hivernale.",
+      "hardiness": "Rustique en sol drainé et situation ensoleillée ; les sols humides et froids favorisent le dépérissement.",
+      "pruning": "Tailler après floraison ou au printemps en conservant du feuillage sur les tiges. Ne jamais rabattre dans le vieux bois nu."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    "sources": [
+      {
+        "title": "RHS – Lavender: grow your own",
+        "url": "https://www.rhs.org.uk/herbs/lavender/grow-your-own"
+      },
+      {
+        "title": "Missouri Botanical Garden – Lavandula angustifolia",
+        "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b590"
+      }
+    ]
   },
   "aromatiques-030-lavandula-intermedia": {
-    summary: "Lavandin (Lavandula × intermedia) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    "summary": "Le lavandin est un hybride de lavande vraie et de lavande aspic, généralement plus vigoureux et doté de longues hampes florales. Il demande le plein soleil et un sol très drainant, et se cultive comme un sous-arbrisseau méditerranéen.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser à la plantation puis très modérément. Une fois installé, il tolère la sécheresse ; éviter les arrosages fréquents et l'eau stagnante.",
+      "soil": "Sol pauvre à modérément fertile, caillouteux ou sableux, parfaitement drainé. Éviter les terres argileuses compactes.",
+      "hardiness": "Rustique en exposition chaude et sol drainé, mais les hivers humides peuvent provoquer des pertes.",
+      "pruning": "Tailler après floraison en raccourcissant les tiges feuillées, sans atteindre le vieux bois. Éviter les tailles sévères."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    "sources": [
+      {
+        "title": "RHS – Lavender: grow your own",
+        "url": "https://www.rhs.org.uk/herbs/lavender/grow-your-own"
+      },
+      {
+        "title": "Kew – Lavandula × intermedia",
+        "url": "https://powo.science.kew.org/results?q=Lavandula%20intermedia"
+      }
+    ]
   },
   "aromatiques-031-hyssopus-officinalis": {
     summary: "Hysope (Hyssopus officinalis) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
