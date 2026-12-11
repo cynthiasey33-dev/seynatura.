@@ -2123,6 +2123,117 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
       pruning: "En fin d'hiver, supprimer le bois mort et éclaircir légèrement. Une taille légère permet de conserver un port compact.",
     },
     sources: [{ title: "RHS – Rosa 'Fairy Rose' (The Fairy)", url: "https://www.rhs.org.uk/plants/127388/rosa-fairy-rose/details" }],
+  },,
+
+  "interieur-010-goeppertia-orbifolia": {
+    summary: "Plante tropicale au large feuillage rond argenté et vert. Elle apprécie une lumière indirecte, une atmosphère humide et un substrat qui reste légèrement frais sans être détrempé.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Arroser lorsque la surface commence à sécher, avec une eau peu calcaire si possible. Maintenir une humidité régulière sans laisser d'eau dans la soucoupe.",
+      soil: "Substrat riche en matière organique, aéré et drainant, adapté aux plantes tropicales.",
+      hardiness: "Plante tropicale à conserver en intérieur chaud, loin des courants d'air et des températures basses.",
+      pruning: "Retirer les feuilles sèches ou abîmées à leur base avec un outil propre.",
+    },
+    sources: [{ title: "RHS – Goeppertia orbifolia", url: "https://www.rhs.org.uk/plants/343164/goeppertia-orbifolia/details" }],
+  },
+  "interieur-011-maranta-leuconeura": {
+    summary: "Plante tropicale rampante aux feuilles décoratives marquées de nervures contrastées. Ses feuilles se replient souvent le soir, d'où son surnom de plante prieuse.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Maintenir le terreau légèrement humide pendant la croissance, sans excès d'eau. Réduire les apports en hiver et éviter le dessèchement complet prolongé.",
+      soil: "Mélange pour plantes d'intérieur riche en matière organique et bien drainé.",
+      hardiness: "Plante tropicale frileuse à cultiver en intérieur, avec une bonne humidité ambiante.",
+      pruning: "Supprimer les feuilles fanées ou abîmées au ras de leur tige.",
+    },
+    sources: [{ title: "RHS – Maranta leuconeura", url: "https://www.rhs.org.uk/plants/10833/maranta-leuconeura/details" }],
+  },
+  "interieur-012-alocasia-zebrina": {
+    summary: "Alocasia tropicale remarquable par ses longs pétioles zébrés et ses grandes feuilles en forme de flèche. Elle demande chaleur, lumière indirecte et un arrosage soigneusement maîtrisé.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Garder le substrat légèrement humide en période de croissance, sans le saturer. Réduire l'arrosage lorsque la croissance ralentit et ne pas laisser d'eau stagner.",
+      soil: "Substrat riche mais très aéré et drainant, dans un pot percé.",
+      hardiness: "Très sensible au froid ; maintenir au chaud et éviter les courants d'air.",
+      pruning: "Retirer les feuilles jaunies à leur base. Une période de repos ou une perte de feuilles peut survenir en conditions moins favorables.",
+    },
+    sources: [{ title: "RHS – Alocasia zebrina", url: "https://www.rhs.org.uk/plants/1151/alocasia-zebrina/details" }],
+  },
+  "interieur-013-alocasia-macrorrhizos": {
+    summary: "Grande plante tropicale à feuilles spectaculaires en forme de bouclier. En intérieur, elle nécessite beaucoup de lumière indirecte, de la chaleur et un substrat riche restant frais.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Arroser régulièrement pendant la croissance pour maintenir le substrat frais, mais laisser s'écouler l'excédent. Réduire les apports en période de repos.",
+      soil: "Substrat fertile, humifère et drainant, dans un contenant percé.",
+      hardiness: "Plante tropicale non adaptée au gel ; culture en intérieur ou hivernage protégé selon le climat.",
+      pruning: "Couper les feuilles fanées ou endommagées à la base de leur pétiole.",
+    },
+    sources: [{ title: "RHS – Alocasia macrorrhizos", url: "https://www.rhs.org.uk/plants/888/alocasia-macrorrhizos/details" }],
+  },
+  "agrumes-003-citrus-limon-eureka": {
+    summary: "Variété de citronnier produisant des citrons jaunes, souvent en plusieurs vagues au cours de l'année sous de bonnes conditions. En pot, elle demande une exposition très lumineuse et un hivernage hors gel.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Arroser régulièrement en période de croissance, en laissant le surplus s'évacuer. En hiver, réduire les apports sans laisser la motte se dessécher complètement.",
+      soil: "Substrat spécial agrumes ou mélange fertile et très drainant, dans un pot percé.",
+      hardiness: "Peu rustique : protéger du gel et hiverner dans un espace lumineux et frais.",
+      pruning: "Tailler légèrement pour aérer la ramure et supprimer les branches mortes ou mal orientées.",
+    },
+    sources: [{ title: "RHS – How to grow citrus fruit", url: "https://www.rhs.org.uk/fruit/citrus/grow-your-own" }],
+  },
+  "agrumes-004-citrus-limon-lisbon": {
+    summary: "Variété de citronnier vigoureuse et épineuse, appréciée pour ses fruits jaunes acides. Elle se cultive en pleine terre seulement dans les situations très douces et abritées ; la culture en pot facilite sa protection hivernale.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Maintenir le substrat légèrement humide pendant la croissance, sans eau stagnante. Espacer les arrosages en hiver selon la température et la luminosité.",
+      soil: "Sol fertile ou substrat spécial agrumes, léger et bien drainé.",
+      hardiness: "Sensible au gel ; cultiver en pot sous climat frais et hiverner en serre ou véranda lumineuse hors gel.",
+      pruning: "Supprimer le bois mort et les branches qui se croisent ; manipuler avec précaution en raison des épines.",
+    },
+    sources: [{ title: "RHS – How to grow citrus fruit", url: "https://www.rhs.org.uk/fruit/citrus/grow-your-own" }],
+  },
+  "agrumes-007-citrus-hystrix": {
+    summary: "Agrume tropical appelé combava ou combawa, cultivé pour ses feuilles très parfumées et son fruit bosselé. Il est nettement plus frileux que les agrumes les plus résistants et se cultive généralement en pot sous climat tempéré.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude. Ne pas laisser les racines baigner dans l'eau.",
+      soil: "Substrat spécial agrumes, fertile et drainant, dans un pot percé.",
+      hardiness: "Très sensible au froid : hiverner au chaud ou dans une véranda lumineuse hors gel.",
+      pruning: "Tailler légèrement pour équilibrer la ramure et récolter les feuilles au besoin ; attention aux épines.",
+    },
+    sources: [{ title: "RHS – How to grow citrus fruit", url: "https://www.rhs.org.uk/fruit/citrus/grow-your-own" }],
+  },
+  "aromatiques-002-ocimum-basilicum-purpurascens": {
+    summary: "Basilic pourpre à feuilles violettes, cultivé comme aromatique annuelle sous climat tempéré. Il a besoin de chaleur, de lumière et d'un sol fertile qui reste frais.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Arroser régulièrement pour garder le substrat frais, particulièrement en pot et par temps chaud. Éviter l'eau stagnante et le refroidissement des racines.",
+      soil: "Terreau fertile et drainant, dans un pot percé ou une terre de jardin enrichie.",
+      hardiness: "Très sensible au froid ; planter dehors après les dernières gelées et protéger dès que les nuits deviennent fraîches.",
+      pruning: "Pincer les extrémités et récolter les feuilles régulièrement. Supprimer les fleurs si l'on souhaite privilégier le feuillage.",
+    },
+    sources: [{ title: "RHS – How to grow basil", url: "https://www.rhs.org.uk/herbs/basil/grow-your-own" }],
+  },
+  "aromatiques-003-ocimum-africanum": {
+    summary: "Basilic citron au parfum frais et citronné, cultivé pour ses feuilles aromatiques. Comme les autres basilics, il pousse pendant la saison chaude et ne tolère pas le gel.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Maintenir le substrat frais par des arrosages réguliers, sans détremper les racines. Surveiller particulièrement les cultures en pot pendant les fortes chaleurs.",
+      soil: "Terreau riche, léger et drainant.",
+      hardiness: "Plante frileuse à cultiver dehors uniquement par temps doux ; rentrer ou protéger avant les nuits froides.",
+      pruning: "Pincer les jeunes tiges au-dessus d'une paire de feuilles pour favoriser la ramification et retarder la floraison.",
+    },
+    sources: [{ title: "RHS – How to grow basil", url: "https://www.rhs.org.uk/herbs/basil/grow-your-own" }],
+  },
+  "aromatiques-011-mentha-piperita": {
+    summary: "Menthe vivace très aromatique, issue d'un hybride, utilisée en cuisine et en infusion. Ses rhizomes s'étendent rapidement ; la culture en pot permet de limiter son expansion.",
+    care: {
+      exposure: "mi-ombre",
+      watering: "Maintenir le sol frais, surtout en pot et pendant les périodes chaudes. Arroser lorsque la surface commence à sécher.",
+      soil: "Sol riche, humifère et frais. En pot, utiliser un terreau fertile dans un contenant percé.",
+      hardiness: "Vivace rustique ; les tiges peuvent disparaître en hiver puis repartir depuis les rhizomes.",
+      pruning: "Récolter régulièrement les tiges et rabattre après floraison ou lorsque la touffe devient trop dense.",
+    },
+    sources: [{ title: "RHS – How to grow mint", url: "https://www.rhs.org.uk/herbs/mint/grow-your-own" }],
   },
 };
 
