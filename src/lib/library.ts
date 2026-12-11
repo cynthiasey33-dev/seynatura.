@@ -2072,26 +2072,44 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     ]
   },
   "agrumes-006-citrus-australasica": {
-    summary: "Agrume australien épineux appelé citron caviar, apprécié pour ses petits fruits allongés contenant des vésicules juteuses. La RHS recommande une culture en pot sous abri frais ou tempéré, avec une sortie estivale.",
-    care: {
-      exposure: "plein-soleil",
-      watering: "Pendant la croissance, arroser régulièrement pour maintenir le substrat légèrement humide et surveiller les pots par temps chaud. Réduire les arrosages en hiver sans laisser sécher durablement la motte.",
-      soil: "Substrat de culture en pot à base de terreau, enrichi de grit ou d'un matériau drainant ; le mélange doit rester drainant.",
-      hardiness: "La RHS le classe H3 dans les conditions britanniques : prévoir un hivernage protégé du gel, en serre ou véranda fraîche et lumineuse.",
-      pruning: "Taille légère pour conserver une forme équilibrée et retirer le bois mort ; attention aux épines.",
+    "summary": "Le citron caviar est un agrume australien épineux dont les fruits allongés renferment une pulpe en petites vésicules. Il se cultive au soleil, dans un emplacement chaud et abrité, et demande une protection hivernale en pot.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Garder le substrat légèrement humide en période de croissance ; arroser lorsque la surface sèche, puis laisser égoutter. Éviter les alternances de sécheresse sévère et d'excès d'eau.",
+      "soil": "Substrat pour agrumes fertile, légèrement acide et drainant, en pot percé. Éviter les sols calcaires et asphyxiants.",
+      "hardiness": "Plus sensible au froid que les agrumes les plus tolérants. En climat frais, cultiver en pot et hiverner dans un local lumineux hors gel.",
+      "pruning": "Tailler légèrement après la récolte pour contenir les rameaux et retirer le bois mort ; attention aux épines."
     },
-    sources: [{ title: "RHS – Citrus australasica (finger lime)", url: "https://www.rhs.org.uk/plants/243579/citrus-australasica-f/details" }],
+    "sources": [
+      {
+        "title": "RHS – How to grow citrus",
+        "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own"
+      },
+      {
+        "title": "Australian Native Plants Society – Citrus australasica",
+        "url": "https://anpsa.org.au/plant_profiles/citrus-australasica/"
+      }
+    ]
   },
   "agrumes-008-citrus-junos": {
-    summary: "Agrume appelé yuzu, cultivé pour son zeste très aromatique et ses fruits jaune-orangé. Il forme un arbuste ou petit arbre épineux et persistant, à installer au soleil dans un emplacement abrité.",
-    care: {
-      exposure: "plein-soleil",
-      watering: "Maintenir le sol frais mais bien drainé, surtout pendant l'installation et les périodes sèches. En pot, surveiller plus souvent l'humidité du substrat.",
-      soil: "Sol ou substrat fertile, frais mais drainant ; la RHS indique une tolérance aux sols argileux, limoneux ou sableux si le drainage est correct.",
-      hardiness: "La RHS le classe H4 dans les conditions britanniques. Choisir un emplacement abrité et protéger les sujets en pot lors des fortes périodes de froid.",
-      pruning: "Supprimer le bois mort et les branches qui se croisent ; tenir compte des épines lors de la taille.",
+    "summary": "Le yuzu est un agrume asiatique apprécié pour son zeste et son jus aromatiques. Il est nettement plus tolérant au froid que la plupart des agrumes, mais les jeunes sujets et les plantes en pot restent à protéger.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Après plantation, maintenir une humidité régulière pendant l'installation. En pot, arroser lorsque la surface sèche, puis laisser l'excédent s'écouler ; éviter l'eau stagnante.",
+      "soil": "Sol profond, fertile et bien drainé, légèrement acide à neutre. En pot, utiliser un substrat pour agrumes et un contenant percé.",
+      "hardiness": "Parmi les agrumes les plus résistants au froid, mais la tolérance dépend du sujet, du porte-greffe et de la durée du gel. Protéger les pots et les jeunes plants lors des fortes gelées.",
+      "pruning": "Taille légère après récolte ou en fin d'hiver : retirer le bois mort et les branches qui se croisent, sans rabattre fortement."
     },
-    sources: [{ title: "RHS – Citrus × junos (yuzu)", url: "https://www.rhs.org.uk/plants/21997/citrus-%C3%97-junos/details" }],
+    "sources": [
+      {
+        "title": "RHS – How to grow citrus",
+        "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own"
+      },
+      {
+        "title": "NC State Extension – Citrus junos",
+        "url": "https://plants.ces.ncsu.edu/plants/citrus-junos/"
+      }
+    ]
   },
   "aromatiques-005-thymus-citriodorus": {
     summary: "Petit sous-arbrisseau persistant au feuillage aromatique citronné, utilisé en cuisine et apprécié pour ses fleurs estivales. Il préfère le plein soleil et les sols bien drainés.",
@@ -2226,15 +2244,24 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     ]
   },
   "agrumes-007-citrus-hystrix": {
-    summary: "Agrume tropical appelé combava ou combawa, cultivé pour ses feuilles très parfumées et son fruit bosselé. Il est nettement plus frileux que les agrumes les plus résistants et se cultive généralement en pot sous climat tempéré.",
-    care: {
-      exposure: "plein-soleil",
-      watering: "Arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude. Ne pas laisser les racines baigner dans l'eau.",
-      soil: "Substrat spécial agrumes, fertile et drainant, dans un pot percé.",
-      hardiness: "Très sensible au froid : hiverner au chaud ou dans une véranda lumineuse hors gel.",
-      pruning: "Tailler légèrement pour équilibrer la ramure et récolter les feuilles au besoin ; attention aux épines.",
+    "summary": "Le combava, ou kaffir lime, est un agrume tropical cultivé pour ses feuilles très parfumées et ses fruits à écorce bosselée. Il réclame chaleur, lumière et une protection stricte contre le froid.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser régulièrement en croissance lorsque la surface du substrat sèche, sans laisser d'eau dans la soucoupe. Réduire les apports en hiver, surtout en local frais.",
+      "soil": "Substrat spécial agrumes, fertile et très drainant, dans un pot percé ; éviter le compactage et l'eau stagnante.",
+      "hardiness": "Très frileux : rentrer avant les nuits froides et maintenir en situation lumineuse et hors gel. Éviter les courants d'air froids.",
+      "pruning": "Supprimer les rameaux morts et équilibrer légèrement la ramure au printemps ; porter des gants en raison des épines."
     },
-    sources: [{ title: "RHS – How to grow citrus fruit", url: "https://www.rhs.org.uk/fruit/citrus/grow-your-own" }],
+    "sources": [
+      {
+        "title": "RHS – How to grow citrus",
+        "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own"
+      },
+      {
+        "title": "Purdue University – Kaffir lime",
+        "url": "https://hort.purdue.edu/newcrop/morton/kaffir_lime.html"
+      }
+    ]
   },
   "aromatiques-002-ocimum-basilicum-purpurascens": {
     summary: "Basilic pourpre à feuilles violettes, cultivé comme aromatique annuelle sous climat tempéré. Il a besoin de chaleur, de lumière et d'un sol fertile qui reste frais.",
@@ -3029,74 +3056,144 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     ]
   },
   "agrumes-009-citrus-medica-var-sarcodactylis": {
-    summary: "Main de Bouddha (Citrus medica var. sarcodactylis) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
-          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
-          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    "summary": "La main de Bouddha est une forme de cédrat cultivée pour ses fruits digitiformes très parfumés, généralement dépourvus de pulpe juteuse. Elle demande une longue saison chaude et une protection hivernale.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser lorsque les premiers centimètres du substrat sèchent ; garder une humidité régulière pendant la croissance et la formation des fruits. Ne jamais laisser le pot baigner dans l'eau.",
+      "soil": "Substrat pour agrumes riche, aéré et drainant, dans un pot percé. Rempoter au printemps dans un contenant à peine plus grand si les racines le demandent.",
+      "hardiness": "Très sensible au gel : hiverner dans un local clair, frais et hors gel, en évitant l'air chaud et sec des pièces chauffées.",
+      "pruning": "Éliminer le bois mort et les branches mal orientées ; limiter les coupes sévères pour préserver les pousses fructifères."
     },
-    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+    "sources": [
+      {
+        "title": "RHS – How to grow citrus",
+        "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own"
+      },
+      {
+        "title": "UC ANR – Citrus growing",
+        "url": "https://ucanr.edu/sites/alternativefruits/files/221211.pdf"
+      }
+    ]
   },
   "agrumes-010-citrus-medica": {
-    summary: "Cédratier (Citrus medica) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
-          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
-          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    "summary": "Le cédratier produit de très gros fruits à écorce épaisse et parfumée, utilisés notamment en confiserie. C'est un agrume ancien, vigoureux et très frileux, à réserver aux expositions chaudes ou à la culture en pot.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "En période de croissance, arroser abondamment lorsque la surface du substrat commence à sécher. Réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+      "soil": "Substrat pour agrumes fertile, légèrement acide et drainant ; pot percé indispensable pour éviter l'asphyxie racinaire.",
+      "hardiness": "Très sensible au froid. Cultiver en pot dans les régions à gelées et hiverner dans un local lumineux hors gel.",
+      "pruning": "Tailler peu : retirer le bois mort, les branches qui se croisent et les rejets du porte-greffe."
     },
-    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+    "sources": [
+      {
+        "title": "RHS – How to grow citrus",
+        "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own"
+      },
+      {
+        "title": "Kew – Citrus medica",
+        "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:596060-1"
+      }
+    ]
   },
   "agrumes-011-citrus-latifolia": {
-    summary: "Lime de Tahiti (Citrus × latifolia) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
-          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
-          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    "summary": "Le limettier de Tahiti produit des limes vertes, généralement sans pépins, et se montre très sensible au froid. Il apprécie une longue période chaude, une exposition ensoleillée et une culture en pot dans les régions fraîches.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser régulièrement en période de croissance dès que la surface du substrat sèche ; maintenir une humidité homogène sans saturation. Espacer en hiver.",
+      "soil": "Substrat pour agrumes fertile et drainant, légèrement acide, en pot percé. Éviter les terres lourdes et l'eau stagnante.",
+      "hardiness": "Très frileux : protéger avant les nuits fraîches et hiverner au-dessus de 10 °C environ, dans un local lumineux.",
+      "pruning": "Taille légère pour aérer et contenir la ramure ; supprimer le bois mort et les rejets sous le point de greffe."
     },
-    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+    "sources": [
+      {
+        "title": "RHS – How to grow citrus",
+        "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own"
+      },
+      {
+        "title": "UF/IFAS – Tahiti lime",
+        "url": "https://edis.ifas.ufl.edu/publication/CH092"
+      }
+    ]
   },
   "agrumes-012-citrus-aurantiifolia": {
-    summary: "Limettier mexicain (Citrus × aurantiifolia) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
-          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
-          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    "summary": "Le limettier mexicain, ou lime Key, est un petit agrume épineux qui donne des fruits ronds très aromatiques. Il exige chaleur et soleil et supporte mal le gel.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser lorsque les premiers centimètres du substrat sèchent, plus fréquemment par forte chaleur. Laisser égoutter et réduire les apports en hiver.",
+      "soil": "Mélange spécial agrumes, fertile et drainant, en pot percé. Une motte constamment humide favorise les maladies racinaires.",
+      "hardiness": "Très sensible au gel : cultiver en pot hors des régions très douces et hiverner dans un endroit lumineux et hors gel.",
+      "pruning": "Tailler légèrement après la récolte pour maintenir une forme aérée ; manipuler avec des gants à cause des épines."
     },
-    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+    "sources": [
+      {
+        "title": "RHS – How to grow citrus",
+        "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own"
+      },
+      {
+        "title": "UF/IFAS – Key lime",
+        "url": "https://edis.ifas.ufl.edu/publication/CH092"
+      }
+    ]
   },
   "agrumes-013-citrus-sinensis": {
-    summary: "Oranger doux (Citrus × sinensis) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
-          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
-          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    "summary": "L'oranger doux est un agrume persistant qui a besoin d'un emplacement très lumineux, chaud et abrité pour fleurir et mûrir ses fruits. En climat à gelées, la culture en grand pot facilite l'hivernage.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "En été, garder le substrat légèrement humide en vérifiant fréquemment ; arroser à fond puis laisser égoutter. En hiver, laisser sécher la surface entre deux arrosages et ne jamais laisser d'eau dans la soucoupe.",
+      "soil": "Substrat pour agrumes fertile et drainant, légèrement acide, en pot percé. Éviter les contenants surdimensionnés.",
+      "hardiness": "Peu rustique : protéger des gelées et hiverner en serre froide ou véranda lumineuse hors gel, selon la variété.",
+      "pruning": "Taille légère en fin d'hiver pour retirer le bois mort et aérer ; ne pas couper excessivement les extrémités qui portent les fleurs."
     },
-    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+    "sources": [
+      {
+        "title": "RHS – How to grow citrus",
+        "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own"
+      },
+      {
+        "title": "RHS – Citrus problems",
+        "url": "https://www.rhs.org.uk/problems/citrus"
+      }
+    ]
   },
   "agrumes-014-citrus-sinensis": {
-    summary: "Oranger sanguin (Citrus × sinensis) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
-          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
-          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    "summary": "L'oranger sanguin appartient au groupe des oranges douces dont la pulpe peut se colorer sous l'effet de conditions fraîches pendant la maturation. Il demande soleil et chaleur en saison, mais une protection hivernale en climat frais.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser régulièrement pendant la croissance et la fructification lorsque la surface sèche ; réduire les apports en hiver. Éviter les alternances brutales de sécheresse et d'engorgement.",
+      "soil": "Substrat spécial agrumes fertile, légèrement acide et drainant, en pot percé ; ne pas laisser d'eau dans la soucoupe.",
+      "hardiness": "Sensible au gel. Hiverner en local lumineux hors gel ; une période plus fraîche mais sans gel peut favoriser la coloration de certaines variétés.",
+      "pruning": "Éclaircir légèrement la ramure en fin d'hiver et supprimer les rejets du porte-greffe ; éviter les tailles sévères."
     },
-    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+    "sources": [
+      {
+        "title": "RHS – How to grow citrus",
+        "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own"
+      },
+      {
+        "title": "UC ANR – Citrus varieties",
+        "url": "https://ucanr.edu/sites/alternativefruits/files/221211.pdf"
+      }
+    ]
   },
   "agrumes-015-citrus-sinensis-washington-navel": {
-    summary: "Oranger 'Washington Navel' (Citrus × sinensis 'Washington Navel') est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
-          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
-          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    "summary": "L'oranger 'Washington Navel' est une orange douce à ombilic, généralement sans pépins, appréciée pour sa consommation fraîche. Il demande une longue saison ensoleillée et une protection contre les gelées.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Maintenir une humidité régulière pendant la croissance des fruits ; en pot, arroser lorsque la surface commence à sécher et laisser égoutter. Réduire en hiver.",
+      "soil": "Sol ou substrat fertile, légèrement acide et bien drainé. En pot, choisir un contenant percé et un mélange spécial agrumes.",
+      "hardiness": "Sensible au froid : protéger les fruits et le feuillage des gelées ; hiverner en local lumineux hors gel en climat frais.",
+      "pruning": "Taille légère après récolte ou en fin d'hiver, en supprimant le bois mort et les branches qui se croisent. Éviter de couper les jeunes pousses porteuses."
     },
-    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+    "sources": [
+      {
+        "title": "RHS – How to grow citrus",
+        "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own"
+      },
+      {
+        "title": "UC ANR – Citrus varieties",
+        "url": "https://ucanr.edu/sites/alternativefruits/files/221211.pdf"
+      }
+    ]
   },
   "agrumes-016-citrus-sinensis-valencia": {
     summary: "Oranger 'Valencia' (Citrus × sinensis 'Valencia') est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
