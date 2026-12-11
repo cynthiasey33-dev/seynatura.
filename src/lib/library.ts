@@ -2666,6 +2666,1321 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     },
     sources: [{ title: "RHS – Clivia growing guide", url: "https://www.rhs.org.uk/plants/clivia/growing-guide" }],
   },
+  "interieur-049-streptocarpus-ionanthus": {
+    summary: "Streptocarpus (Streptocarpus ionanthus) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-050-streptocarpus-ionanthus": {
+    summary: "Violette africaine (Streptocarpus ionanthus) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-056-hippeastrum": {
+    summary: "Amaryllis (Hippeastrum) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-057-cyclamen-persicum": {
+    summary: "Cyclamen persicum (Cyclamen persicum) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-058-primula-obconica": {
+    summary: "Primevère des fleuristes (Primula obconica) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-059-euphorbia-pulcherrima": {
+    summary: "Poinsettia (Euphorbia pulcherrima) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-060-codiaeum-variegatum": {
+    summary: "Croton (Codiaeum variegatum) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-061-heptapleurum-arboricola": {
+    summary: "Schefflera (Heptapleurum arboricola) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-062-pachira-aquatica": {
+    summary: "Pachira (Pachira aquatica) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-063-polyscias-fruticosa": {
+    summary: "Polyscias (Polyscias fruticosa) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-064-yucca-gigantea": {
+    summary: "Yucca d'intérieur (Yucca gigantea) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-065-beaucarnea-recurvata": {
+    summary: "Beaucarnea (Beaucarnea recurvata) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-066-ficus-microcarpa": {
+    summary: "Ficus microcarpa (Ficus microcarpa) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-067-ficus-pumila": {
+    summary: "Ficus pumila (Ficus pumila) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-068-ulmus-parvifolia": {
+    summary: "Bonsaï orme de Chine (Ulmus parvifolia) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-069-ficus-microcarpa": {
+    summary: "Bonsaï ficus (Ficus microcarpa) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-070-tillandsia-ionantha": {
+    summary: "Tillandsia (Tillandsia ionantha) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-071-guzmania-lingulata": {
+    summary: "Bromélia (Guzmania lingulata) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-072-ananas-comosus": {
+    summary: "Ananas ornemental (Ananas comosus) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-073-cyperus-alternifolius": {
+    summary: "Papyrus d'intérieur (Cyperus alternifolius) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-074-cyperus-zumula": {
+    summary: "Cyperus zumula (Cyperus zumula) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-075-hedera-helix": {
+    summary: "Lierre (Hedera helix) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-076-senecio-macroglossus": {
+    summary: "Lierre du Cap (Senecio macroglossus) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-077-muehlenbeckia-complexa": {
+    summary: "Muehlenbeckia (Muehlenbeckia complexa) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-078-rhipsalis-baccifera": {
+    summary: "Rhipsalis (Rhipsalis baccifera) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-079-dischidia-nummularia": {
+    summary: "Dischidia (Dischidia nummularia) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "interieur-080-aeschynanthus-radicans": {
+    summary: "Aeschynanthus (Aeschynanthus radicans) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
+    care: {
+          "exposure": "lumiere-indirecte",
+          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
+          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
+          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    },
+    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+  },
+  "agrumes-005-citrus-limon": {
+    summary: "Citronnier '4 saisons' (Citrus × limon) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-009-citrus-medica-var-sarcodactylis": {
+    summary: "Main de Bouddha (Citrus medica var. sarcodactylis) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-010-citrus-medica": {
+    summary: "Cédratier (Citrus medica) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-011-citrus-latifolia": {
+    summary: "Lime de Tahiti (Citrus × latifolia) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-012-citrus-aurantiifolia": {
+    summary: "Limettier mexicain (Citrus × aurantiifolia) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-013-citrus-sinensis": {
+    summary: "Oranger doux (Citrus × sinensis) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-014-citrus-sinensis": {
+    summary: "Oranger sanguin (Citrus × sinensis) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-015-citrus-sinensis-washington-navel": {
+    summary: "Oranger 'Washington Navel' (Citrus × sinensis 'Washington Navel') est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-016-citrus-sinensis-valencia": {
+    summary: "Oranger 'Valencia' (Citrus × sinensis 'Valencia') est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-017-citrus-clementina": {
+    summary: "Clémentinier (Citrus × clementina) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-018-citrus-reticulata": {
+    summary: "Mandarinier (Citrus reticulata) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-019-citrus-unshiu": {
+    summary: "Mandarinier 'Satsuma' (Citrus unshiu) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-020-citrus-reticulata-ponkan": {
+    summary: "Mandarinier 'Ponkan' (Citrus reticulata 'Ponkan') est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-021-citrus-reticulata-citrus-sinensis": {
+    summary: "Tangor 'Ortanique' (Citrus reticulata × Citrus × sinensis) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-022-citrus-tangelo-minneola": {
+    summary: "Tangelo 'Minneola' (Citrus × tangelo 'Minneola') est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-023-citrus-paradisi": {
+    summary: "Pomelo (Citrus × paradisi) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-024-citrus-maxima": {
+    summary: "Pamplemoussier (Citrus maxima) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-025-citrus-japonica": {
+    summary: "Kumquat rond (Citrus japonica) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-026-citrus-japonica": {
+    summary: "Kumquat ovale (Citrus japonica) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-027-citrus-microcarpa": {
+    summary: "Calamondin (Citrus × microcarpa) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-028-citrus-floridana": {
+    summary: "Limequat (Citrus × floridana) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-029-poncirus-trifoliata": {
+    summary: "Citronnier épineux (Poncirus trifoliata) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-030-citrus-insitorum-carrizo": {
+    summary: "Citrange 'Carrizo' (Citrus × insitorum 'Carrizo') est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-031-citrus-georgiana": {
+    summary: "Citrangequat (Citrus × georgiana) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-032-poncirus-trifoliata": {
+    summary: "Oranger trifolié (Poncirus trifoliata) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-033-citrus-bergamia": {
+    summary: "Bergamotier (Citrus bergamia) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-034-citrus-aurantium": {
+    summary: "Bigaradier (Citrus × aurantium) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-035-citrus-sinensis-tarocco": {
+    summary: "Oranger 'Tarocco' (Citrus × sinensis 'Tarocco') est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-036-citrus-clementina": {
+    summary: "Clémentinier 'Fine' (Citrus × clementina) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-037-citrus-nobilis-kara": {
+    summary: "Mandarinier 'Kara' (Citrus × nobilis 'Kara') est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-038-citrus-limon-femminello": {
+    summary: "Citronnier 'Femminello' (Citrus × limon 'Femminello') est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-039-citrus-limon-verna": {
+    summary: "Citronnier 'Verna' (Citrus × limon 'Verna') est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "agrumes-040-citrus-limon-interdonato": {
+    summary: "Citronnier 'Interdonato' (Citrus × limon 'Interdonato') est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
+          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
+          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    },
+    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+  },
+  "aromatiques-006-thymus-serpyllum": {
+    summary: "Thym serpolet (Thymus serpyllum) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-009-salvia-elegans": {
+    summary: "Sauge ananas (Salvia elegans) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-012-mentha-piperita-chocolate": {
+    summary: "Menthe chocolat (Mentha × piperita 'Chocolate') est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-013-mentha-spicata-var-crispa": {
+    summary: "Menthe marocaine (Mentha spicata var. crispa) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-014-petroselinum-crispum": {
+    summary: "Persil plat (Petroselinum crispum) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-015-petroselinum-crispum-var-crispum": {
+    summary: "Persil frisé (Petroselinum crispum var. crispum) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-016-allium-schoenoprasum": {
+    summary: "Ciboulette (Allium schoenoprasum) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-017-allium-tuberosum": {
+    summary: "Ciboule de Chine (Allium tuberosum) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-018-coriandrum-sativum": {
+    summary: "Coriandre (Coriandrum sativum) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-019-anethum-graveolens": {
+    summary: "Aneth (Anethum graveolens) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-020-foeniculum-vulgare": {
+    summary: "Fenouil doux (Foeniculum vulgare) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-021-artemisia-dracunculus": {
+    summary: "Estragon français (Artemisia dracunculus) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-022-allium-fistulosum": {
+    summary: "Ciboule (Allium fistulosum) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-024-origanum-majorana": {
+    summary: "Marjolaine (Origanum majorana) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-025-satureja-hortensis": {
+    summary: "Sarriette des jardins (Satureja hortensis) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-026-satureja-montana": {
+    summary: "Sarriette vivace (Satureja montana) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-027-melissa-officinalis": {
+    summary: "Mélisse (Melissa officinalis) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-028-aloysia-citrodora": {
+    summary: "Verveine citronnelle (Aloysia citrodora) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-029-lavandula-angustifolia": {
+    summary: "Lavande vraie (Lavandula angustifolia) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-030-lavandula-intermedia": {
+    summary: "Lavandin (Lavandula × intermedia) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-031-hyssopus-officinalis": {
+    summary: "Hysope (Hyssopus officinalis) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-032-laurus-nobilis": {
+    summary: "Laurier-sauce (Laurus nobilis) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-033-borago-officinalis": {
+    summary: "Bourrache (Borago officinalis) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-034-chamaemelum-nobile": {
+    summary: "Camomille romaine (Chamaemelum nobile) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-035-matricaria-chamomilla": {
+    summary: "Camomille allemande (Matricaria chamomilla) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-036-sanguisorba-minor": {
+    summary: "Pimprenelle (Sanguisorba minor) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-037-agastache-foeniculum": {
+    summary: "Agastache anisée (Agastache foeniculum) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-038-perilla-frutescens": {
+    summary: "Périlla (Perilla frutescens) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-039-armoracia-rusticana": {
+    summary: "Raifort (Armoracia rusticana) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "aromatiques-040-allium-ursinum": {
+    summary: "Ail des ours (Allium ursinum) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
+          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
+          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
+          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    },
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+  },
+  "rosiers-006-rosa-bonica": {
+    summary: "Rosier 'Bonica' (Rosa 'Bonica') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-007-rosa-sally-holmes": {
+    summary: "Rosier 'Sally Holmes' (Rosa 'Sally Holmes') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-008-rosa-new-dawn": {
+    summary: "Rosier 'New Dawn' (Rosa 'New Dawn') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-009-rosa-mme-alfred-carrière": {
+    summary: "Rosier 'Mme Alfred Carrière' (Rosa 'Mme Alfred Carrière') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-010-rosa-pierre-arditi": {
+    summary: "Rosier 'Pierre Arditi' (Rosa 'Pierre Arditi') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-011-rosa-papa-meilland": {
+    summary: "Rosier 'Papa Meilland' (Rosa 'Papa Meilland') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-012-rosa-eden-rose": {
+    summary: "Rosier 'Eden Rose' (Rosa 'Eden Rose') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-013-rosa-westerland": {
+    summary: "Rosier 'Westerland' (Rosa 'Westerland') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-014-rosa-leonardo-da-vinci": {
+    summary: "Rosier 'Leonardo da Vinci' (Rosa 'Leonardo da Vinci') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-015-rosa-ballerina": {
+    summary: "Rosier 'Ballerina' (Rosa 'Ballerina') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-016-rosa-félicité-et-perpétue": {
+    summary: "Rosier 'Félicité et Perpétue' (Rosa 'Félicité et Perpétue') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-017-rosa-albertine": {
+    summary: "Rosier 'Albertine' (Rosa 'Albertine') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-018-rosa-veilchenblau": {
+    summary: "Rosier 'Veilchenblau' (Rosa 'Veilchenblau') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-019-rosa-ghislaine-de-féligonde": {
+    summary: "Rosier 'Ghislaine de Féligonde' (Rosa 'Ghislaine de Féligonde') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-020-rosa-albéric-barbier": {
+    summary: "Rosier 'Alberic Barbier' (Rosa 'Albéric Barbier') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-021-rosa-sombreuil": {
+    summary: "Rosier 'Sombreuil' (Rosa 'Sombreuil') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-022-rosa-zéphirine-drouhin": {
+    summary: "Rosier 'Zéphirine Drouhin' (Rosa 'Zéphirine Drouhin') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-023-rosa-madame-isaac-pereire": {
+    summary: "Rosier 'Madame Isaac Pereire' (Rosa 'Madame Isaac Pereire') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-024-rosa-charles-de-mills": {
+    summary: "Rosier 'Charles de Mills' (Rosa 'Charles de Mills') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-025-rosa-cardinal-de-richelieu": {
+    summary: "Rosier 'Cardinal de Richelieu' (Rosa 'Cardinal de Richelieu') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-026-rosa-jacques-cartier": {
+    summary: "Rosier 'Jacques Cartier' (Rosa 'Jacques Cartier') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-027-rosa-comte-de-chambord": {
+    summary: "Rosier 'Comte de Chambord' (Rosa 'Comte de Chambord') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-028-rosa-reine-des-violettes": {
+    summary: "Rosier 'Reine des Violettes' (Rosa 'Reine des Violettes') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-029-rosa-rose-de-rescht": {
+    summary: "Rosier 'Rose de Rescht' (Rosa 'Rose de Rescht') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-030-rosa-ferdinand-pichard": {
+    summary: "Rosier 'Ferdinand Pichard' (Rosa 'Ferdinand Pichard') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-031-rosa-paul-s-himalayan-musk": {
+    summary: "Rosier 'Paul's Himalayan Musk' (Rosa 'Paul's Himalayan Musk') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-032-rosa-wedding-day": {
+    summary: "Rosier 'Wedding Day' (Rosa 'Wedding Day') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-033-rosa-gloire-de-dijon": {
+    summary: "Rosier 'Gloire de Dijon' (Rosa 'Gloire de Dijon') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-034-rosa-mme-hardy": {
+    summary: "Rosier 'Mme Hardy' (Rosa 'Mme Hardy') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-035-rosa-stanwell-perpetual": {
+    summary: "Rosier 'Stanwell Perpetual' (Rosa 'Stanwell Perpetual') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-036-rosa-rugosa": {
+    summary: "Rosier rugueux (Rosa rugosa) est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-037-rosa-spinosissima": {
+    summary: "Rosier pimprenelle (Rosa spinosissima) est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-038-rosa-gallica": {
+    summary: "Rosier de France (Rosa gallica) est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-039-rosa-moschata": {
+    summary: "Rosier musqué (Rosa moschata) est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  },
+  "rosiers-040-rosa-canina": {
+    summary: "Rosier des chiens (Rosa canina) est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
+    care: {
+          "exposure": "plein-soleil",
+          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
+          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
+          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
+          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
+    },
+    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
+  }
 };
 
 export const LIBRARY: LibrarySheet[] = entries.map((entry) => {
