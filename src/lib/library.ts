@@ -1853,14 +1853,24 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     sources: [{ title: "RHS – Ficus elastica", url: "https://www.rhs.org.uk/plants/95720/ficus-elastica/details" }],
   },
   "agrumes-001-citrus-limon": {
-    summary: "Agrume persistant aux fleurs blanches parfumées et aux fruits jaunes. En pot, il peut être sorti en situation ensoleillée et abritée aux beaux jours, puis protégé du froid.",
-    care: {
-      exposure: "plein-soleil",
-      watering: "En période chaude, arroser régulièrement pour garder le substrat légèrement humide. En hiver, laisser sécher partiellement la surface avant d'arroser ; vider la soucoupe.",
-      soil: "Substrat spécial agrumes ou mélange fertile et très drainant, avec un contenant percé.",
-      hardiness: "Non rustique de façon fiable : rentrer ou protéger avant les nuits froides. La température minimale dépend du type d'agrume.",
+    "summary": "Le citronnier commun est un agrume persistant qui réclame beaucoup de lumière et de chaleur pour fleurir et fructifier. En climat girondin, la culture en grand pot facilite sa protection lors des épisodes de gel.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "En croissance, arroser abondamment lorsque la surface du substrat commence à sécher, puis laisser égoutter. Ne pas laisser d'eau dans la soucoupe. Réduire en hiver sans dessécher complètement la motte.",
+      "soil": "Substrat spécial agrumes ou mélange fertile, léger et très drainant ; pot percé. Éviter les sols lourds et asphyxiants.",
+      "hardiness": "Peu rustique : protéger du gel. En pot, hiverner dans un local lumineux, frais mais hors gel, et acclimater progressivement à l'extérieur au printemps.",
+      "pruning": "Supprimer le bois mort et les rameaux qui se croisent ; limiter les tailles fortes, de préférence après la récolte."
     },
-    sources: [{ title: "RHS – How to grow citrus fruit", url: "https://www.rhs.org.uk/fruit/citrus/grow-your-own" }],
+    "sources": [
+      {
+        "title": "RHS – Citrus × limon",
+        "url": "https://www.rhs.org.uk/plants/91243/citrus-limon-%28f%29/details"
+      },
+      {
+        "title": "UC Master Gardener – Lemon",
+        "url": "https://class.ucanr.edu/sites/default/files/2025-04/FactSheet_Citrus_Lemon_2022.03.01.pdf"
+      }
+    ]
   },
   "aromatiques-007-salvia-rosmarinus": {
     summary: "Arbrisseau méditerranéen persistant et aromatique, adapté aux expositions chaudes et aux sols drainants. Supporte la sécheresse une fois installé.",
@@ -2042,18 +2052,24 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     ],
   },
   "agrumes-002-citrus-meyeri": {
-    summary: "Citronnier compact aux fleurs blanches parfumées et aux fruits jaune-orangé. Comme les autres agrumes cultivés en pot, il demande du soleil, un substrat drainant et un hivernage lumineux hors gel.",
-    care: {
-      exposure: "plein-soleil",
-      watering: "Au printemps et en été, arroser régulièrement pour garder le substrat légèrement humide. En hiver, laisser sécher partiellement la surface avant d'arroser et ne jamais laisser d'eau stagner.",
-      soil: "Substrat pour agrumes ou terreau à base de terre, enrichi d'un matériau drainant ; pot percé indispensable.",
-      hardiness: "Peu rustique en climat tempéré : hiverner dans une véranda ou une serre lumineuse et fraîche, hors gel. Les besoins exacts dépendent des conditions et du cultivar.",
-      pruning: "Taille légère en fin d'hiver pour aérer la ramure et retirer les rameaux mal placés ; éviter les tailles sévères.",
+    "summary": "Le citronnier Meyer est un agrume compact, issu d'une hybridation, dont les fruits sont généralement plus ronds, à peau fine et moins acides que ceux du citronnier classique. Il se prête bien à la culture en pot, mais reste sensible au gel.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser à fond lorsque la surface du substrat a commencé à sécher, puis laisser égoutter. Pendant l'hiver, espacer les arrosages en fonction de la fraîcheur et de la lumière disponibles.",
+      "soil": "Mélange pour agrumes, fertile mais drainant, dans un pot percé. Ne pas laisser les racines dans une soucoupe pleine.",
+      "hardiness": "Plus tolérant au frais que certains citrons, mais pas à considérer comme rustique : protéger du gel et hiverner en local lumineux hors gel.",
+      "pruning": "Éclaircir légèrement pour aérer la ramure et maîtriser le volume ; supprimer les rejets du porte-greffe."
     },
-    sources: [
-      { title: "RHS – Citrus × meyeri", url: "https://www.rhs.org.uk/plants/112976/citrus-%C3%97-meyeri/details" },
-      { title: "RHS – How to grow citrus fruit", url: "https://www.rhs.org.uk/fruit/citrus/grow-your-own" },
-    ],
+    "sources": [
+      {
+        "title": "RHS – Citrus × meyeri",
+        "url": "https://www.rhs.org.uk/plants/112976/citrus-%C3%97-meyeri/details"
+      },
+      {
+        "title": "North Carolina Extension – Meyer lemon",
+        "url": "https://plants.ces.ncsu.edu/plants/citrus-x-limon-meyer/"
+      }
+    ]
   },
   "agrumes-006-citrus-australasica": {
     summary: "Agrume australien épineux appelé citron caviar, apprécié pour ses petits fruits allongés contenant des vésicules juteuses. La RHS recommande une culture en pot sous abri frais ou tempéré, avec une sortie estivale.",
@@ -2170,26 +2186,44 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     sources: [{ title: "RHS – Alocasia macrorrhizos", url: "https://www.rhs.org.uk/plants/888/alocasia-macrorrhizos/details" }],
   },
   "agrumes-003-citrus-limon-eureka": {
-    summary: "Variété de citronnier produisant des citrons jaunes, souvent en plusieurs vagues au cours de l'année sous de bonnes conditions. En pot, elle demande une exposition très lumineuse et un hivernage hors gel.",
-    care: {
-      exposure: "plein-soleil",
-      watering: "Arroser régulièrement en période de croissance, en laissant le surplus s'évacuer. En hiver, réduire les apports sans laisser la motte se dessécher complètement.",
-      soil: "Substrat spécial agrumes ou mélange fertile et très drainant, dans un pot percé.",
-      hardiness: "Peu rustique : protéger du gel et hiverner dans un espace lumineux et frais.",
-      pruning: "Tailler légèrement pour aérer la ramure et supprimer les branches mortes ou mal orientées.",
+    "summary": "Le citronnier Eureka est une variété de citron à fructification souvent étalée, pouvant fleurir et porter des fruits sur une longue période en conditions favorables. Il demande une exposition ensoleillée et une protection hivernale fiable.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "En pot, arroser lorsque les premiers centimètres du substrat sèchent ; augmenter la surveillance en période chaude et de fructification. Laisser égoutter et diminuer les apports en hiver.",
+      "soil": "Substrat spécial agrumes, riche et drainant, avec un pot percé. Éviter les terres compactes et les excès d'eau.",
+      "hardiness": "Sensible au froid : cultiver en pot dans les régions sujettes au gel et abriter avant les températures négatives.",
+      "pruning": "Éliminer le bois mort et les branches mal placées après la principale récolte ; éviter de supprimer inutilement les rameaux porteurs."
     },
-    sources: [{ title: "RHS – How to grow citrus fruit", url: "https://www.rhs.org.uk/fruit/citrus/grow-your-own" }],
+    "sources": [
+      {
+        "title": "UC Master Gardener – Lemon (variétés Eureka et Lisbon)",
+        "url": "https://class.ucanr.edu/sites/default/files/2025-04/FactSheet_Citrus_Lemon_2022.03.01.pdf"
+      },
+      {
+        "title": "UC ANR – Citrus varieties",
+        "url": "https://ucanr.edu/sites/alternativefruits/files/221211.pdf"
+      }
+    ]
   },
   "agrumes-004-citrus-limon-lisbon": {
-    summary: "Variété de citronnier vigoureuse et épineuse, appréciée pour ses fruits jaunes acides. Elle se cultive en pleine terre seulement dans les situations très douces et abritées ; la culture en pot facilite sa protection hivernale.",
-    care: {
-      exposure: "plein-soleil",
-      watering: "Maintenir le substrat légèrement humide pendant la croissance, sans eau stagnante. Espacer les arrosages en hiver selon la température et la luminosité.",
-      soil: "Sol fertile ou substrat spécial agrumes, léger et bien drainé.",
-      hardiness: "Sensible au gel ; cultiver en pot sous climat frais et hiverner en serre ou véranda lumineuse hors gel.",
-      pruning: "Supprimer le bois mort et les branches qui se croisent ; manipuler avec précaution en raison des épines.",
+    "summary": "Le citronnier Lisbon est une variété vigoureuse, généralement plus épineuse que Eureka, adaptée aux situations chaudes et ensoleillées. Il produit une récolte principale plutôt concentrée et doit être protégé des fortes gelées.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser en profondeur lorsque la surface du substrat sèche, davantage pendant la croissance et la formation des fruits. Vider la soucoupe et espacer les apports en hiver.",
+      "soil": "Substrat pour agrumes ou terre légère, fertile et bien drainée ; culture en pot recommandée si le jardin est exposé au gel.",
+      "hardiness": "Sensible aux gelées : installer à l'abri des vents froids et hiverner en local lumineux hors gel en climat frais.",
+      "pruning": "Porter des gants en raison des épines ; supprimer le bois mort et les branches qui se croisent sans rabattre fortement l'arbre."
     },
-    sources: [{ title: "RHS – How to grow citrus fruit", url: "https://www.rhs.org.uk/fruit/citrus/grow-your-own" }],
+    "sources": [
+      {
+        "title": "UC Master Gardener – Lemon (variétés Eureka et Lisbon)",
+        "url": "https://class.ucanr.edu/sites/default/files/2025-04/FactSheet_Citrus_Lemon_2022.03.01.pdf"
+      },
+      {
+        "title": "UC ANR – Lisbon lemon",
+        "url": "https://ucanr.edu/sites/alternativefruits/files/221211.pdf"
+      }
+    ]
   },
   "agrumes-007-citrus-hystrix": {
     summary: "Agrume tropical appelé combava ou combawa, cultivé pour ses feuilles très parfumées et son fruit bosselé. Il est nettement plus frileux que les agrumes les plus résistants et se cultive généralement en pot sous climat tempéré.",
@@ -2887,64 +2921,112 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
   },
   "interieur-076-senecio-macroglossus": {
-    summary: "Lierre du Cap (Senecio macroglossus) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
-    care: {
-          "exposure": "lumiere-indirecte",
-          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
-          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
-          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    "summary": "Le lierre du Cap est une liane succulente à feuilles charnues, souvent marquées de dessins plus clairs. En intérieur, lui réserver une fenêtre très lumineuse ; sa croissance retombante se conduit facilement en suspension.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Laisser sécher nettement le substrat entre deux arrosages. Arroser ensuite à fond puis vider la soucoupe. En hiver, espacer davantage les apports ; des tiges molles ou noircies signalent souvent un excès d'eau.",
+      "soil": "Mélange pour cactus et succulentes, ou terreau léger amendé de matière minérale (pouzzolane/perlite), dans un pot percé.",
+      "hardiness": "Plante frileuse : la garder à l'abri du gel et éviter les températures basses associées à un substrat humide.",
+      "pruning": "Pincer ou raccourcir les longues tiges au printemps pour densifier la plante."
     },
-    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+    "sources": [
+      {
+        "title": "RHS – Senecio macroglossus",
+        "url": "https://www.rhs.org.uk/plants/112131/senecio-macroglossus/details"
+      }
+    ]
   },
   "interieur-077-muehlenbeckia-complexa": {
-    summary: "Muehlenbeckia (Muehlenbeckia complexa) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
-    care: {
-          "exposure": "lumiere-indirecte",
-          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
-          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
-          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    "summary": "La muehlenbeckia forme un réseau de tiges fines et souples portant de petites feuilles. L'espèce est naturellement une plante grimpante de climat tempéré ; en pot à l'intérieur, elle demande une lumière abondante et une taille régulière.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Maintenir le substrat légèrement frais pendant la croissance sans le détremper. Arroser lorsque les premiers centimètres sèchent, puis réduire les apports en période froide ou de ralentissement.",
+      "soil": "Terreau universel de qualité, meuble et drainant ; pot percé. Éviter les substrats qui restent gorgés d'eau.",
+      "hardiness": "Plus tolérante à la fraîcheur que les plantes tropicales, mais en pot intérieur protéger la motte du gel et des écarts brutaux.",
+      "pruning": "Tailler les tiges trop longues ou emmêlées au printemps ; palisser si l'on souhaite une forme grimpante."
     },
-    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+    "sources": [
+      {
+        "title": "RHS – Muehlenbeckia complexa",
+        "url": "https://www.rhs.org.uk/plants/11221/muehlenbeckia-complexa/details"
+      },
+      {
+        "title": "Cambridge University Botanic Garden – Muehlenbeckia complexa",
+        "url": "https://www.botanic.cam.ac.uk/the-garden/plant-list/muehlenbeckia-complexa/"
+      }
+    ]
   },
   "interieur-078-rhipsalis-baccifera": {
-    summary: "Rhipsalis (Rhipsalis baccifera) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
-    care: {
-          "exposure": "lumiere-indirecte",
-          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
-          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
-          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    "summary": "Le rhipsalis est un cactus épiphyte tropical aux longues tiges retombantes. Contrairement aux cactus désertiques, il apprécie une lumière vive tamisée, une atmosphère relativement humide et un substrat aéré.",
+    "care": {
+      "exposure": "lumiere-indirecte",
+      "watering": "En période de croissance, arroser modérément lorsque le substrat commence à sécher en surface ; laisser égoutter. En hiver, garder à peine frais et réduire les arrosages sans laisser la motte détrempée.",
+      "soil": "Substrat pour cactus épiphytes ou mélange très aéré à base d'écorces fines, terreau et perlite ; pot bien drainé.",
+      "hardiness": "Plante tropicale à cultiver hors gel. Éviter le froid prolongé et les courants d'air froids.",
+      "pruning": "Pas de taille nécessaire ; raccourcir les tiges trop longues si besoin."
     },
-    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+    "sources": [
+      {
+        "title": "RHS – Rhipsalis baccifera",
+        "url": "https://www.rhs.org.uk/plants/14483/rhipsalis-baccifera/details"
+      }
+    ]
   },
   "interieur-079-dischidia-nummularia": {
-    summary: "Dischidia (Dischidia nummularia) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
-    care: {
-          "exposure": "lumiere-indirecte",
-          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
-          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
-          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    "summary": "Dischidia nummularia est une épiphyte tropicale retombante aux petites feuilles rondes. Elle se cultive mieux dans un contenant suspendu et un support très aéré, plutôt que dans un terreau compact qui retient l'eau.",
+    "care": {
+      "exposure": "lumiere-indirecte",
+      "watering": "Humidifier le support puis le laisser perdre une bonne partie de son humidité avant de recommencer. La fréquence dépend du matériau et de la chaleur ; ne jamais laisser les racines baigner dans l'eau. Réduire nettement en hiver.",
+      "soil": "Support épiphyte très aéré : écorces fines pour orchidées avec un peu de sphaigne et de perlite, ou fixation sur liège. Petit contenant percé indispensable.",
+      "hardiness": "Plante tropicale frileuse, à garder au chaud et à l'abri du gel ; éviter les courants d'air froids.",
+      "pruning": "Raccourcir les tiges dégarnies ou trop longues au printemps ; les segments sains peuvent servir au bouturage."
     },
-    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+    "sources": [
+      {
+        "title": "Floralens – Dischidia nummularia : origine et culture",
+        "url": "https://floralens-app.com/fr/encyclopedia/dischidia-nummularia"
+      },
+      {
+        "title": "Bladwijzer – Dischidia nummularia",
+        "url": "https://bladwijzer.eu/fr/tuinplant/dischidia-nummularia"
+      }
+    ]
   },
   "interieur-080-aeschynanthus-radicans": {
-    summary: "Aeschynanthus (Aeschynanthus radicans) est proposé ici comme plante d'intérieur. Adapter l'emplacement, l'arrosage et l'humidité à son origine botanique ; éviter les excès d'eau et le froid.",
-    care: {
-          "exposure": "lumiere-indirecte",
-          "watering": "Adapter l'arrosage à la vitesse de séchage du substrat : vérifier la terre au doigt avant chaque apport. Arroser à fond puis laisser égoutter ; ne pas laisser d'eau stagner dans la soucoupe. Réduire les apports en hiver.",
-          "soil": "Utiliser un substrat adapté aux plantes d'intérieur, aéré et drainant, dans un pot percé. Adapter la rétention d'eau aux besoins de l'espèce.",
-          "hardiness": "Plante d'intérieur à protéger du gel et des courants d'air froids. Les besoins précis de température et d'humidité varient selon l'espèce."
+    "summary": "L'aeschynanthus, ou plante rouge à lèvres, est une vivace tropicale retombante aux feuilles épaisses et aux fleurs tubulaires rouges. Une lumière vive filtrée favorise la floraison sans brûler le feuillage.",
+    "care": {
+      "exposure": "lumiere-indirecte",
+      "watering": "Pendant la croissance, arroser régulièrement pour garder le substrat légèrement humide, mais jamais détrempé. Laisser sécher la surface entre deux apports et arroser plus parcimonieusement en hiver.",
+      "soil": "Terreau pour plantes d'intérieur léger et drainant, dans un pot percé ; un mélange contenant un peu d'écorce convient à son port épiphyte.",
+      "hardiness": "Plante tropicale à maintenir au chaud, hors gel et loin des courants d'air froids.",
+      "pruning": "Raccourcir après la floraison les pousses faibles ou trop longues pour conserver une touffe compacte."
     },
-    sources: [{"title":"RHS – Guide de culture des plantes d'intérieur","url":"https://www.rhs.org.uk/plants/types/houseplants/growing-guide"}],
+    "sources": [
+      {
+        "title": "RHS – Aeschynanthus radicans",
+        "url": "https://www.rhs.org.uk/plants/562/aeschynanthus-radicans/details"
+      }
+    ]
   },
   "agrumes-005-citrus-limon": {
-    summary: "Citronnier '4 saisons' (Citrus × limon) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
-          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
-          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    "summary": "Le citronnier '4 saisons' correspond au groupe de citrons de type Eureka, réputé pour ses floraisons et fructifications répétées sur une longue période. Il a besoin de soleil, d'un substrat drainant et d'une protection contre le gel.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Pendant la croissance et la fructification, arroser généreusement quand la surface commence à sécher, sans laisser d'eau stagnante. Réduire les apports en hiver selon la température du local.",
+      "soil": "Substrat pour agrumes, fertile et drainant, avec une part minérale ; pot percé obligatoire.",
+      "hardiness": "Agrume frileux : protéger du gel, surtout en pot. Hiverner dans un endroit lumineux et hors gel.",
+      "pruning": "Tailler légèrement pour équilibrer la ramure et retirer le bois mort ; éviter les tailles sévères qui réduisent fleurs et fruits."
     },
-    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+    "sources": [
+      {
+        "title": "RHS – Citrus × limon 'Four Seasons' (Garey's Eureka)",
+        "url": "https://www.rhs.org.uk/plants/226530/citrus-%C3%97-limon-four-seasons/details"
+      },
+      {
+        "title": "UC Master Gardener – Lemon",
+        "url": "https://class.ucanr.edu/sites/default/files/2025-04/FactSheet_Citrus_Lemon_2022.03.01.pdf"
+      }
+    ]
   },
   "agrumes-009-citrus-medica-var-sarcodactylis": {
     summary: "Main de Bouddha (Citrus medica var. sarcodactylis) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
