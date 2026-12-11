@@ -2289,7 +2289,7 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
       hardiness: "Gélive ; possible sortie estivale progressive, puis rentrée avant les nuits froides.",
       pruning: "Tailler au printemps pour équilibrer la silhouette ; laisser sécher les plaies avant un arrosage important.",
     },
-    sources: [{ title: "RHS – Crassula ovata plant profile", url: "https://www.rhs.org.uk/plants/ crassula-ovata" }],
+    sources: [{ title: "RHS – Crassula ovata plant profile", url: "https://www.rhs.org.uk/plants/crassula-ovata" }],
   },
   "interieur-019-aloe-vera": {
     summary: "Succulente en rosette dont les feuilles épaisses retiennent l'eau. Elle demande beaucoup de lumière et un substrat minéral drainant, avec des arrosages espacés.",
