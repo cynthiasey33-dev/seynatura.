@@ -2558,6 +2558,114 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     },
     sources: [{ title: "RHS – Peperomia growing guide", url: "https://www.rhs.org.uk/plants/peperomia/growing-guide" }],
   },
+
+  "interieur-044-fittonia-albivenis": {
+    summary: "Petite plante tropicale tapissante aux feuilles nervurées de couleurs contrastées. Elle apprécie l'humidité et une lumière douce.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Maintenir le substrat légèrement humide, sans le détremper. Ne pas laisser sécher complètement la motte.",
+      soil: "Terreau léger et humifère, retenant un peu l'humidité mais bien drainé.",
+      hardiness: "Très frileuse ; cultiver en intérieur à température stable, loin des courants d'air.",
+    },
+    sources: [{ title: "RHS – Guide de culture des plantes d'intérieur", url: "https://www.rhs.org.uk/plants/types/houseplants/growing-guide" }],
+  },
+  "interieur-045-tradescantia-zebrina": {
+    summary: "Plante retombante aux feuilles striées de vert, d'argent et de pourpre. Une bonne luminosité conserve ses couleurs.",
+    care: {
+      exposure: "lumiere-vive",
+      watering: "Arroser lorsque la surface du terreau sèche. Réduire les arrosages en hiver et éviter l'eau stagnante.",
+      soil: "Terreau pour plantes d'intérieur avec un bon drainage.",
+      hardiness: "Ne supporte pas le gel ; garder à l'intérieur ou sortir seulement lorsque les nuits sont douces.",
+      pruning: "Pincer ou raccourcir les tiges pour favoriser une plante plus dense.",
+    },
+    sources: [{ title: "RHS – Tradescantia growing guide", url: "https://www.rhs.org.uk/plants/tradescantia/growing-guide" }],
+  },
+  "interieur-046-tradescantia-pallida": {
+    summary: "Plante vivace tendre au feuillage pourpre intense, souvent cultivée en pot ou en suspension pour son port retombant.",
+    care: {
+      exposure: "lumiere-vive",
+      watering: "Arroser modérément lorsque le substrat sèche en surface. Laisser égoutter et espacer en hiver.",
+      soil: "Terreau léger et drainant pour plantes d'intérieur.",
+      hardiness: "Gélive ; protéger du froid et cultiver en pot à rentrer avant les nuits fraîches.",
+      pruning: "Pincer les extrémités et tailler les tiges dégarnies pour maintenir un port compact.",
+    },
+    sources: [{ title: "RHS – Tradescantia growing guide", url: "https://www.rhs.org.uk/plants/tradescantia/growing-guide" }],
+  },
+  "interieur-047-begonia-maculata": {
+    summary: "Bégonia tropical reconnaissable à ses feuilles asymétriques ponctuées de blanc et à leur revers rouge. Il demande une lumière vive filtrée.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Arroser lorsque la surface du substrat commence à sécher. Éviter de mouiller excessivement le feuillage et de détremper les racines.",
+      soil: "Substrat riche mais aéré, avec une bonne évacuation de l'eau.",
+      hardiness: "Plante frileuse à maintenir en intérieur, à l'abri des courants d'air.",
+      pruning: "Pincer les jeunes pousses si nécessaire pour favoriser la ramification.",
+    },
+    sources: [{ title: "RHS – Begonia growing guide", url: "https://www.rhs.org.uk/plants/begonia/growing-guide" }],
+  },
+  "interieur-048-begonia-rex-cultorum": {
+    summary: "Bégonia rhizomateux cultivé pour ses feuilles très décoratives, souvent colorées et texturées. Il préfère une atmosphère humide et une lumière tamisée.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Garder le substrat légèrement humide en période de croissance, sans excès. Réduire les apports lorsque la plante ralentit.",
+      soil: "Mélange humifère, léger et drainant.",
+      hardiness: "Non rustique ; protéger du froid et éviter les variations brutales de température.",
+    },
+    sources: [{ title: "RHS – Begonia growing guide", url: "https://www.rhs.org.uk/plants/begonia/growing-guide" }],
+  },
+  "interieur-051-gardenia-jasminoides": {
+    summary: "Arbuste persistant aux fleurs blanches très parfumées. Il demande une lumière vive, une humidité régulière et un substrat acide.",
+    care: {
+      exposure: "lumiere-vive",
+      watering: "Maintenir le substrat frais sans le saturer d'eau. Employer si possible une eau peu calcaire et éviter les alternances de sécheresse et d'excès.",
+      soil: "Substrat pour plantes acidophiles, humifère et bien drainé.",
+      hardiness: "Sensible au froid ; en pot, hiverner dans une pièce lumineuse et fraîche hors gel.",
+      pruning: "Supprimer les fleurs fanées et effectuer une taille légère après floraison si nécessaire.",
+    },
+    sources: [{ title: "RHS – Gardenia growing guide", url: "https://www.rhs.org.uk/plants/gardenia/growing-guide" }],
+  },
+  "interieur-052-stephanotis-floribunda": {
+    summary: "Liane tropicale persistante aux fleurs blanches cireuses et parfumées. Elle apprécie une situation lumineuse et une certaine stabilité.",
+    care: {
+      exposure: "lumiere-vive",
+      watering: "Arroser régulièrement pendant la croissance lorsque la surface sèche légèrement. Réduire en hiver sans laisser la motte se dessécher complètement.",
+      soil: "Terreau fertile, humifère et drainant, dans un pot percé.",
+      hardiness: "Plante frileuse à conserver en intérieur ; éviter les déplacements répétés pendant la formation des boutons.",
+      pruning: "Guider les longues tiges sur un support et raccourcir légèrement après floraison si besoin.",
+    },
+    sources: [{ title: "RHS – Guide de culture des plantes d'intérieur", url: "https://www.rhs.org.uk/plants/types/houseplants/growing-guide" }],
+  },
+  "interieur-053-mandevilla-sanderi": {
+    summary: "Plante grimpante tropicale à grandes fleurs en trompette, cultivée en pot sur un support. Elle fleurit généreusement avec chaleur et soleil.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Arroser régulièrement pendant la croissance en laissant sécher légèrement la surface entre deux apports. Réduire nettement en hiver.",
+      soil: "Terreau fertile et bien drainé pour plantes fleuries en pot.",
+      hardiness: "Très sensible au gel ; rentrer avant les températures basses et hiverner en situation lumineuse.",
+      pruning: "Tailler légèrement en fin d'hiver ou au début du printemps pour maîtriser la ramure.",
+    },
+    sources: [{ title: "RHS – Mandevilla growing guide", url: "https://www.rhs.org.uk/plants/mandevilla/growing-guide" }],
+  },
+  "interieur-054-hibiscus-rosa-sinensis": {
+    summary: "Arbuste tropical cultivé en pot pour ses grandes fleurs colorées. Il demande beaucoup de lumière, de la chaleur et des arrosages suivis en croissance.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Arroser lorsque la surface sèche légèrement, plus souvent en période chaude et de floraison. Ne pas laisser d'eau dans la soucoupe.",
+      soil: "Terreau fertile pour plantes fleuries, enrichi d'éléments drainants.",
+      hardiness: "Non rustique ; rentrer avant les nuits fraîches et installer dans un endroit lumineux.",
+      pruning: "Tailler au printemps pour équilibrer la silhouette et stimuler les nouvelles pousses florifères.",
+    },
+    sources: [{ title: "RHS – Hibiscus rosa-sinensis", url: "https://www.rhs.org.uk/plants/hibiscus/rosa-sinensis" }],
+  },
+  "interieur-055-clivia-miniata": {
+    summary: "Plante rhizomateuse à feuilles rubanées, appréciée pour ses ombelles de fleurs orange. Elle tolère la mi-ombre et apprécie un repos hivernal plus frais.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Arroser pendant la croissance lorsque le substrat sèche en surface. Réduire fortement en hiver, sans dessécher totalement les racines.",
+      soil: "Terreau riche et drainant, dans un pot plutôt ajusté.",
+      hardiness: "Plante tendre ; protéger du gel. Une période hivernale plus fraîche favorise généralement la floraison.",
+    },
+    sources: [{ title: "RHS – Clivia growing guide", url: "https://www.rhs.org.uk/plants/clivia/growing-guide" }],
+  },
 };
 
 export const LIBRARY: LibrarySheet[] = entries.map((entry) => {
