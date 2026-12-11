@@ -1873,18 +1873,24 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     ]
   },
   "aromatiques-007-salvia-rosmarinus": {
-    summary: "Arbrisseau méditerranéen persistant et aromatique, adapté aux expositions chaudes et aux sols drainants. Supporte la sécheresse une fois installé.",
-    care: {
-      exposure: "plein-soleil",
-      watering: "En pleine terre, arroser les jeunes plants pendant les périodes sèches de leur première année. Une fois établi, les arrosages sont rarement nécessaires ; en pot, surveiller davantage en période sèche.",
-      soil: "Sol pauvre à modérément fertile, très bien drainé. Éviter les terres durablement humides.",
-      hardiness: "Rustique dans de nombreuses régions tempérées, mais l'humidité hivernale et les fortes gelées peuvent l'endommager.",
-      pruning: "Après floraison, raccourcir légèrement les pousses vertes pour garder une forme compacte. Ne pas rabattre dans le vieux bois.",
+    "summary": "Le romarin est un arbuste méditerranéen persistant, très aromatique, qui aime le soleil et les sols pauvres et drainants. Une fois installé, il supporte bien la sécheresse mais redoute les racines constamment humides.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser à la plantation puis modérément le temps de l'enracinement. Ensuite, en pleine terre, n'arroser qu'en sécheresse prolongée ; en pot, laisser sécher le substrat entre les arrosages.",
+      "soil": "Sol léger, caillouteux ou sableux, parfaitement drainé, plutôt pauvre et neutre à calcaire. En pot, ajouter une forte part minérale.",
+      "hardiness": "Assez rustique en situation abritée et sol drainé, mais les fortes gelées et les sols humides peuvent l'endommager.",
+      "pruning": "Tailler légèrement après floraison ou au printemps pour conserver une forme compacte ; ne pas rabattre sévèrement dans le vieux bois."
     },
-    sources: [
-      { title: "RHS – How to grow rosemary", url: "https://www.rhs.org.uk/herbs/rosemary/grow-your-own" },
-      { title: "RHS – Salvia rosmarinus", url: "https://www.rhs.org.uk/plants/16099/rosmarinus-officinalis/details" },
-    ],
+    "sources": [
+      {
+        "title": "RHS – Rosemary: grow your own",
+        "url": "https://www.rhs.org.uk/herbs/rosemary/grow-your-own"
+      },
+      {
+        "title": "Missouri Botanical Garden – Salvia rosmarinus",
+        "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=c690"
+      }
+    ]
   },
   "rosiers-001-rosa-pierre-de-ronsard": {
     summary: "Rosier grimpant vigoureux pouvant atteindre environ 2,5 m, aux grandes fleurs très doubles crème nuancé de rose. Floraison répétée pendant l'été et jusqu'à l'automne selon les conditions.",
@@ -1918,26 +1924,44 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     sources: [{ title: "RHS – How to grow spider plants", url: "https://www.rhs.org.uk/plants/spider-plants/growing-guide" }],
   },
   "aromatiques-001-ocimum-basilicum": {
-    summary: "Plante aromatique annuelle sous climat tempéré, gourmande en chaleur et en lumière. Elle se cultive facilement en pot ou en pleine terre pendant la belle saison.",
-    care: {
-      exposure: "plein-soleil",
-      watering: "Garder le substrat régulièrement humide, surtout en pot et par temps chaud. Éviter de mouiller le feuillage et arroser de préférence le matin.",
-      soil: "Terreau fertile et drainant. En pot, choisir un contenant d'au moins 20 cm de profondeur et de largeur avec des trous de drainage.",
-      hardiness: "Très sensible au froid : installer dehors après les dernières gelées et rentrer ou protéger avant les nuits fraîches.",
-      pruning: "Pincer et récolter régulièrement les extrémités des pousses. Supprimer les hampes florales si l'objectif est de prolonger la production de feuilles.",
+    "summary": "Le basilic grand vert est une annuelle frileuse cultivée pour ses feuilles aromatiques. Il pousse rapidement avec chaleur, lumière et une humidité régulière, mais redoute le froid et les sols détrempés.",
+    "care": {
+      "exposure": "soleil",
+      "watering": "Arroser régulièrement au pied dès que la surface du terreau sèche ; ne pas laisser flétrir durablement ni maintenir les racines dans l'eau. Pincer les extrémités et retirer les fleurs pour prolonger la production de feuilles.",
+      "soil": "Terre riche, humifère et fraîche mais bien drainée, en pleine terre ou en pot percé.",
+      "hardiness": "Très sensible au froid. Planter dehors seulement lorsque les nuits sont durablement douces ; protéger des températures fraîches.",
+      "pruning": "Pincer régulièrement au-dessus d'une paire de feuilles et supprimer les hampes florales si l'objectif est la récolte de feuilles."
     },
-    sources: [{ title: "RHS – How to grow basil", url: "https://www.rhs.org.uk/herbs/basil/grow-your-own" }],
+    "sources": [
+      {
+        "title": "RHS – Basil: grow your own",
+        "url": "https://www.rhs.org.uk/herbs/basil/grow-your-own"
+      },
+      {
+        "title": "University of Minnesota Extension – Growing basil",
+        "url": "https://extension.umn.edu/vegetables/growing-basil"
+      }
+    ]
   },
   "aromatiques-004-thymus-vulgaris": {
-    summary: "Sous-arbrisseau aromatique méditerranéen persistant, adapté aux emplacements chauds et ensoleillés. Il redoute surtout les sols lourds et durablement humides.",
-    care: {
-      exposure: "plein-soleil",
-      watering: "Peu d'arrosages en pleine terre une fois installé. En pot, arroser lorsque le substrat a séché ; éviter les excès d'eau, particulièrement en hiver.",
-      soil: "Sol léger et très drainant. En terre lourde ou humide, préférer une culture en pot ou en bac surélevé avec un substrat additionné de matériau drainant.",
-      hardiness: "Rustique selon les variétés, mais sensible à l'humidité hivernale persistante ; protéger les pots des pluies excessives.",
-      pruning: "Tailler légèrement au printemps ou après la floraison pour conserver une forme compacte. Éviter de couper sévèrement dans le vieux bois.",
+    "summary": "Le thym commun est un sous-arbrisseau méditerranéen persistant, adapté aux sols pauvres, secs et très drainants. Il demande du soleil et supporte mal l'humidité stagnante, surtout en hiver.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Après installation, arroser peu en pleine terre ; laisser sécher le sol entre deux apports. En pot, arroser lorsque le substrat est sec en profondeur et réduire nettement en hiver.",
+      "soil": "Sol léger, caillouteux ou sableux, pauvre à modérément fertile et parfaitement drainé. Éviter les terres lourdes humides.",
+      "hardiness": "Rustique en sol drainé, mais peut dépérir dans une terre froide et détrempée en hiver.",
+      "pruning": "Après la floraison ou au printemps, raccourcir légèrement les pousses vertes pour garder une touffe compacte. Ne pas couper dans le vieux bois dépourvu de feuilles."
     },
-    sources: [{ title: "RHS – How to grow thyme", url: "https://www.rhs.org.uk/herbs/thyme/grow-your-own" }],
+    "sources": [
+      {
+        "title": "RHS – Thyme: grow your own",
+        "url": "https://www.rhs.org.uk/herbs/thyme/grow-your-own"
+      },
+      {
+        "title": "Missouri Botanical Garden – Thymus vulgaris",
+        "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=c570"
+      }
+    ]
   },
   "rosiers-002-rosa-graham-thomas": {
     summary: "Rosier anglais vigoureux aux fleurs doubles jaune pur, légèrement parfumées, qui se renouvellent de l'été jusqu'à l'automne dans de bonnes conditions.",
@@ -1976,18 +2000,24 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     ],
   },
   "aromatiques-010-mentha-spicata": {
-    summary: "Plante aromatique vivace à rhizomes traçants, appréciée pour ses feuilles parfumées. Elle s'étend rapidement : la culture en pot permet de mieux contenir son développement.",
-    care: {
-      exposure: "mi-ombre",
-      watering: "Maintenir le substrat frais. Arroser les jeunes plants après plantation et surveiller particulièrement les pots en période chaude.",
-      soil: "Sol riche et frais, supportant une certaine humidité. En pot, utiliser un terreau fertile et un contenant percé.",
-      hardiness: "Vivace rustique ; les parties aériennes peuvent disparaître en hiver puis repartir depuis les rhizomes.",
-      pruning: "Récolter régulièrement les jeunes pousses pour favoriser une touffe dense. Après floraison, rabattre les tiges selon les besoins.",
+    "summary": "La menthe verte est une vivace aromatique vigoureuse qui apprécie les sols frais et riches. Elle s'étend rapidement par rhizomes et stolons ; la culture en pot permet de limiter son expansion.",
+    "care": {
+      "exposure": "mi-ombre",
+      "watering": "Maintenir le sol frais, surtout en été et en pot ; arroser dès que la surface sèche. Ne pas laisser la motte se dessécher complètement.",
+      "soil": "Sol riche, humifère et frais, retenant l'humidité tout en restant drainé. Un pot large permet de contenir les rhizomes.",
+      "hardiness": "Vivace rustique qui disparaît parfois en hiver puis repart de souche au printemps. Protéger les pots des gels intenses.",
+      "pruning": "Récolter et pincer régulièrement les tiges pour stimuler de nouvelles pousses ; rabattre après floraison ou en fin de saison si la touffe devient désordonnée."
     },
-    sources: [
-      { title: "RHS – How to grow mint", url: "https://www.rhs.org.uk/herbs/mint/grow-your-own" },
-      { title: "RHS – Mentha spicata", url: "https://www.rhs.org.uk/plants/11055/mentha-spicata/details" },
-    ],
+    "sources": [
+      {
+        "title": "RHS – Mint: grow your own",
+        "url": "https://www.rhs.org.uk/herbs/mint/grow-your-own"
+      },
+      {
+        "title": "University of Minnesota Extension – Growing mint",
+        "url": "https://extension.umn.edu/vegetables/growing-mint"
+      }
+    ]
   },
   "aromatiques-023-origanum-vulgare": {
     summary: "Plante aromatique vivace, appréciée pour ses feuilles parfumées et ses fleurs estivales attractives pour les pollinisateurs. Elle préfère les emplacements ensoleillés et les sols drainants.",
@@ -2112,29 +2142,44 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     ]
   },
   "aromatiques-005-thymus-citriodorus": {
-    summary: "Petit sous-arbrisseau persistant au feuillage aromatique citronné, utilisé en cuisine et apprécié pour ses fleurs estivales. Il préfère le plein soleil et les sols bien drainés.",
-    care: {
-      exposure: "plein-soleil",
-      watering: "Arroser à la plantation puis modérément pendant les périodes sèches. En pot, laisser sécher le substrat entre deux arrosages et éviter l'humidité hivernale persistante.",
-      soil: "Sol léger, plutôt neutre à calcaire et très bien drainé. En terre lourde, cultiver en pot ou sur une zone surélevée et drainante.",
-      hardiness: "La RHS indique une rusticité H5 pour le cultivar 'Lemon' ; protéger surtout de l'excès d'humidité en hiver.",
-      pruning: "Tailler légèrement après la floraison pour garder une touffe compacte, sans couper profondément dans le vieux bois.",
+    "summary": "Le thym citron est un petit sous-arbrisseau aromatique au feuillage parfumé au citron. Il préfère le plein soleil et un sol drainé ; certaines formes panachées apprécient une protection contre les conditions hivernales très humides.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser modérément après plantation puis laisser sécher la terre entre deux arrosages. En pot, ne jamais laisser d'eau dans la soucoupe.",
+      "soil": "Sol léger, caillouteux ou sableux, très bien drainé. Éviter les terres lourdes et les apports d'engrais trop riches.",
+      "hardiness": "Généralement rustique en sol drainé ; la tenue hivernale peut être moins bonne en sol humide et pour certaines formes panachées.",
+      "pruning": "Pincer ou tailler légèrement après floraison pour maintenir une forme dense, sans rabattre dans le vieux bois."
     },
-    sources: [{ title: "RHS – Thymus citriodorus 'Lemon'", url: "https://www.rhs.org.uk/plants/344844/thymus-citriodorus-lemon/details" }],
+    "sources": [
+      {
+        "title": "RHS – Thyme: grow your own",
+        "url": "https://www.rhs.org.uk/herbs/thyme/grow-your-own"
+      },
+      {
+        "title": "Kew – Thymus × citriodorus",
+        "url": "https://powo.science.kew.org/results?q=Thymus%20citriodorus"
+      }
+    ]
   },
   "aromatiques-008-salvia-officinalis": {
-    summary: "Sous-arbrisseau aromatique persistant aux feuilles gris-vert très parfumées. Cette sauge culinaire aime les emplacements ensoleillés et les sols légers qui ne restent pas humides.",
-    care: {
-      exposure: "plein-soleil",
-      watering: "Arroser après plantation puis pendant les longues périodes sèches. Une fois installée, elle tolère la sécheresse ; en pot, arroser lorsque le substrat a séché.",
-      soil: "Sol modérément fertile, léger et bien drainé. En sol argileux humide, préférer une culture en pot ou surélevée.",
-      hardiness: "Vivace persistante rustique dans de nombreuses régions tempérées ; protéger des sols gorgés d'eau en hiver.",
-      pruning: "Récolter régulièrement les jeunes feuilles. Tailler légèrement au printemps pour maintenir un port compact et supprimer le bois mort.",
+    "summary": "La sauge officinale est un sous-arbrisseau persistant au feuillage gris-vert et aromatique. Elle prospère au soleil dans un sol drainant et peut dépérir si ses racines restent humides en hiver.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser après plantation puis modérément ; laisser sécher la terre entre les arrosages. En pot, éviter toute eau stagnante.",
+      "soil": "Sol léger, bien drainé, plutôt pauvre à modérément fertile ; tolère les sols calcaires. Éviter l'argile compacte et humide.",
+      "hardiness": "Rustique dans un sol drainé et une exposition abritée ; l'humidité hivernale est souvent plus problématique que le froid.",
+      "pruning": "Tailler légèrement au printemps pour stimuler de nouvelles pousses et retirer les tiges âgées ; éviter les coupes profondes dans le vieux bois."
     },
-    sources: [
-      { title: "RHS – Salvia officinalis", url: "https://www.rhs.org.uk/plants/16356/salvia-officinalis/details" },
-      { title: "RHS – How to grow sage", url: "https://www.rhs.org.uk/herbs/sage/grow-your-own" },
-    ],
+    "sources": [
+      {
+        "title": "RHS – Sage: grow your own",
+        "url": "https://www.rhs.org.uk/herbs/sage/grow-your-own"
+      },
+      {
+        "title": "Missouri Botanical Garden – Salvia officinalis",
+        "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=c700"
+      }
+    ]
   },
   "rosiers-004-rosa-queen-elizabeth": {
     summary: "Grand rosier floribunda au port dressé et vigoureux, pouvant atteindre environ 2,2 m. Il produit des bouquets de grandes fleurs doubles rose clair, parfumées, de l'été au début de l'automne.",
@@ -2264,26 +2309,44 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     ]
   },
   "aromatiques-002-ocimum-basilicum-purpurascens": {
-    summary: "Basilic pourpre à feuilles violettes, cultivé comme aromatique annuelle sous climat tempéré. Il a besoin de chaleur, de lumière et d'un sol fertile qui reste frais.",
-    care: {
-      exposure: "plein-soleil",
-      watering: "Arroser régulièrement pour garder le substrat frais, particulièrement en pot et par temps chaud. Éviter l'eau stagnante et le refroidissement des racines.",
-      soil: "Terreau fertile et drainant, dans un pot percé ou une terre de jardin enrichie.",
-      hardiness: "Très sensible au froid ; planter dehors après les dernières gelées et protéger dès que les nuits deviennent fraîches.",
-      pruning: "Pincer les extrémités et récolter les feuilles régulièrement. Supprimer les fleurs si l'on souhaite privilégier le feuillage.",
+    "summary": "Le basilic pourpre est une forme de basilic doux au feuillage teinté de violet. Ses besoins sont proches du basilic commun : chaleur, soleil, sol fertile et arrosages réguliers sans excès.",
+    "care": {
+      "exposure": "soleil",
+      "watering": "Garder le substrat frais pendant la croissance ; arroser au pied lorsque la surface commence à sécher. Éviter les excès d'eau et le mouillage répété du feuillage.",
+      "soil": "Substrat riche et drainant, en pot percé ou en pleine terre réchauffée.",
+      "hardiness": "Plante annuelle très frileuse ; installer après les dernières gelées et protéger des nuits fraîches.",
+      "pruning": "Pincer les tiges pour favoriser la ramification et retirer les fleurs si l'on souhaite privilégier le feuillage."
     },
-    sources: [{ title: "RHS – How to grow basil", url: "https://www.rhs.org.uk/herbs/basil/grow-your-own" }],
+    "sources": [
+      {
+        "title": "RHS – Basil: grow your own",
+        "url": "https://www.rhs.org.uk/herbs/basil/grow-your-own"
+      },
+      {
+        "title": "University of Minnesota Extension – Growing basil",
+        "url": "https://extension.umn.edu/vegetables/growing-basil"
+      }
+    ]
   },
   "aromatiques-003-ocimum-africanum": {
-    summary: "Basilic citron au parfum frais et citronné, cultivé pour ses feuilles aromatiques. Comme les autres basilics, il pousse pendant la saison chaude et ne tolère pas le gel.",
-    care: {
-      exposure: "plein-soleil",
-      watering: "Maintenir le substrat frais par des arrosages réguliers, sans détremper les racines. Surveiller particulièrement les cultures en pot pendant les fortes chaleurs.",
-      soil: "Terreau riche, léger et drainant.",
-      hardiness: "Plante frileuse à cultiver dehors uniquement par temps doux ; rentrer ou protéger avant les nuits froides.",
-      pruning: "Pincer les jeunes tiges au-dessus d'une paire de feuilles pour favoriser la ramification et retarder la floraison.",
+    "summary": "Le basilic citron est un basilic aromatique dont les feuilles dégagent une note citronnée. Comme les autres basilics, il demande chaleur et lumière et se cultive généralement comme une annuelle dans les régions tempérées.",
+    "care": {
+      "exposure": "soleil",
+      "watering": "Arroser régulièrement pour garder une légère fraîcheur, sans détremper le substrat. En pot, vérifier plus souvent en période chaude et vider la soucoupe.",
+      "soil": "Terre légère, fertile et bien drainée ; un pot percé convient très bien.",
+      "hardiness": "Très sensible au froid et au gel. Cultiver à l'extérieur pendant la saison chaude ou en pot à rentrer à l'abri.",
+      "pruning": "Pincer les jeunes pousses pour densifier la plante et retirer les fleurs lorsque l'on recherche surtout les feuilles."
     },
-    sources: [{ title: "RHS – How to grow basil", url: "https://www.rhs.org.uk/herbs/basil/grow-your-own" }],
+    "sources": [
+      {
+        "title": "RHS – Basil: grow your own",
+        "url": "https://www.rhs.org.uk/herbs/basil/grow-your-own"
+      },
+      {
+        "title": "Kew – Ocimum × africanum",
+        "url": "https://powo.science.kew.org/results?q=Ocimum%20africanum"
+      }
+    ]
   },
   "aromatiques-011-mentha-piperita": {
     summary: "Menthe vivace très aromatique, issue d'un hybride, utilisée en cuisine et en infusion. Ses rhizomes s'étendent rapidement ; la culture en pot permet de limiter son expansion.",
@@ -3646,26 +3709,44 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
   },
   "aromatiques-006-thymus-serpyllum": {
-    summary: "Thym serpolet (Thymus serpyllum) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    "summary": "Le thym serpolet est un thym tapissant, bas et étalé, qui forme un couvre-sol aromatique. Il convient aux rocailles, joints de dallage et sols pauvres, secs et ensoleillés.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser le temps de l'installation ; ensuite, il tolère bien la sécheresse et demande peu d'eau. En pot, laisser sécher le substrat entre deux apports.",
+      "soil": "Sol très drainant, pauvre à modérément fertile, caillouteux ou sableux. Éviter les terres lourdes et humides.",
+      "hardiness": "Rustique en sol bien drainé ; craint davantage l'humidité hivernale persistante que le froid sec.",
+      "pruning": "Après floraison, égaliser légèrement les tiges pour conserver un tapis dense et retirer les parties sèches."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    "sources": [
+      {
+        "title": "RHS – Thymus serpyllum",
+        "url": "https://www.rhs.org.uk/plants/18576/thymus-serpyllum/details"
+      },
+      {
+        "title": "Kew – Thymus serpyllum",
+        "url": "https://powo.science.kew.org/results?q=Thymus%20serpyllum"
+      }
+    ]
   },
   "aromatiques-009-salvia-elegans": {
-    summary: "Sauge ananas (Salvia elegans) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    "summary": "La sauge ananas est une sauge aromatique au feuillage odorant et aux fleurs rouges, souvent cultivée pour ses feuilles et son intérêt ornemental. Elle apprécie la chaleur et un sol drainant, mais est plus frileuse que la sauge officinale.",
+    "care": {
+      "exposure": "soleil",
+      "watering": "Arroser régulièrement pendant la croissance, surtout en pot, sans détremper la motte. Réduire les apports en hiver si la plante est conservée au frais.",
+      "soil": "Sol fertile mais drainant, enrichi en matière organique ; en pot, choisir un contenant percé et un substrat aéré.",
+      "hardiness": "Peu rustique face aux fortes gelées. En climat froid, cultiver en pot et hiverner à l'abri hors gel, ou protéger généreusement la souche.",
+      "pruning": "Pincer les jeunes pousses pour favoriser la ramification ; rabattre légèrement au printemps après l'hiver pour relancer la végétation."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    "sources": [
+      {
+        "title": "RHS – Salvia elegans",
+        "url": "https://www.rhs.org.uk/plants/16364/salvia-elegans/details"
+      },
+      {
+        "title": "NC State Extension – Salvia elegans",
+        "url": "https://plants.ces.ncsu.edu/plants/salvia-elegans/"
+      }
+    ]
   },
   "aromatiques-012-mentha-piperita-chocolate": {
     summary: "Menthe chocolat (Mentha × piperita 'Chocolate') est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
