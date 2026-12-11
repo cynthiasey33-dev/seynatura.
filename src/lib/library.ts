@@ -2003,7 +2003,7 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
       pruning: "En fin d'hiver, supprimer le bois mort et les branches faibles, puis équilibrer la ramure pour conserver un port buissonnant.",
     },
     sources: [{ title: "RHS – Rosa 'Iceberg'", url: "https://www.rhs.org.uk/plants/15973/rosa-iceberg/details" }],
-  },,
+  },
 
   "interieur-005-philodendron-hederaceum": {
     summary: "Plante tropicale grimpante ou retombante, cultivée pour ses feuilles en forme de cœur. Ses tiges peuvent être guidées sur un support ou laissées retomber.",
