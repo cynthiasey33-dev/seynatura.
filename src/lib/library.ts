@@ -2346,6 +2346,117 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     },
     sources: [{ title: "RHS – Weeping fig growing guide", url: "https://www.rhs.org.uk/plants/ficus/benjamina/growing-guide" }],
   },
+
+  "interieur-024-dracaena-reflexa-var-angustifolia": {
+    summary: "Dragonnier de Madagascar à port dressé et feuilles étroites bordées de rouge. Cette plante tropicale apprécie une pièce chaude et une lumière vive indirecte ; elle est toxique pour les animaux domestiques.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Laisser sécher les premiers centimètres du substrat avant d'arroser. Éviter l'eau stagnante et réduire les apports en hiver ; l'eau de pluie ou filtrée limite les pointes brunes liées au fluor.",
+      soil: "Substrat pour plantes vertes légèrement acide, léger et drainant, dans un pot percé.",
+      hardiness: "Tropicale et non rustique ; maintenir au chaud, à l'abri des courants d'air froids.",
+      pruning: "Rabattre les tiges trop longues au printemps ; la plante peut émettre de nouvelles pousses sous la coupe.",
+    },
+    sources: [{ title: "RHS – How to grow dracaena", url: "https://www.rhs.org.uk/plants/dracaena/how-to-grow-dracaena" }],
+  },
+  "interieur-025-dracaena-fragrans": {
+    summary: "Dragonnier tropical à tiges en canne et longues feuilles brillantes. Il supporte les conditions d'intérieur si la température reste douce et la lumière suffisante, sans soleil brûlant.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Arroser modérément pendant la croissance lorsque la surface du terreau a séché ; espacer nettement en hiver et vider la soucoupe.",
+      soil: "Terreau pour plantes vertes fertile et drainant, dans un contenant percé.",
+      hardiness: "Non rustique ; garder en intérieur chaud et éviter les températures froides.",
+      pruning: "La taille n'est pas indispensable ; raccourcir au printemps les tiges faibles ou trop hautes pour stimuler de nouvelles pousses.",
+    },
+    sources: [{ title: "RHS – Dracaena fragrans plant profile", url: "https://www.rhs.org.uk/plants/6093/dracaena-fragrans/details" }],
+  },
+  "interieur-026-howea-forsteriana": {
+    summary: "Palmier kentia à croissance lente, apprécié pour ses longues palmes arquées. Il tolère une lumière modérée et une atmosphère intérieure plus sèche que de nombreux palmiers tropicaux.",
+    care: {
+      exposure: "mi-ombre",
+      watering: "Arroser modérément pendant la croissance, sans détremper le mélange ; réduire les apports en hiver tout en évitant le dessèchement prolongé.",
+      soil: "Mélange de terreau pour plantes vertes avec écorce compostée et matière organique, drainant et stable.",
+      hardiness: "Palmier tendre ; cultiver en intérieur lumineux, à l'abri du gel.",
+      pruning: "Couper uniquement les palmes totalement sèches à leur base ; ne pas tailler les palmes encore vertes.",
+    },
+    sources: [{ title: "RHS – Howea forsteriana plant profile", url: "https://www.rhs.org.uk/plants/8845/howea-forsteriana/details" }],
+  },
+  "interieur-027-dypsis-lutescens": {
+    summary: "Palmier multipliant en touffe, souvent vendu sous le nom d'aréca. Il apprécie une lumière abondante filtrée, une bonne chaleur et une humidité ambiante régulière.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Maintenir le substrat légèrement humide en période de croissance sans laisser d'eau au fond du pot ; réduire les arrosages en hiver.",
+      soil: "Terreau pour palmiers ou plantes vertes, riche mais drainant, dans un pot percé.",
+      hardiness: "Tropical et sensible au froid ; rentrer avant les nuits fraîches et ne jamais exposer au gel.",
+      pruning: "Supprimer les palmes sèches à la base ; ne pas couper les cannes vertes pour réduire la hauteur.",
+    },
+    sources: [{ title: "RHS – Palms: indoors", url: "https://www.rhs.org.uk/plants/types/trees/indoor-palms" }],
+  },
+  "interieur-028-chamaedorea-elegans": {
+    summary: "Petit palmier de sous-bois tropical, compact et lent, adapté aux pièces lumineuses sans soleil direct. Il tolère également une ombre claire.",
+    care: {
+      exposure: "mi-ombre",
+      watering: "Arroser lorsque la surface du mélange commence à sécher ; conserver une humidité modérée sans laisser le pot baigner dans l'eau.",
+      soil: "Substrat léger, légèrement acide et drainant, dans un pot percé.",
+      hardiness: "Non rustique ; maintenir entre 10 et 27 °C environ et protéger des courants d'air froids.",
+      pruning: "Retirer les frondes entièrement sèches à leur base ; la plante pousse lentement et demande peu de taille.",
+    },
+    sources: [{ title: "RHS – How to grow chamaedorea", url: "https://www.rhs.org.uk/plants/chamaedorea/growing-guide" }],
+  },
+  "interieur-029-monstera-adansonii": {
+    summary: "Monstera grimpant ou retombant aux feuilles en cœur percées d'ovales. Il apprécie la chaleur, une lumière indirecte et une humidité ambiante modérée à élevée.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Arroser généreusement en période de croissance lorsque la surface du substrat commence à sécher ; espacer en hiver et ne pas laisser d'eau stagnante.",
+      soil: "Mélange aéré et drainant pour plantes tropicales, avec écorce et matière organique.",
+      hardiness: "Plante tropicale non rustique ; conserver au chaud et protéger du froid.",
+      pruning: "Pincer ou tailler les tiges trop longues au-dessus d'un nœud ; installer un support si l'on souhaite une croissance grimpante.",
+    },
+    sources: [{ title: "RHS – Monstera adansonii plant profile", url: "https://www.rhs.org.uk/plants/11191/monstera-adansonii/details" }],
+  },
+  "interieur-030-philodendron-birkin": {
+    summary: "Philodendron d'intérieur sélectionné pour son feuillage vert strié de crème. Comme les autres philodendrons, il préfère la lumière indirecte, la chaleur et un substrat qui ne reste jamais détrempé.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Laisser sécher les premiers centimètres du terreau avant d'arroser ; vider la soucoupe et réduire la fréquence en hiver.",
+      soil: "Mélange légèrement acide, aéré et drainant, par exemple terreau pour plantes vertes avec écorce.",
+      hardiness: "Tropical et non rustique ; garder au-dessus de 15 °C et à l'écart des courants d'air froids.",
+      pruning: "Retirer les feuilles abîmées à leur base avec un outil propre ; porter des gants, la sève peut irriter la peau.",
+    },
+    sources: [{ title: "RHS – How to grow philodendrons", url: "https://www.rhs.org.uk/plants/philodendron/growing-guide" }],
+  },
+  "interieur-031-scindapsus-pictus": {
+    summary: "Liane tropicale retombante aux feuilles mates ponctuées d'argent. Elle se cultive en suspension ou sur support, dans une pièce chaude à lumière indirecte.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Laisser sécher la partie supérieure du substrat entre deux arrosages ; éviter l'excès d'eau et espacer en hiver.",
+      soil: "Terreau pour plantes vertes allégé avec de l'écorce ou de la perlite pour améliorer l'aération.",
+      hardiness: "Plante tropicale non rustique ; protéger des températures basses et des courants d'air.",
+      pruning: "Raccourcir les lianes au-dessus d'un nœud pour densifier la plante ; les extrémités saines peuvent être bouturées.",
+    },
+    sources: [{ title: "RHS – Houseplant growing guide", url: "https://www.rhs.org.uk/plants/types/houseplants/growing-guide" }],
+  },
+  "interieur-032-syngonium-podophyllum": {
+    summary: "Plante tropicale grimpante ou retombante dont les feuilles changent de forme avec l'âge. Elle apprécie une lumière indirecte, une ambiance chaude et un substrat aéré.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Arroser lorsque la surface du terreau a commencé à sécher, puis laisser égoutter ; réduire les apports en hiver.",
+      soil: "Mélange pour plantes vertes riche en matière organique et bien drainé.",
+      hardiness: "Non rustique ; conserver en intérieur tempéré et éviter les températures inférieures à 15 °C.",
+      pruning: "Pincer les jeunes tiges pour favoriser un port compact ou guider les tiges sur un support ; porter des gants lors de la taille.",
+    },
+    sources: [{ title: "RHS – Houseplant growing guide", url: "https://www.rhs.org.uk/plants/types/houseplants/growing-guide" }],
+  },
+  "interieur-033-dieffenbachia-seguine": {
+    summary: "Plante tropicale à grandes feuilles panachées, cultivée pour son feuillage décoratif. Sa sève est irritante et la plante est toxique en cas d'ingestion : la manipuler avec précaution, loin des enfants et des animaux.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Maintenir le substrat légèrement humide en période de croissance, en laissant sécher la surface entre deux arrosages ; éviter l'eau stagnante.",
+      soil: "Terreau pour plantes vertes humifère et drainant, dans un pot percé.",
+      hardiness: "Tropicale et non rustique ; maintenir au chaud, à l'abri des courants d'air froids.",
+      pruning: "Retirer les feuilles jaunies avec des gants ; nettoyer soigneusement les outils après toute coupe à cause de la sève irritante.",
+    },
+    sources: [{ title: "RHS – Houseplant growing guide", url: "https://www.rhs.org.uk/plants/types/houseplants/growing-guide" }],
+  },
 };
 
 export const LIBRARY: LibrarySheet[] = entries.map((entry) => {
