@@ -12,7 +12,7 @@ export interface LibrarySheet {
   commonName: string;
   latinName: string;
   category: LibraryCategory;
-  status: "demo" | "verifiee";
+  status: "demo" | "verifiee" | "a_verifier";
   summary: string;
   care?: {
     exposure?: ExposureId;
@@ -3983,11 +3983,13 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
   }
 };
 
+const draftSheetIds = new Set(entries.slice(75).map((entry) => entry.id));
+
 export const LIBRARY: LibrarySheet[] = entries.map((entry) => {
   const verified = verifiedSheets[entry.id];
   return {
     ...entry,
-    status: verified ? "verifiee" : "demo",
+    status: draftSheetIds.has(entry.id) ? "a_verifier" : verified ? "verifiee" : "demo",
     summary: verified?.summary ?? "Fiche de catalogue : les conseils détaillés seront ajoutés après vérification botanique et horticole sur des sources fiables.",
     ...(verified?.care ? { care: verified.care } : {}),
     sources: verified?.sources ?? [],
