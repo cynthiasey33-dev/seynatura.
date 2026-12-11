@@ -2457,6 +2457,107 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     },
     sources: [{ title: "RHS – Houseplant growing guide", url: "https://www.rhs.org.uk/plants/types/houseplants/growing-guide" }],
   },
+
+  "interieur-034-aglaonema-commutatum": {
+    summary: "Plante tropicale à feuillage décoratif, appréciée pour sa bonne adaptation à la lumière modérée. Elle craint le froid et les excès d'eau.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Arroser lorsque les premiers centimètres du substrat ont séché. Réduire les apports en hiver et ne jamais laisser d'eau stagner dans la soucoupe.",
+      soil: "Terreau léger pour plantes vertes, enrichi d'une matière drainante.",
+      hardiness: "Plante tropicale non rustique ; conserver à l'intérieur, à l'abri des courants d'air froid.",
+    },
+    sources: [{ title: "RHS – Guide de culture des plantes d'intérieur", url: "https://www.rhs.org.uk/plants/types/houseplants/growing-guide" }],
+  },
+  "interieur-035-aspidistra-elatior": {
+    summary: "Plante vivace persistante aux longues feuilles coriaces. Elle tolère les pièces peu lumineuses et demande peu d'entretien.",
+    care: {
+      exposure: "ombre",
+      watering: "Arroser modérément lorsque la surface du terreau sèche. Espacer les arrosages en hiver et éviter l'humidité permanente.",
+      soil: "Terreau ordinaire pour plantes d'intérieur, fertile et bien drainé.",
+      hardiness: "Plus tolérante au frais que beaucoup de plantes tropicales, mais à protéger des fortes gelées en pot.",
+    },
+    sources: [{ title: "RHS – Aspidistra elatior", url: "https://www.rhs.org.uk/plants/aspidistra" }],
+  },
+  "interieur-036-nephrolepis-exaltata": {
+    summary: "Fougère tropicale au feuillage fin et retombant, qui apprécie une atmosphère humide et une lumière douce.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Maintenir le substrat légèrement humide sans le détremper. Utiliser de préférence une eau peu calcaire et augmenter l'humidité ambiante.",
+      soil: "Substrat humifère, léger et capable de retenir un peu d'humidité tout en restant aéré.",
+      hardiness: "Peu rustique ; cultiver à l'intérieur, loin des radiateurs et des courants d'air froid.",
+    },
+    sources: [{ title: "RHS – Ferns: growing guide", url: "https://www.rhs.org.uk/plants/ferns/growing-guide" }],
+  },
+  "interieur-037-asplenium-nidus": {
+    summary: "Fougère épiphyte formant une rosette de grandes frondes entières. Elle préfère une lumière tamisée et une humidité régulière.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Garder le substrat légèrement humide. Arroser au pied plutôt qu'au cœur de la rosette afin d'éviter les risques de pourriture.",
+      soil: "Mélange riche en matière organique, aéré et drainant, adapté aux fougères.",
+      hardiness: "Plante tropicale frileuse à cultiver en intérieur toute l'année sous climat tempéré.",
+    },
+    sources: [{ title: "RHS – Ferns: growing guide", url: "https://www.rhs.org.uk/plants/ferns/growing-guide" }],
+  },
+  "interieur-038-davallia-canariensis": {
+    summary: "Fougère originale dont les rhizomes écailleux et rampants débordent du pot. Elle apprécie une lumière vive indirecte et un substrat aéré.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Arroser lorsque la surface commence à sécher, sans détremper les rhizomes. Réduire les arrosages lorsque la croissance ralentit.",
+      soil: "Mélange léger et drainant, riche en matière organique, dans un pot bien percé.",
+      hardiness: "À protéger du gel ; en intérieur, éviter l'air très sec et les sources de chaleur directe.",
+    },
+    sources: [{ title: "RHS – Ferns: growing guide", url: "https://www.rhs.org.uk/plants/ferns/growing-guide" }],
+  },
+  "interieur-039-ceropegia-woodii": {
+    summary: "Plante succulente retombante aux petites feuilles en forme de cœur, adaptée aux suspensions et aux endroits lumineux.",
+    care: {
+      exposure: "lumiere-vive",
+      watering: "Laisser sécher largement le substrat entre deux arrosages. En hiver, arroser peu et toujours vider l'excédent d'eau.",
+      soil: "Mélange pour cactus et succulentes, très drainant, dans un contenant percé.",
+      hardiness: "Plante frileuse ; garder à l'intérieur et éviter les températures basses.",
+    },
+    sources: [{ title: "RHS – Guide de culture des plantes d'intérieur", url: "https://www.rhs.org.uk/plants/types/houseplants/growing-guide" }],
+  },
+  "interieur-040-hoya-carnosa": {
+    summary: "Liane tropicale persistante aux feuilles charnues et aux bouquets de fleurs cireuses et parfumées. Elle fleurit mieux avec une bonne luminosité.",
+    care: {
+      exposure: "lumiere-vive",
+      watering: "Laisser sécher une partie du substrat entre les arrosages. Réduire en hiver et éviter de déplacer la plante lorsque les boutons floraux apparaissent.",
+      soil: "Substrat très aéré et drainant, de type mélange pour plantes épiphytes.",
+      hardiness: "Non rustique ; cultiver en intérieur et protéger du froid.",
+    },
+    sources: [{ title: "RHS – Hoya growing guide", url: "https://www.rhs.org.uk/plants/hoya/growing-guide" }],
+  },
+  "interieur-041-hoya-lanceolata-subsp-bella": {
+    summary: "Petit hoya retombant aux feuilles fines et aux fleurs étoilées. Il apprécie une lumière vive filtrée et un substrat aéré.",
+    care: {
+      exposure: "lumiere-vive",
+      watering: "Arroser lorsque le substrat a commencé à sécher en surface. Ne pas laisser le pot dans l'eau et réduire les apports en hiver.",
+      soil: "Mélange léger, aéré et très drainant, adapté aux hoyas.",
+      hardiness: "Plante tropicale frileuse à conserver en intérieur.",
+    },
+    sources: [{ title: "RHS – Hoya growing guide", url: "https://www.rhs.org.uk/plants/hoya/growing-guide" }],
+  },
+  "interieur-042-peperomia-obtusifolia": {
+    summary: "Petite plante tropicale compacte aux feuilles épaisses et brillantes. Elle préfère une lumière indirecte et supporte mieux un léger manque d'eau qu'un excès.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Laisser sécher le substrat sur quelques centimètres avant d'arroser. Réduire nettement les apports en période froide.",
+      soil: "Terreau léger mélangé à des éléments drainants, dans un pot percé.",
+      hardiness: "Non rustique ; maintenir à température intérieure stable.",
+    },
+    sources: [{ title: "RHS – Peperomia growing guide", url: "https://www.rhs.org.uk/plants/peperomia/growing-guide" }],
+  },
+  "interieur-043-peperomia-argyreia": {
+    summary: "Peperomia compact au feuillage arrondi marqué de bandes argentées rappelant une pastèque. Il demande une lumière douce et des arrosages mesurés.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Laisser sécher la partie supérieure du substrat avant d'arroser. Éviter l'eau stagnante et les arrosages trop fréquents.",
+      soil: "Substrat léger et aéré, bien drainé, dans un pot percé.",
+      hardiness: "Plante tropicale non rustique à cultiver en intérieur.",
+    },
+    sources: [{ title: "RHS – Peperomia growing guide", url: "https://www.rhs.org.uk/plants/peperomia/growing-guide" }],
+  },
 };
 
 export const LIBRARY: LibrarySheet[] = entries.map((entry) => {
