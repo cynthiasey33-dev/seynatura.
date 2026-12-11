@@ -2003,6 +2003,126 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
       pruning: "En fin d'hiver, supprimer le bois mort et les branches faibles, puis équilibrer la ramure pour conserver un port buissonnant.",
     },
     sources: [{ title: "RHS – Rosa 'Iceberg'", url: "https://www.rhs.org.uk/plants/15973/rosa-iceberg/details" }],
+  },,
+
+  "interieur-005-philodendron-hederaceum": {
+    summary: "Plante tropicale grimpante ou retombante, cultivée pour ses feuilles en forme de cœur. Ses tiges peuvent être guidées sur un support ou laissées retomber.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Arroser lorsque les premiers centimètres du terreau commencent à sécher. Réduire les apports en hiver et ne pas laisser d'eau dans la soucoupe.",
+      soil: "Terreau pour plantes d'intérieur aéré et bien drainé, dans un pot percé.",
+      hardiness: "Plante tropicale à garder en intérieur ; maintenir une température douce et éviter les courants d'air froids.",
+      pruning: "Pincer ou raccourcir les tiges trop longues au-dessus d'un nœud pour favoriser une plante plus dense.",
+    },
+    sources: [{ title: "RHS – How to grow philodendrons", url: "https://www.rhs.org.uk/plants/philodendron/growing-guide" }],
+  },
+  "interieur-007-dracaena-trifasciata": {
+    summary: "Plante succulente persistante aux feuilles dressées, épaisses et graphiques. Elle stocke l'eau dans ses feuilles et tolère des conditions lumineuses variées.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Laisser sécher complètement le substrat avant d'arroser. En hiver, espacer fortement les arrosages ; l'excès d'eau favorise la pourriture.",
+      soil: "Substrat pour cactus ou succulentes, très drainant, dans un pot percé.",
+      hardiness: "Plante frileuse : cultiver en intérieur et rentrer avant toute période froide si elle a été sortie en été.",
+      pruning: "Retirer à la base les feuilles abîmées ou desséchées avec un outil propre.",
+    },
+    sources: [{ title: "RHS – How to grow sansevierias", url: "https://www.rhs.org.uk/plants/sansevieria/growing-guide" }],
+  },
+  "interieur-009-pilea-peperomioides": {
+    summary: "Petite plante d'intérieur reconnaissable à ses feuilles rondes portées par de longs pétioles. Elle apprécie une lumière vive indirecte et un substrat qui ne reste pas détrempé.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Arroser lorsque les premiers centimètres du terreau sont secs. Vider la soucoupe et éviter les arrosages trop fréquents.",
+      soil: "Terreau pour plantes d'intérieur léger et drainant ; choisir un pot juste un peu plus grand que la motte.",
+      hardiness: "À garder dans une pièce tempérée, à l'abri des courants d'air froids et des températures basses.",
+      pruning: "Retirer les feuilles jaunies. Les rejets peuvent être séparés lorsqu'ils sont suffisamment développés et enracinés.",
+    },
+    sources: [
+      { title: "RHS – Pilea", url: "https://www.rhs.org.uk/plants/pilea" },
+      { title: "RHS – How to grow pilea", url: "https://www.rhs.org.uk/plants/pilea/how-to-grow-pilea" },
+    ],
+  },
+  "agrumes-002-citrus-meyeri": {
+    summary: "Citronnier compact aux fleurs blanches parfumées et aux fruits jaune-orangé. Comme les autres agrumes cultivés en pot, il demande du soleil, un substrat drainant et un hivernage lumineux hors gel.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Au printemps et en été, arroser régulièrement pour garder le substrat légèrement humide. En hiver, laisser sécher partiellement la surface avant d'arroser et ne jamais laisser d'eau stagner.",
+      soil: "Substrat pour agrumes ou terreau à base de terre, enrichi d'un matériau drainant ; pot percé indispensable.",
+      hardiness: "Peu rustique en climat tempéré : hiverner dans une véranda ou une serre lumineuse et fraîche, hors gel. Les besoins exacts dépendent des conditions et du cultivar.",
+      pruning: "Taille légère en fin d'hiver pour aérer la ramure et retirer les rameaux mal placés ; éviter les tailles sévères.",
+    },
+    sources: [
+      { title: "RHS – Citrus × meyeri", url: "https://www.rhs.org.uk/plants/112976/citrus-%C3%97-meyeri/details" },
+      { title: "RHS – How to grow citrus fruit", url: "https://www.rhs.org.uk/fruit/citrus/grow-your-own" },
+    ],
+  },
+  "agrumes-006-citrus-australasica": {
+    summary: "Agrume australien épineux appelé citron caviar, apprécié pour ses petits fruits allongés contenant des vésicules juteuses. La RHS recommande une culture en pot sous abri frais ou tempéré, avec une sortie estivale.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Pendant la croissance, arroser régulièrement pour maintenir le substrat légèrement humide et surveiller les pots par temps chaud. Réduire les arrosages en hiver sans laisser sécher durablement la motte.",
+      soil: "Substrat de culture en pot à base de terreau, enrichi de grit ou d'un matériau drainant ; le mélange doit rester drainant.",
+      hardiness: "La RHS le classe H3 dans les conditions britanniques : prévoir un hivernage protégé du gel, en serre ou véranda fraîche et lumineuse.",
+      pruning: "Taille légère pour conserver une forme équilibrée et retirer le bois mort ; attention aux épines.",
+    },
+    sources: [{ title: "RHS – Citrus australasica (finger lime)", url: "https://www.rhs.org.uk/plants/243579/citrus-australasica-f/details" }],
+  },
+  "agrumes-008-citrus-junos": {
+    summary: "Agrume appelé yuzu, cultivé pour son zeste très aromatique et ses fruits jaune-orangé. Il forme un arbuste ou petit arbre épineux et persistant, à installer au soleil dans un emplacement abrité.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Maintenir le sol frais mais bien drainé, surtout pendant l'installation et les périodes sèches. En pot, surveiller plus souvent l'humidité du substrat.",
+      soil: "Sol ou substrat fertile, frais mais drainant ; la RHS indique une tolérance aux sols argileux, limoneux ou sableux si le drainage est correct.",
+      hardiness: "La RHS le classe H4 dans les conditions britanniques. Choisir un emplacement abrité et protéger les sujets en pot lors des fortes périodes de froid.",
+      pruning: "Supprimer le bois mort et les branches qui se croisent ; tenir compte des épines lors de la taille.",
+    },
+    sources: [{ title: "RHS – Citrus × junos (yuzu)", url: "https://www.rhs.org.uk/plants/21997/citrus-%C3%97-junos/details" }],
+  },
+  "aromatiques-005-thymus-citriodorus": {
+    summary: "Petit sous-arbrisseau persistant au feuillage aromatique citronné, utilisé en cuisine et apprécié pour ses fleurs estivales. Il préfère le plein soleil et les sols bien drainés.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Arroser à la plantation puis modérément pendant les périodes sèches. En pot, laisser sécher le substrat entre deux arrosages et éviter l'humidité hivernale persistante.",
+      soil: "Sol léger, plutôt neutre à calcaire et très bien drainé. En terre lourde, cultiver en pot ou sur une zone surélevée et drainante.",
+      hardiness: "La RHS indique une rusticité H5 pour le cultivar 'Lemon' ; protéger surtout de l'excès d'humidité en hiver.",
+      pruning: "Tailler légèrement après la floraison pour garder une touffe compacte, sans couper profondément dans le vieux bois.",
+    },
+    sources: [{ title: "RHS – Thymus citriodorus 'Lemon'", url: "https://www.rhs.org.uk/plants/344844/thymus-citriodorus-lemon/details" }],
+  },
+  "aromatiques-008-salvia-officinalis": {
+    summary: "Sous-arbrisseau aromatique persistant aux feuilles gris-vert très parfumées. Cette sauge culinaire aime les emplacements ensoleillés et les sols légers qui ne restent pas humides.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Arroser après plantation puis pendant les longues périodes sèches. Une fois installée, elle tolère la sécheresse ; en pot, arroser lorsque le substrat a séché.",
+      soil: "Sol modérément fertile, léger et bien drainé. En sol argileux humide, préférer une culture en pot ou surélevée.",
+      hardiness: "Vivace persistante rustique dans de nombreuses régions tempérées ; protéger des sols gorgés d'eau en hiver.",
+      pruning: "Récolter régulièrement les jeunes feuilles. Tailler légèrement au printemps pour maintenir un port compact et supprimer le bois mort.",
+    },
+    sources: [
+      { title: "RHS – Salvia officinalis", url: "https://www.rhs.org.uk/plants/16356/salvia-officinalis/details" },
+      { title: "RHS – How to grow sage", url: "https://www.rhs.org.uk/herbs/sage/grow-your-own" },
+    ],
+  },
+  "rosiers-004-rosa-queen-elizabeth": {
+    summary: "Grand rosier floribunda au port dressé et vigoureux, pouvant atteindre environ 2,2 m. Il produit des bouquets de grandes fleurs doubles rose clair, parfumées, de l'été au début de l'automne.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Arroser au pied pendant l'installation et les périodes sèches, en maintenant le sol frais sans le détremper.",
+      soil: "Sol fertile, frais mais bien drainé. La RHS indique une tolérance aux sols crayeux, argileux ou sableux.",
+      hardiness: "La RHS le classe H6 dans les conditions britanniques ; adapter la protection aux conditions locales et à la culture en pot ou en pleine terre.",
+      pruning: "En fin d'hiver, supprimer le bois mort et les branches faibles, puis raccourcir les pousses pour équilibrer la forme buissonnante.",
+    },
+    sources: [{ title: "RHS – Rosa 'Queen Elizabeth'", url: "https://www.rhs.org.uk/plants/89616/rosa-queen-elizabeth/details" }],
+  },
+  "rosiers-005-rosa-the-fairy": {
+    summary: "Rosier couvre-sol compact et étalé, d'environ 60 cm de haut, portant de nombreux petits bouquets de fleurs doubles rose clair. Sa floraison se renouvelle de l'été à l'automne.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Arroser au pied après plantation et pendant les périodes sèches, surtout les premières années. Éviter de maintenir le sol détrempé.",
+      soil: "Sol frais mais bien drainé. La RHS indique une tolérance aux sols argileux, limoneux, sableux ou crayeux si le drainage est adapté.",
+      hardiness: "Rosier de jardin adapté aux conditions tempérées ; éviter les emplacements où l'eau stagne en hiver.",
+      pruning: "En fin d'hiver, supprimer le bois mort et éclaircir légèrement. Une taille légère permet de conserver un port compact.",
+    },
+    sources: [{ title: "RHS – Rosa 'Fairy Rose' (The Fairy)", url: "https://www.rhs.org.uk/plants/127388/rosa-fairy-rose/details" }],
   },
 };
 
