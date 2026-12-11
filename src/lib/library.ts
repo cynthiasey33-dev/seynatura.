@@ -3396,104 +3396,204 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     ]
   },
   "agrumes-026-citrus-japonica": {
-    summary: "Kumquat ovale (Citrus japonica) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
-          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
-          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    "summary": "Le kumquat ovale produit de petits fruits oblongs dont la peau douce se mange avec la pulpe acidulée. Il apprécie une exposition très lumineuse et supporte un peu mieux le frais que les citronniers, sans être adapté aux gels sévères en pot.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser lorsque la surface du substrat sèche, plus régulièrement pendant la floraison et la fructification. Vider la soucoupe et réduire les apports en hiver.",
+      "soil": "Substrat pour agrumes fertile, légèrement acide et drainant, dans un pot percé.",
+      "hardiness": "Relativement tolérant au frais pour un agrume, mais protéger les racines en pot et hiverner hors gel lors des épisodes froids.",
+      "pruning": "Taille légère après récolte pour supprimer le bois mort et équilibrer la ramure."
     },
-    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+    "sources": [
+      {
+        "title": "RHS – Growing citrus",
+        "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own"
+      },
+      {
+        "title": "Kew – Citrus japonica",
+        "url": "https://powo.science.kew.org/results?q=Citrus%20japonica"
+      }
+    ]
   },
   "agrumes-027-citrus-microcarpa": {
-    summary: "Calamondin (Citrus × microcarpa) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
-          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
-          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    "summary": "Le calamondin est un petit agrume ornemental très florifère, donnant de nombreux fruits orange acidulés. Il se prête bien à la culture en pot, à condition de bénéficier de beaucoup de lumière et d'un hivernage lumineux.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser quand la surface du substrat commence à sécher, sans laisser la motte détrempée. Maintenir une humidité régulière en période de croissance et réduire en hiver.",
+      "soil": "Mélange pour agrumes drainant et fertile, dans un contenant percé. Éviter les substrats lourds.",
+      "hardiness": "Frileux : rentrer avant les gelées et conserver dans un emplacement lumineux, frais à tempéré, hors gel.",
+      "pruning": "Pincer ou tailler légèrement après la fructification pour garder une silhouette compacte ; retirer le bois mort."
     },
-    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+    "sources": [
+      {
+        "title": "RHS – Growing citrus",
+        "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own"
+      },
+      {
+        "title": "NC State Extension – × Citrofortunella microcarpa",
+        "url": "https://plants.ces.ncsu.edu/plants/citrofortunella-microcarpa/"
+      }
+    ]
   },
   "agrumes-028-citrus-floridana": {
-    summary: "Limequat (Citrus × floridana) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
-          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
-          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    "summary": "Le limequat est un hybride de lime et de kumquat, produisant de petits fruits acidulés utilisables comme des citrons verts. Il combine une certaine tolérance au frais avec un besoin marqué de soleil et de drainage.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser lorsque les premiers centimètres sèchent, davantage en période chaude et de fructification. Laisser égoutter et espacer les arrosages pendant l'hivernage.",
+      "soil": "Substrat pour agrumes léger, fertile et drainant, en pot percé. Ne pas laisser d'eau stagnante.",
+      "hardiness": "Plus tolérant au frais que le lime pur, mais les sujets en pot restent vulnérables aux gels prolongés. Protéger ou hiverner hors gel.",
+      "pruning": "Taille légère au printemps pour retirer le bois mort et maintenir une ramure aérée."
     },
-    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+    "sources": [
+      {
+        "title": "UF/IFAS – Limequat",
+        "url": "https://edis.ifas.ufl.edu/topic_citrus"
+      },
+      {
+        "title": "RHS – Growing citrus",
+        "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own"
+      }
+    ]
   },
   "agrumes-029-poncirus-trifoliata": {
-    summary: "Citronnier épineux (Poncirus trifoliata) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
-          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
-          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    "summary": "Le Poncirus trifoliata, anciennement classé parmi les agrumes, est un arbuste caduc très épineux aux fruits jaunes aromatiques mais très amers. Il est nettement plus rustique que les agrumes cultivés pour leurs fruits.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser après plantation pour favoriser l'enracinement ; une fois établi, il tolère des périodes sèches modérées. En pot, surveiller davantage l'humidité.",
+      "soil": "Sol ordinaire à fertile, bien drainé ; tolère une gamme de sols plus large que les agrumes frileux.",
+      "hardiness": "Très rustique pour un agrume apparenté, adapté à la pleine terre dans de nombreuses régions tempérées. Les jeunes plants gagnent à être protégés la première année.",
+      "pruning": "Tailler en fin d'hiver si nécessaire pour structurer l'arbuste ; attention aux longues épines."
     },
-    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+    "sources": [
+      {
+        "title": "NC State Extension – Poncirus trifoliata",
+        "url": "https://plants.ces.ncsu.edu/plants/poncirus-trifoliata/"
+      },
+      {
+        "title": "Kew – Poncirus trifoliata",
+        "url": "https://powo.science.kew.org/results?q=Poncirus%20trifoliata"
+      }
+    ]
   },
   "agrumes-030-citrus-insitorum-carrizo": {
-    summary: "Citrange 'Carrizo' (Citrus × insitorum 'Carrizo') est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
-          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
-          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    "summary": "Le citrange 'Carrizo' est principalement utilisé comme porte-greffe des agrumes, plutôt que comme arbre fruitier de jardin. Sa fiche est donc destinée à expliquer son rôle horticole et ses exigences de culture en pépinière.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "En pépinière, maintenir le substrat uniformément frais sans saturation ; adapter les arrosages à la croissance et au drainage du contenant.",
+      "soil": "Substrat de pépinière aéré, fertile et drainant. Le choix du sol dépend du porte-greffe et du cultivar greffé.",
+      "hardiness": "La tolérance au froid et aux sols dépend du porte-greffe, mais ne pas confondre celle du Carrizo avec celle de la variété greffée.",
+      "pruning": "Conduire le jeune porte-greffe sur une tige saine ; supprimer les pousses concurrentes avant le greffage."
     },
-    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+    "sources": [
+      {
+        "title": "UC Riverside – Citrus rootstocks",
+        "url": "https://citrusvariety.ucr.edu/"
+      },
+      {
+        "title": "UF/IFAS – Citrus rootstocks",
+        "url": "https://edis.ifas.ufl.edu/topic_citrus"
+      }
+    ]
   },
   "agrumes-031-citrus-georgiana": {
-    summary: "Citrangequat (Citrus × georgiana) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
-          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
-          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    "summary": "Le citrangequat est un hybride complexe apparenté aux agrumes, recherché pour ses petits fruits acidulés et sa meilleure tolérance au frais que les limes classiques. L'identification horticole de ce taxon et des cultivars commercialisés peut varier.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser quand la surface sèche, en maintenant une humidité régulière en période de croissance. Éviter l'eau stagnante et réduire les arrosages en hiver.",
+      "soil": "Substrat pour agrumes bien drainé, légèrement acide, dans un pot percé.",
+      "hardiness": "La rusticité varie selon l'hybride et le cultivar ; protéger les plantes en pot lors des gelées et éviter les expositions froides et ventées.",
+      "pruning": "Taille légère pour retirer le bois mort et équilibrer la ramure ; supprimer les rejets du porte-greffe."
     },
-    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+    "sources": [
+      {
+        "title": "Kew – Citrus relatives and taxonomy",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "RHS – Growing citrus",
+        "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own"
+      }
+    ]
   },
   "agrumes-032-poncirus-trifoliata": {
-    summary: "Oranger trifolié (Poncirus trifoliata) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
-          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
-          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    "summary": "L'oranger trifolié est un arbuste caduc et très épineux, surtout utilisé comme porte-greffe pour les agrumes. Ses fruits sont décoratifs mais très amers ; sa grande qualité est sa rusticité.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser régulièrement la première saison après plantation. Une fois établi en pleine terre, il demande peu d'arrosage hors sécheresse prolongée.",
+      "soil": "Sol bien drainé, ordinaire à fertile ; éviter les sols durablement gorgés d'eau.",
+      "hardiness": "Très rustique par rapport aux agrumes classiques. Convient à la pleine terre en climat tempéré, avec une protection des jeunes sujets si nécessaire.",
+      "pruning": "Peut être conduit en arbuste défensif ou en petit arbre ; tailler en fin d'hiver avec des gants épais à cause des épines."
     },
-    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+    "sources": [
+      {
+        "title": "NC State Extension – Poncirus trifoliata",
+        "url": "https://plants.ces.ncsu.edu/plants/poncirus-trifoliata/"
+      },
+      {
+        "title": "Kew – Poncirus trifoliata",
+        "url": "https://powo.science.kew.org/results?q=Poncirus%20trifoliata"
+      }
+    ]
   },
   "agrumes-033-citrus-bergamia": {
-    summary: "Bergamotier (Citrus bergamia) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
-          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
-          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    "summary": "Le bergamotier est cultivé surtout pour l'huile essentielle contenue dans l'écorce de ses fruits parfumés. Cet agrume méditerranéen exige chaleur, soleil et protection contre le froid.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser lorsque la surface du substrat sèche, sans laisser d'eau dans la soucoupe. Maintenir une humidité régulière en croissance, puis réduire en hiver.",
+      "soil": "Substrat pour agrumes fertile, légèrement acide et drainant, dans un pot percé.",
+      "hardiness": "Très sensible au gel ; culture en pot recommandée en climat frais, avec hivernage lumineux hors gel.",
+      "pruning": "Taille légère après récolte ou en fin d'hiver pour aérer et retirer le bois mort."
     },
-    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+    "sources": [
+      {
+        "title": "Kew – Citrus bergamia",
+        "url": "https://powo.science.kew.org/results?q=Citrus%20bergamia"
+      },
+      {
+        "title": "RHS – Growing citrus",
+        "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own"
+      }
+    ]
   },
   "agrumes-034-citrus-aurantium": {
-    summary: "Bigaradier (Citrus × aurantium) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
-          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
-          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    "summary": "Le bigaradier, ou oranger amer, est un agrume vigoureux dont les fruits servent notamment aux marmelades et à la parfumerie. Il est également utilisé comme porte-greffe et supporte un peu mieux le frais que l'oranger doux.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser lorsque la surface sèche pendant la croissance, sans détremper les racines. Réduire les apports en hiver et laisser égoutter.",
+      "soil": "Sol fertile, profond et drainant ; en pot, substrat spécial agrumes dans un contenant percé.",
+      "hardiness": "Plus tolérant au frais que certains agrumes, mais sensible aux gelées marquées. Protéger en pot et hiverner hors gel en région froide.",
+      "pruning": "Tailler légèrement pour former une charpente équilibrée et supprimer les branches mortes ou les rejets sous greffe."
     },
-    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+    "sources": [
+      {
+        "title": "RHS – Growing citrus",
+        "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own"
+      },
+      {
+        "title": "Kew – Citrus × aurantium",
+        "url": "https://powo.science.kew.org/results?q=Citrus%20aurantium"
+      }
+    ]
   },
   "agrumes-035-citrus-sinensis-tarocco": {
-    summary: "Oranger 'Tarocco' (Citrus × sinensis 'Tarocco') est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "En pot, arroser lorsque la surface du substrat commence à sécher, plus souvent en période chaude et de fructification. Vider la soucoupe et réduire les apports en hiver sans laisser la motte se dessécher complètement.",
-          "soil": "Substrat spécial agrumes ou mélange fertile, légèrement acide et très drainant. Pot percé indispensable ; rempoter au printemps si les racines occupent le contenant.",
-          "hardiness": "La rusticité varie fortement selon l'espèce et le cultivar. En Gironde, protéger les agrumes en pot des épisodes de gel et hiverner les plus frileux en local lumineux hors gel."
+    "summary": "'Tarocco' est une orange sanguine italienne, appréciée pour sa chair juteuse et sa coloration qui dépend notamment des conditions de maturation. Elle réclame un emplacement chaud et ensoleillé et une protection hivernale.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser régulièrement en croissance et pendant le grossissement des fruits lorsque la surface sèche ; réduire en hiver et éviter l'eau stagnante.",
+      "soil": "Substrat fertile pour agrumes, légèrement acide et bien drainé, en pot percé.",
+      "hardiness": "Sensible au gel. Hiverner en local lumineux hors gel ; des nuits fraîches sans gel peuvent contribuer à la coloration des oranges sanguines.",
+      "pruning": "Taille légère après récolte pour supprimer le bois mort et aérer la ramure sans éliminer trop de pousses fructifères."
     },
-    sources: [{"title":"RHS – How to grow citrus fruit","url":"https://www.rhs.org.uk/fruit/citrus/grow-your-own"}],
+    "sources": [
+      {
+        "title": "UC ANR – Citrus varieties",
+        "url": "https://ucanr.edu/sites/alternativefruits/files/221211.pdf"
+      },
+      {
+        "title": "RHS – Growing citrus",
+        "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own"
+      }
+    ]
   },
   "agrumes-036-citrus-clementina": {
     summary: "Clémentinier 'Fine' (Citrus × clementina) est un agrume à cultiver en situation très lumineuse et ensoleillée. En pot, surveiller l'arrosage, le drainage et la protection hivernale selon sa sensibilité au froid.",
