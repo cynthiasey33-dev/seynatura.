@@ -4308,7 +4308,7 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
       watering: "Arroser au pied pendant l’installation et les périodes sèches. Pailler pour conserver la fraîcheur et éviter les arrosages sur les feuilles.",
       soil: "Sol profond, fertile et bien drainé, enrichi en matière organique. Prévoir un support robuste et guider les branches principales.",
       hardiness: "Rosier grimpant adapté aux jardins tempérés. Protéger les jeunes sujets et les cultures en pot lors des fortes gelées.",
-      pruning: "Pal isser les branches principales en éventail ou presque à l’horizontale. En fin d’hiver, supprimer le bois mort et raccourcir les rameaux latéraux en conservant la charpente."
+      pruning: "Palissez les branches principales en éventail ou presque à l’horizontale. En fin d’hiver, supprimer le bois mort et raccourcir les rameaux latéraux en conservant la charpente."
     },
     sources: [{ title: "Roses Passion – Description des variétés", url: "https://www.rosespassion.ch/fileadmin/introduction/pdf-documents/catalogue_2018-2019.pdf" }, { title: "World Federation of Rose Societies – Hall of Fame", url: "https://www.worldrose.org/hall-of-fame/" }]
   },
