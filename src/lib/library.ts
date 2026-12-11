@@ -2235,6 +2235,117 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     },
     sources: [{ title: "RHS – How to grow mint", url: "https://www.rhs.org.uk/herbs/mint/grow-your-own" }],
   },
+
+  "interieur-014-anthurium-andraeanum": {
+    summary: "Plante tropicale cultivée pour ses spathes colorées et son feuillage persistant. Elle demande une lumière vive indirecte, de la chaleur et un substrat aéré.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Arroser lorsque la surface du substrat commence à sécher. Réduire les apports en hiver et ne jamais laisser d'eau stagner dans la soucoupe.",
+      soil: "Mélange léger, humifère et très drainant, adapté aux plantes épiphytes ; pot percé indispensable.",
+      hardiness: "Plante tropicale non rustique ; protéger du froid et maintenir une température intérieure douce.",
+      pruning: "Retirer les fleurs fanées et les feuilles jaunies à leur base avec un outil propre.",
+    },
+    sources: [{ title: "RHS – Anthurium growing guide", url: "https://www.rhs.org.uk/plants/anthurium/growing-guide" }],
+  },
+  "interieur-015-phalaenopsis": {
+    summary: "Orchidée épiphyte largement cultivée en intérieur. Ses racines ont besoin d'air et d'un substrat spécifique, tandis que ses feuilles préfèrent une lumière vive sans soleil brûlant.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Arroser lorsque les racines deviennent gris argenté et que le substrat a presque séché ; égoutter complètement et éviter l'eau au cœur des feuilles.",
+      soil: "Écorces de pin calibrées ou substrat spécial orchidées épiphytes, dans un pot bien drainé.",
+      hardiness: "Non rustique ; culture en intérieur tempéré, à l'abri des courants d'air froids.",
+      pruning: "Après floraison, couper la hampe sèche à sa base ; une hampe encore verte peut parfois refleurir.",
+    },
+    sources: [{ title: "RHS – Moth orchids: growing guide", url: "https://www.rhs.org.uk/plants/phalaenopsis/growing-guide" }],
+  },
+  "interieur-016-schlumbergera": {
+    summary: "Cactus épiphyte forestier qui fleurit généralement en automne ou en hiver. Contrairement aux cactus désertiques, il apprécie un substrat humifère et des arrosages suivis pendant sa croissance.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Maintenir le mélange légèrement humide pendant la croissance et la floraison, sans détremper ; espacer les arrosages après floraison.",
+      soil: "Substrat pour cactus épiphytes, riche en matière organique mais drainant.",
+      hardiness: "Non rustique ; protéger du gel et éviter les fortes chaleurs prolongées.",
+      pruning: "Pincer ou détacher quelques segments après floraison pour favoriser une ramification compacte.",
+    },
+    sources: [{ title: "RHS – Christmas cactus growing guide", url: "https://www.rhs.org.uk/plants/schlumbergera/growing-guide" }],
+  },
+  "interieur-017-hatiora-gaertneri": {
+    summary: "Cactus épiphyte de forêt humide, souvent appelé cactus de Pâques pour sa floraison printanière. Il préfère une lumière filtrée et un substrat aéré qui ne sèche pas complètement en période de croissance.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Arroser lorsque la surface commence à sécher, puis laisser égoutter ; réduire les apports pendant le repos après floraison.",
+      soil: "Mélange pour cactus épiphytes, humifère et drainant, en pot percé.",
+      hardiness: "Peu rustique ; cultiver hors gel et éviter les températures très basses.",
+      pruning: "Supprimer les segments abîmés et raccourcir légèrement après floraison si nécessaire.",
+    },
+    sources: [{ title: "RHS – Hatiora gaertneri plant profile", url: "https://www.rhs.org.uk/plants/hatiora" }],
+  },
+  "interieur-018-crassula-ovata": {
+    summary: "Plante succulente arbustive aux feuilles charnues, adaptée à une pièce très lumineuse. Elle stocke l'eau dans ses feuilles et redoute surtout les excès d'arrosage.",
+    care: {
+      exposure: "soleil",
+      watering: "Laisser sécher presque entièrement le substrat entre deux arrosages ; arroser moins souvent en hiver.",
+      soil: "Terreau pour plantes grasses et cactus, très drainant, avec un pot percé.",
+      hardiness: "Gélive ; possible sortie estivale progressive, puis rentrée avant les nuits froides.",
+      pruning: "Tailler au printemps pour équilibrer la silhouette ; laisser sécher les plaies avant un arrosage important.",
+    },
+    sources: [{ title: "RHS – Crassula ovata plant profile", url: "https://www.rhs.org.uk/plants/ crassula-ovata" }],
+  },
+  "interieur-019-aloe-vera": {
+    summary: "Succulente en rosette dont les feuilles épaisses retiennent l'eau. Elle demande beaucoup de lumière et un substrat minéral drainant, avec des arrosages espacés.",
+    care: {
+      exposure: "soleil",
+      watering: "Laisser sécher complètement le substrat avant d'arroser ; réduire fortement les apports en hiver et ne pas remplir le cœur de la rosette.",
+      soil: "Mélange pour cactus et succulentes, enrichi en éléments minéraux drainants.",
+      hardiness: "Non rustique ; protéger du gel et rentrer la plante avant les températures froides.",
+      pruning: "Retirer les feuilles sèches à la base ; prélever les rejets lorsqu'ils sont suffisamment développés.",
+    },
+    sources: [{ title: "RHS – Aloe vera plant profile", url: "https://www.rhs.org.uk/plants/aloe-vera" }],
+  },
+  "interieur-020-haworthiopsis-attenuata": {
+    summary: "Petite succulente en rosette reconnaissable à ses bandes blanches en relief. Elle tolère une lumière vive mais préfère être protégée du soleil brûlant derrière une vitre.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Laisser sécher le substrat entre les arrosages ; apporter très peu d'eau en hiver.",
+      soil: "Substrat minéral pour cactus et succulentes, très drainant, dans un petit pot percé.",
+      hardiness: "Gélive ; conserver en intérieur lumineux et à l'abri du gel.",
+      pruning: "Retirer les feuilles desséchées et séparer les rejets au printemps ou en période de croissance.",
+    },
+    sources: [{ title: "RHS – Haworthiopsis attenuata plant profile", url: "https://www.rhs.org.uk/plants/haworthiopsis-attenuata" }],
+  },
+  "interieur-021-echeveria-elegans": {
+    summary: "Succulente formant une rosette compacte de feuilles pâles. Une lumière très abondante aide à conserver une forme régulière et un port dense.",
+    care: {
+      exposure: "soleil",
+      watering: "Arroser à fond puis laisser sécher complètement le substrat ; éviter de mouiller durablement le cœur de la rosette.",
+      soil: "Substrat pour cactus et succulentes, très drainant et plutôt minéral.",
+      hardiness: "Résistance au froid limitée ; protéger du gel et hiverner au sec dans un endroit lumineux.",
+      pruning: "Retirer les feuilles basses sèches et supprimer les hampes florales fanées.",
+    },
+    sources: [{ title: "RHS – Echeveria elegans plant profile", url: "https://www.rhs.org.uk/plants/echeveria-elegans" }],
+  },
+  "interieur-022-ficus-lyrata": {
+    summary: "Arbre tropical apprécié pour ses grandes feuilles coriaces en forme de violon. Il se développe mieux dans une pièce lumineuse, stable et sans déplacements fréquents.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Arroser lorsque les premiers centimètres du substrat ont séché ; vider la soucoupe et adapter la fréquence à la saison.",
+      soil: "Terreau pour plantes vertes enrichi d'éléments drainants, dans un contenant percé.",
+      hardiness: "Plante tropicale non rustique ; éviter les températures basses et les courants d'air froids.",
+      pruning: "Supprimer les feuilles abîmées ; étêter au printemps si l'on souhaite contrôler la hauteur, avec protection contre le latex.",
+    },
+    sources: [{ title: "RHS – Ficus lyrata plant profile", url: "https://www.rhs.org.uk/plants/ficus-lyrata" }],
+  },
+  "interieur-023-ficus-benjamina": {
+    summary: "Petit arbre persistant tropical aux rameaux souples et au feuillage fin. Il apprécie une lumière abondante et une place stable, car les changements brusques peuvent provoquer la chute des feuilles.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Arroser lorsque la surface du terreau sèche légèrement ; maintenir une humidité régulière sans excès d'eau.",
+      soil: "Terreau pour plantes vertes, fertile et drainant, dans un pot percé.",
+      hardiness: "Non rustique ; maintenir en intérieur lumineux et à température régulière.",
+      pruning: "Tailler au printemps pour équilibrer la ramure ; le latex peut être irritant, porter des gants.",
+    },
+    sources: [{ title: "RHS – Weeping fig growing guide", url: "https://www.rhs.org.uk/plants/ficus/benjamina/growing-guide" }],
+  },
 };
 
 export const LIBRARY: LibrarySheet[] = entries.map((entry) => {
