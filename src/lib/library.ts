@@ -4289,6 +4289,117 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     },
     sources: [{ title: "Meilland – Pierre Arditi® Meicalanq", url: "https://meilland.com/catalogue/pierre-arditi-meicalanq/" }, { title: "Cerdys – Rosier Pierre Arditi", url: "https://cerdys.fr/rosier-pierre-arditi-8792/" }]
   },
+
+  "rosiers-011-rosa-papa-meilland": {
+    summary: "Papa Meilland est un rosier buisson à grandes fleurs, célèbre pour ses roses rouge velouté très parfumées. Il produit généralement ses fleurs en plusieurs vagues et apprécie une situation ensoleillée.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Arroser au pied à la plantation puis régulièrement pendant les périodes sèches, sans mouiller le feuillage. En pot, vérifier fréquemment l’humidité du substrat.",
+      soil: "Sol profond, fertile, humifère et bien drainé. Enrichir la terre avec du compost mûr avant plantation et éviter les sols asphyxiants.",
+      hardiness: "Rosier de jardin rustique en conditions tempérées ; protéger le point de greffe des fortes gelées et la motte des pots en hiver.",
+      pruning: "En fin d’hiver, supprimer le bois mort et les branches faibles, puis raccourcir les tiges principales pour former un buisson aéré. Retirer les fleurs fanées pendant la saison."
+    },
+    sources: [{ title: "World Federation of Rose Societies – Hall of Fame", url: "https://www.wrc2018.dk/download/WFRS%20TRIENNIAL%20REPORT%20-%20%202015%20-%202018%20for%20Denmark.pdf" }]
+  },
+  "rosiers-012-rosa-eden-rose": {
+    summary: "Eden Rose® (Pierre de Ronsard®, MEIviolin) est un rosier grimpant aux grandes fleurs très doubles, blanc crème et rose tendre, d’allure ancienne. Il se palisse sur un support et fleurit par vagues durant la belle saison.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Arroser au pied pendant l’installation et les périodes sèches. Pailler pour conserver la fraîcheur et éviter les arrosages sur les feuilles.",
+      soil: "Sol profond, fertile et bien drainé, enrichi en matière organique. Prévoir un support robuste et guider les branches principales.",
+      hardiness: "Rosier grimpant adapté aux jardins tempérés. Protéger les jeunes sujets et les cultures en pot lors des fortes gelées.",
+      pruning: "Pal isser les branches principales en éventail ou presque à l’horizontale. En fin d’hiver, supprimer le bois mort et raccourcir les rameaux latéraux en conservant la charpente."
+    },
+    sources: [{ title: "Roses Passion – Description des variétés", url: "https://www.rosespassion.ch/fileadmin/introduction/pdf-documents/catalogue_2018-2019.pdf" }, { title: "World Federation of Rose Societies – Hall of Fame", url: "https://www.worldrose.org/hall-of-fame/" }]
+  },
+  "rosiers-013-rosa-westerland": {
+    summary: "Westerland est un rosier arbustif vigoureux, parfois conduit en petit grimpant, aux grandes fleurs semi-doubles orange cuivré à abricot, légèrement parfumées. Sa floraison est remontante et son feuillage vert brillant.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Arroser au pied à la plantation et pendant les sécheresses prolongées. Maintenir une fraîcheur régulière sans excès d’eau, surtout en sol lourd.",
+      soil: "Sol ordinaire à fertile, profond et drainé. Il apprécie une terre enrichie en compost mais supporte mal l’eau stagnante.",
+      hardiness: "Rosier robuste et rustique pour le jardin tempéré. En situation exposée, installer un support si les longues pousses sont conduites en grimpant.",
+      pruning: "En fin d’hiver, retirer le bois mort et les branches faibles. Tailler modérément pour équilibrer l’arbuste ; guider et attacher les longues pousses si on le conduit contre un support."
+    },
+    sources: [{ title: "Parcs et Jardins de l’Oise – Bulletin n°106", url: "https://www.parcsetjardins.fr/data/diaries//files/bulletin-oise-n106-ete-2022.pdf" }, { title: "Roses Passion – Description des variétés", url: "https://www.rosespassion.ch/fileadmin/introduction/pdf-documents/catalogue_2018-2019.pdf" }]
+  },
+  "rosiers-014-rosa-leonardo-da-vinci": {
+    summary: "Leonardo da Vinci® est un rosier à massif compact, aux fleurs rose Bengale très doubles, en petits bouquets. Ses fleurs résistent bien à la pluie et son feuillage est réputé sain ; il peut être conduit en petit grimpant dans les climats chauds.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Arroser au pied à la plantation et en période sèche. En pleine croissance, maintenir un sol frais sans le détremper ; espacer les apports lorsque le rosier est bien installé.",
+      soil: "Sol de jardin fertile, profond et bien drainé. Incorporer du compost mûr à la plantation et éviter les zones compactées.",
+      hardiness: "Rosier de massif adapté aux jardins tempérés. En pot, protéger les racines lors des épisodes de gel important.",
+      pruning: "En fin d’hiver, supprimer le bois mort et les tiges qui se croisent, puis raccourcir les branches pour garder un port compact. Supprimer les fleurs fanées pour soutenir la remontée."
+    },
+    sources: [{ title: "Meilland – Leonardo da Vinci® Meideauri", url: "https://meilland.com/catalogue/leonardo-da-vinci-meideauri/" }]
+  },
+  "rosiers-015-rosa-ballerina": {
+    summary: "Ballerina est un rosier arbustif hybride de musc, au port souple, couvert de bouquets de petites fleurs simples rose tendre à cœur blanc. Il fleurit abondamment et tolère une ombre légère.",
+    care: {
+      exposure: "soleil-mi-ombre",
+      watering: "Arroser après plantation puis pendant les longues périodes sèches. Une fois établi, il demande peu d’eau supplémentaire ; pailler le pied en été si le sol sèche vite.",
+      soil: "Sol ordinaire, humifère et bien drainé. Il s’adapte à différents sols de jardin et préfère éviter les terres durablement détrempées.",
+      hardiness: "Arbuste rustique adapté aux jardins tempérés. Les sujets en pot sont plus sensibles au gel au niveau des racines.",
+      pruning: "Après la floraison ou à la sortie de l’hiver, supprimer le bois mort et éclaircir légèrement. Éviter les tailles sévères qui détruisent son port naturellement souple."
+    },
+    sources: [{ title: "Parcs et Jardins de l’Oise – Bulletin n°106", url: "https://www.parcsetjardins.fr/data/diaries//files/bulletin-oise-n106-ete-2022.pdf" }, { title: "RHS – Roses: choosing the best", url: "https://www.rhs.org.uk/plants/roses/choosing-the-best" }]
+  },
+  "rosiers-016-rosa-félicité-et-perpétue": {
+    summary: "Félicité et Perpétue est un rosier liane ancien, très vigoureux, aux petites fleurs doubles blanc crème réunies en bouquets abondants. Sa floraison est unique, généralement en début d’été, et peut être suivie de petits fruits décoratifs.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Arroser au pied pendant la première année et lors des sécheresses prolongées. Une fois bien enraciné, il tolère mieux les périodes sèches.",
+      soil: "Sol profond, ordinaire à fertile et bien drainé. Prévoir beaucoup d’espace et un support solide, car ses longues tiges peuvent atteindre plusieurs mètres.",
+      hardiness: "Rosier liane ancien généralement rustique. Protéger surtout les jeunes plants lors de leur premier hiver.",
+      pruning: "Ne pas tailler comme un rosier remontant : il fleurit sur le bois formé l’année précédente. Après la floraison, supprimer seulement le bois mort, les tiges trop âgées ou celles qui gênent."
+    },
+    sources: [{ title: "Società Italiana della Camelia – Collezione Rosa", url: "https://www.soihs.it/soi/gruppi_di_lavoro/collezioni_vegetali_specializzate/collezioni_censite/rose.aspx" }, { title: "Susi Garden – Rose rampicanti", url: "https://www.susigarden.com/public/media/categorie/catalogo/Rose_Rampicanti_2021.pdf" }]
+  },
+  "rosiers-017-rosa-albertine": {
+    summary: "Albertine est un rosier liane ancien et vigoureux, aux grandes fleurs doubles rose saumoné, délicatement parfumées. Sa floraison est spectaculaire mais non remontante, concentrée au début de l’été.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Arroser au pied pendant l’installation et en cas de sécheresse prolongée. Une fois établi, il supporte des périodes plus sèches ; pailler le pied les premiers étés.",
+      soil: "Sol profond, fertile et bien drainé. Prévoir un emplacement spacieux et un support solide pour ses longues branches.",
+      hardiness: "Rosier ancien rustique en pleine terre. Les jeunes sujets gagnent à être protégés lors des premiers hivers très froids.",
+      pruning: "Floraison sur le bois de l’année précédente : tailler juste après la floraison si nécessaire, en conservant les jeunes branches qui porteront les fleurs suivantes. Supprimer le bois mort."
+    },
+    sources: [{ title: "Roses Passion – Description des variétés", url: "https://www.rosespassion.ch/fileadmin/introduction/pdf-documents/catalogue_2018-2019.pdf" }, { title: "Roseraies Tschanz – Catalogue 2024", url: "https://www.roseraiestschanz.com/fileadmin/introduction/catalog/catalogue_2024_165x230.pdf" }]
+  },
+  "rosiers-018-rosa-veilchenblau": {
+    summary: "Veilchenblau est un rosier liane ancien, presque sans épines, aux bouquets de fleurs semi-doubles violet pourpré qui évoluent vers le mauve puis le gris-lilas. Sa floraison est unique en début d’été.",
+    care: {
+      exposure: "soleil-mi-ombre",
+      watering: "Arroser au pied pendant l’enracinement et les sécheresses prolongées. Une fois installé, il supporte une certaine sécheresse ; éviter toutefois un dessèchement prolongé en pot.",
+      soil: "Sol ordinaire, profond et bien drainé. Laisser suffisamment d’espace aux longues tiges et prévoir un support adapté.",
+      hardiness: "Rosier liane ancien rustique. Il convient à la pleine terre dans la plupart des jardins tempérés.",
+      pruning: "Comme il fleurit sur le bois de l’année précédente, intervenir après la floraison. Supprimer les branches mortes ou trop âgées et conserver les jeunes pousses vigoureuses."
+    },
+    sources: [{ title: "Vivai Michelini – Rose rampicanti antiche", url: "https://www.vivaimichelini.it/vivaio/rose/" }]
+  },
+  "rosiers-019-rosa-ghislaine-de-féligonde": {
+    summary: "Ghislaine de Féligonde est un rosier liane souple, presque sans épines, portant de nombreux petits bouquets de fleurs qui passent du jaune abricot au crème puis au blanc. Il peut être conduit en grimpant ou en grand arbuste et présente une bonne remontée.",
+    care: {
+      exposure: "soleil-mi-ombre",
+      watering: "Arroser à la plantation puis lors des sécheresses prolongées. Il tolère une exposition ombragée et des conditions assez variées ; en pot, surveiller davantage l’humidité.",
+      soil: "Peu exigeant, il accepte de nombreux sols de jardin à condition qu’ils soient drainés. Enrichir à la plantation avec du compost mûr.",
+      hardiness: "Rosier liane décrit comme très rustique et robuste. Il s’adapte à différentes expositions, y compris au nord, même si la floraison peut être moins remontante.",
+      pruning: "Taille peu nécessaire. Si besoin, intervenir en février-mars au démarrage de la végétation pour supprimer le bois mort et maîtriser le volume ; palisser les longues branches souples."
+    },
+    sources: [{ title: "Meilland Richardier – Ghislaine de Féligonde", url: "https://www.meillandrichardier.com/rosiers/rosier-grimpant-liane-ghislaine-de-feligonde.html" }]
+  },
+  "rosiers-020-rosa-albéric-barbier": {
+    summary: "Albéric Barbier est un rosier liane ancien, vigoureux et presque persistant en climat doux, aux fleurs semi-doubles blanc ivoire légèrement parfumées. Sa floraison est unique et abondante au printemps ou au début de l’été.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Arroser au pied pendant la première année et en période de sécheresse prolongée. Une fois établi, il tolère mieux les périodes sèches.",
+      soil: "Sol profond, ordinaire à fertile et bien drainé. Prévoir une grande surface de palissage : ses longues tiges peuvent couvrir plusieurs mètres.",
+      hardiness: "Rosier liane vigoureux et rustique, mais son feuillage peut persister seulement en climat doux. Protéger les jeunes sujets les premiers hivers.",
+      pruning: "Floraison sur le bois de l’année précédente : tailler juste après la floraison. Supprimer le bois mort et les vieilles branches devenues improductives, sans rabattre au printemps."
+    },
+    sources: [{ title: "Roses Passion – Description des variétés", url: "https://www.rosespassion.ch/fileadmin/introduction/pdf-documents/catalogue_2018-2019.pdf" }, { title: "Roseraies Tschanz – Catalogue 2024", url: "https://www.roseraiestschanz.com/fileadmin/introduction/catalog/catalogue_2024_165x230.pdf" }]
+  },
 };
 
 const draftSheetIds = new Set(entries.slice(75).map((entry) => entry.id));
