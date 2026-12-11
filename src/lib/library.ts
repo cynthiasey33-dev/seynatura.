@@ -4233,6 +4233,62 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     },
     sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing"}],
   },
+
+  "rosiers-006-rosa-bonica": {
+    summary: "Bonica 82 est un rosier arbustif très florifère, au port buissonnant et aux bouquets de fleurs rose tendre qui pâlissent en s’ouvrant. Il convient aux massifs, bordures et grandes potées.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Arroser au pied après plantation puis lors des périodes sèches, particulièrement les deux premières saisons. En pot, surveiller le dessèchement plus fréquent.",
+      soil: "Sol ordinaire à fertile, plutôt frais mais bien drainé. Il tolère différents sols, y compris argileux, à condition que l’eau ne stagne pas.",
+      hardiness: "Rosier réputé rustique ; Meilland indique une résistance au froid jusqu’à environ -15 °C pour Bonica 82. En pot, protéger la motte lors des fortes gelées.",
+      pruning: "En fin d’hiver, supprimer le bois mort et les branches faibles, aérer le centre et raccourcir les pousses selon la forme souhaitée. Supprimer les bouquets fanés en saison pour encourager la remontée."
+    },
+    sources: [{ title: "Meilland – Bonica 82", url: "https://www.meillandrichardier.com/rosier-tige-bonica.html" }, { title: "World Federation of Rose Societies – Hall of Fame", url: "https://www.worldrose.org/hall-of-fame/" }]
+  },
+  "rosiers-007-rosa-sally-holmes": {
+    summary: "Sally Holmes est un rosier arbustif hybride de musc, vigoureux et presque inerme, qui porte de grandes grappes de fleurs simples crème à blanc, avec des étamines jaunes. Il tolère une légère ombre.",
+    care: {
+      exposure: "soleil-mi-ombre",
+      watering: "Arroser au pied pendant l’installation et les sécheresses prolongées. Une fois établi, il demande des apports modérés ; éviter l’humidité permanente au niveau des racines.",
+      soil: "Sol de jardin ordinaire, fertile et drainé. Incorporer du compost mûr à la plantation si la terre est pauvre.",
+      hardiness: "Rosier arbustif adapté au jardin tempéré. Dans les régions froides, protéger les jeunes sujets et surtout les rosiers cultivés en pot.",
+      pruning: "Après la floraison ou en fin d’hiver, retirer le bois mort et les branches qui se croisent. Éclaircir légèrement sans rabattre sévèrement la charpente d’un sujet bien installé."
+    },
+    sources: [{ title: "World Federation of Rose Societies – Hall of Fame", url: "https://www.worldrose.org/hall-of-fame/" }, { title: "RHS – Roses: choosing the best", url: "https://www.rhs.org.uk/plants/roses/choosing-the-best" }]
+  },
+  "rosiers-008-rosa-new-dawn": {
+    summary: "New Dawn est un rosier grimpant ancien et vigoureux, célèbre pour ses fleurs doubles rose très pâle à reflets nacrés et son parfum fruité. Ses longues tiges souples se palissent sur une pergola, un mur ou une clôture.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Arroser au pied durant la première année et en période sèche. Pailler le sol pour conserver la fraîcheur ; éviter de mouiller régulièrement le feuillage.",
+      soil: "Sol profond, fertile et bien drainé, enrichi en compost mûr. Prévoir un support solide et de l’espace pour ses longues pousses.",
+      hardiness: "Grimpant ancien généralement rustique. Les jeunes pousses et les sujets en pot restent plus sensibles aux épisodes de gel marqué.",
+      pruning: "Pal iss er les branches principales plutôt à l’horizontale pour favoriser les rameaux florifères. Après la floraison, supprimer le bois mort et les vieilles tiges devenues improductives ; raccourcir les latérales en conservant la charpente."
+    },
+    sources: [{ title: "World Federation of Rose Societies – Hall of Fame", url: "https://www.worldrose.org/hall-of-fame/" }, { title: "Mediterranean Gardening France – Roses", url: "https://mediterraneangardening.fr/mgftest/roses/" }]
+  },
+  "rosiers-009-rosa-mme-alfred-carrière": {
+    summary: "Mme Alfred Carrière est un rosier noisette grimpant ancien, très vigoureux, aux grandes fleurs doubles blanc crème teinté de rose et au parfum prononcé. Sa floraison est remontante et ses longues branches conviennent aux arches et façades.",
+    care: {
+      exposure: "soleil-mi-ombre",
+      watering: "Arroser au pied pendant l’enracinement puis lors des sécheresses prolongées. Une fois établi, il supporte des périodes plus sèches, mais fleurit mieux avec un sol qui ne dessèche pas durablement.",
+      soil: "Sol profond, ordinaire à fertile et bien drainé. Il s’accommode d’une exposition légèrement ombragée, notamment contre un mur, tout en ayant besoin de lumière pour fleurir.",
+      hardiness: "Rosier ancien vigoureux adapté aux jardins tempérés. Choisir un emplacement abrité des vents froids et protéger les jeunes plants en cas de gel sévère.",
+      pruning: "Conduire et attacher les longues branches sur leur support. Après la grande vague de floraison, supprimer le bois mort et les branches âgées ou mal placées ; limiter les tailles fortes qui réduiraient la floraison."
+    },
+    sources: [{ title: "Société Française des Roses – Roses connues", url: "https://societefrancaisedesroses.asso.fr/fr/rosiers_et_roses/roses_connues.htm" }, { title: "Europa-Rosarium – Rosenverzeichnis 2026", url: "https://www.europa-rosarium.de/images/Europa-Rosarium/Unser-Rosarium/Wissenschaft/2026/Stand-05-2026-Rosenverzeichnis-ERS-offiziell.pdf" }]
+  },
+  "rosiers-010-rosa-pierre-arditi": {
+    summary: "Pierre Arditi® (Meicalanq) est un rosier buisson à grandes fleurs blanc pur, très doubles et intensément parfumées, aux notes fruitées de pêche et de poire. Il fleurit par vagues du printemps jusqu’aux gelées.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Arroser au pied à la plantation puis en période sèche, sans détremper le sol. En pot, contrôler régulièrement l’humidité et arroser lorsque la surface commence à sécher.",
+      soil: "Sol profond, fertile et bien drainé. Ameublir la terre avant plantation et incorporer du compost mûr ; éviter les zones où l’eau stagne en hiver.",
+      hardiness: "Rosier buisson annoncé comme rustique et résistant aux maladies par son obtenteur. En pot, protéger les racines des fortes gelées.",
+      pruning: "En fin d’hiver, supprimer le bois mort et les branches faibles puis raccourcir les tiges pour équilibrer le buisson. Retirer les fleurs fanées en saison pour favoriser les nouvelles vagues."
+    },
+    sources: [{ title: "Meilland – Pierre Arditi® Meicalanq", url: "https://meilland.com/catalogue/pierre-arditi-meicalanq/" }, { title: "Cerdys – Rosier Pierre Arditi", url: "https://cerdys.fr/rosier-pierre-arditi-8792/" }]
+  },
 };
 
 const draftSheetIds = new Set(entries.slice(75).map((entry) => entry.id));
