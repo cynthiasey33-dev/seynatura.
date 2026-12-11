@@ -41,7 +41,7 @@ function Bibliotheque() {
           <li key={s.id} className="flex flex-col gap-2 rounded-2xl border bg-card p-5 shadow-soft">
             <div className="flex items-center justify-between gap-2">
               <Badge variant="secondary">{categoryLabel(s.category)}</Badge>
-              {s.status === "demo" ? <Badge variant="outline" className="border-wood text-wood">Démo · non vérifiée</Badge> : <Badge>Vérifiée</Badge>}
+              {s.status === "a_verifier" ? <Badge variant="outline" className="border-wood text-wood">À vérifier · première version</Badge> : s.status === "demo" ? <Badge variant="outline" className="border-wood text-wood">Démo · non vérifiée</Badge> : <Badge>Vérifiée</Badge>}
             </div>
             <h2 className="text-2xl font-semibold text-primary">{s.commonName}</h2>
             <p className="text-sm italic text-muted-foreground">{s.latinName}</p>
