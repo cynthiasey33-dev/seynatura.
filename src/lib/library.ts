@@ -1940,6 +1940,70 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     },
     sources: [{ title: "RHS – Rosa 'Graham Thomas' ('Ausmas')", url: "https://www.rhs.org.uk/plants/90507/rosa-graham-thomas-ausmas-s/details" }],
   },
+  "interieur-004-epipremnum-aureum": {
+    summary: "Plante tropicale grimpante ou retombante, aux feuilles en cœur souvent panachées de jaune. Facile à cultiver en intérieur ; sa sève et ses feuilles peuvent être nocives si elles sont ingérées, tenir hors de portée des animaux et jeunes enfants.",
+    care: {
+      exposure: "lumiere-indirecte",
+      watering: "Laisser sécher les premiers centimètres du substrat avant d'arroser. Vérifier avec le doigt et ne jamais laisser le pot tremper dans l'eau.",
+      soil: "Substrat pour plantes d'intérieur aéré, légèrement acide et drainant ; pot percé indispensable.",
+      hardiness: "Plante tropicale à conserver au chaud en intérieur ; éviter les courants d'air froids et le soleil direct brûlant.",
+      pruning: "Raccourcir les tiges juste au-dessus d'un nœud si elles deviennent trop longues ; porter des gants lors de la taille.",
+    },
+    sources: [{ title: "RHS – How to grow epipremnum", url: "https://www.rhs.org.uk/plants/epipremnum/growing-guide" }],
+  },
+  "interieur-006-zamioculcas-zamiifolia": {
+    summary: "Plante tropicale à croissance lente, reconnaissable à ses tiges dressées et ses feuilles épaisses et brillantes. Ses rhizomes stockent l'eau ; plante à tenir hors de portée des animaux et des enfants car elle est nocive si elle est ingérée.",
+    care: {
+      exposure: "ombre",
+      watering: "Laisser le substrat sécher complètement entre deux arrosages. Réduire nettement les apports en hiver et vider systématiquement la soucoupe.",
+      soil: "Mélange pour plantes d'intérieur très drainant, dans un pot percé ; éviter les substrats qui restent longtemps humides.",
+      hardiness: "Plante tropicale à cultiver en intérieur sous climat tempéré ; ne supporte pas le gel.",
+      pruning: "Pas de taille de formation nécessaire ; retirer les feuilles ou tiges fanées à leur base.",
+    },
+    sources: [
+      { title: "RHS – Zamioculcas zamiifolia", url: "https://www.rhs.org.uk/plants/19185/zamioculcas-zamiifolia/details" },
+      { title: "University of Florida IFAS – ZZ Plant", url: "https://ask.ifas.ufl.edu/publication/EP480/" },
+    ],
+  },
+  "aromatiques-010-mentha-spicata": {
+    summary: "Plante aromatique vivace à rhizomes traçants, appréciée pour ses feuilles parfumées. Elle s'étend rapidement : la culture en pot permet de mieux contenir son développement.",
+    care: {
+      exposure: "mi-ombre",
+      watering: "Maintenir le substrat frais. Arroser les jeunes plants après plantation et surveiller particulièrement les pots en période chaude.",
+      soil: "Sol riche et frais, supportant une certaine humidité. En pot, utiliser un terreau fertile et un contenant percé.",
+      hardiness: "Vivace rustique ; les parties aériennes peuvent disparaître en hiver puis repartir depuis les rhizomes.",
+      pruning: "Récolter régulièrement les jeunes pousses pour favoriser une touffe dense. Après floraison, rabattre les tiges selon les besoins.",
+    },
+    sources: [
+      { title: "RHS – How to grow mint", url: "https://www.rhs.org.uk/herbs/mint/grow-your-own" },
+      { title: "RHS – Mentha spicata", url: "https://www.rhs.org.uk/plants/11055/mentha-spicata/details" },
+    ],
+  },
+  "aromatiques-023-origanum-vulgare": {
+    summary: "Plante aromatique vivace, appréciée pour ses feuilles parfumées et ses fleurs estivales attractives pour les pollinisateurs. Elle préfère les emplacements ensoleillés et les sols drainants.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Arroser à la plantation puis pendant les périodes sèches prolongées. Une fois installé, l'origan supporte des périodes plus sèches ; éviter les excès d'eau en hiver.",
+      soil: "Sol bien drainé, même relativement pauvre. En sol argileux lourd, améliorer fortement le drainage ou privilégier une culture en pot.",
+      hardiness: "Vivace rustique dans de nombreuses régions tempérées ; protéger surtout les racines de l'humidité stagnante hivernale.",
+      pruning: "Récolter les jeunes tiges pendant la croissance. Couper les anciennes tiges florales au début du printemps.",
+    },
+    sources: [
+      { title: "RHS – How to grow oregano", url: "https://www.rhs.org.uk/herbs/oregano/grow-your-own" },
+      { title: "RHS – Origanum vulgare", url: "https://www.rhs.org.uk/plants/11923/origanum-vulgare/details" },
+    ],
+  },
+  "rosiers-003-rosa-iceberg": {
+    summary: "Rosier buissonnant florifère aux bouquets de fleurs blanches doubles, légèrement parfumées, qui se renouvellent en été et en automne. La RHS indique qu'il peut pousser dans des sols argileux si le drainage est adapté.",
+    care: {
+      exposure: "plein-soleil",
+      watering: "Arroser au pied lors de la plantation et pendant les périodes sèches, surtout les premières années. Maintenir une fraîcheur régulière sans engorgement.",
+      soil: "Sol frais mais bien drainé ; tolère les sols argileux selon la RHS. En terre lourde, éviter les zones où l'eau stagne en hiver.",
+      hardiness: "Rosier de jardin adapté aux conditions tempérées ; surveiller l'humidité hivernale en sol compact.",
+      pruning: "En fin d'hiver, supprimer le bois mort et les branches faibles, puis équilibrer la ramure pour conserver un port buissonnant.",
+    },
+    sources: [{ title: "RHS – Rosa 'Iceberg'", url: "https://www.rhs.org.uk/plants/15973/rosa-iceberg/details" }],
+  },
 };
 
 export const LIBRARY: LibrarySheet[] = entries.map((entry) => {
