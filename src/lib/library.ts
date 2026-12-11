@@ -4124,500 +4124,115 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     ]
   },
   "aromatiques-031-hyssopus-officinalis": {
-    summary: "Hysope (Hyssopus officinalis) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    summary: "L’hysope est un sous-arbrisseau méditerranéen persistant à semi-persistant, apprécié pour ses feuilles aromatiques et ses épis de fleurs estivales. Elle préfère une situation chaude et ensoleillée et redoute les sols gorgés d’eau.",
+    care:     {
+      "exposure": "plein-soleil",
+      "watering": "Arroser à la plantation puis ponctuellement lors des sécheresses prolongées. Une fois installée, l’hysope tolère plutôt bien les sols secs ; éviter les arrosages fréquents.",
+      "soil": "Sol léger à ordinaire, calcaire ou neutre, impérativement bien drainé. En sol argileux, améliorer le drainage ou cultiver sur une légère butte.",
+      "hardiness": "Vivace rustique en sol drainé ; l’humidité hivernale est souvent plus problématique que le froid.",
+      "pruning": "Rabattre légèrement au printemps pour conserver une touffe compacte. Après floraison, supprimer les hampes fanées ; éviter de couper profondément dans le vieux bois."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    sources: [{"title":"RHS – Hyssopus officinalis","url":"https://www.rhs.org.uk/plants/9057/hyssopus-officinalis/details"}],
   },
   "aromatiques-032-laurus-nobilis": {
-    summary: "Laurier-sauce (Laurus nobilis) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    summary: "Le laurier-sauce est un arbuste persistant méditerranéen dont les feuilles coriaces et parfumées se récoltent toute l’année. Il se cultive en pleine terre dans un emplacement abrité ou en pot pour faciliter sa protection hivernale.",
+    care:     {
+      "exposure": "soleil-mi-ombre",
+      "watering": "En pot, arroser régulièrement pendant la croissance sans laisser d’eau stagner dans la soucoupe. En pleine terre, arroser surtout les sujets récemment plantés et en période sèche.",
+      "soil": "Sol fertile mais drainant. Éviter les terres compactes et détrempées ; en pot, choisir un contenant percé et un substrat drainant.",
+      "hardiness": "Rusticité modérée : protéger les sujets en pot lors des fortes gelées et installer les arbustes en pleine terre à l’abri des vents froids.",
+      "pruning": "Tailler au printemps ou en été pour équilibrer la silhouette et former les sujets conduits en topiaire. Éviter les tailles sévères dans le vieux bois."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    sources: [{"title":"RHS – Bay tree: growing guide","url":"https://www.rhs.org.uk/plants/bay-tree/growing-guide"}],
   },
   "aromatiques-033-borago-officinalis": {
-    summary: "Bourrache (Borago officinalis) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    summary: "La bourrache est une annuelle vigoureuse aux feuilles rugueuses et aux fleurs bleues étoilées, très visitées par les pollinisateurs. Elle se ressème facilement et préfère une place ensoleillée au jardin.",
+    care:     {
+      "exposure": "plein-soleil",
+      "watering": "Maintenir le sol frais pendant la levée et les premières semaines. Ensuite, arroser en période sèche pour soutenir la croissance ; les plants en pot sèchent plus vite.",
+      "soil": "Accepte la plupart des sols de jardin, à condition qu’ils ne restent pas détrempés. Prévoir de la place : la plante peut devenir large et haute.",
+      "hardiness": "Annuelle : elle accomplit son cycle sur une saison. Les graines peuvent passer l’hiver au jardin et germer au printemps suivant.",
+      "pruning": "Pas de taille nécessaire. Supprimer les fleurs fanées si l’on veut limiter les semis spontanés ; laisser quelques têtes mûrir pour récolter les graines."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    sources: [{"title":"RHS – How to grow borage","url":"https://www.rhs.org.uk/plants/borage/growing-guide"}],
   },
   "aromatiques-034-chamaemelum-nobile": {
-    summary: "Camomille romaine (Chamaemelum nobile) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    summary: "La camomille romaine est une vivace basse et tapissante au feuillage finement découpé et aromatique, portant des fleurs blanches à cœur jaune. Elle peut former un couvre-sol parfumé et apprécie le soleil.",
+    care:     {
+      "exposure": "plein-soleil",
+      "watering": "Arroser à l’installation puis en période de sécheresse, surtout en pot. Une fois établie, elle supporte de courtes périodes sèches mais pousse mieux dans un sol qui ne dessèche pas durablement.",
+      "soil": "Sol léger, plutôt pauvre à modérément fertile, bien drainé. Éviter les sols lourds et constamment humides.",
+      "hardiness": "Vivace rustique dans un sol bien drainé. En pot, protéger la motte des épisodes de gel intense.",
+      "pruning": "Récolter les fleurs en pleine ouverture. Après floraison, égaliser légèrement les touffes si nécessaire pour conserver un port compact."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    sources: [{"title":"RHS – Chamaemelum nobile","url":"https://www.rhs.org.uk/plants/29189/chamaemelum-nobile/details"},{"title":"RHS – How to grow chamomile","url":"https://www.rhs.org.uk/herbs/chamomile/grow-your-own?type=h"}],
   },
   "aromatiques-035-matricaria-chamomilla": {
-    summary: "Camomille allemande (Matricaria chamomilla) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    summary: "La camomille allemande est une annuelle dressée, au feuillage finement découpé et aux petites marguerites blanches à cœur jaune. Elle se sème facilement au printemps et attire les insectes pollinisateurs.",
+    care:     {
+      "exposure": "plein-soleil",
+      "watering": "Arroser après le semis pour maintenir une humidité régulière jusqu’à la levée. Ensuite, arroser en cas de sécheresse prolongée, sans détremper le sol.",
+      "soil": "Sol ordinaire, léger et bien drainé. Elle tolère les sols relativement pauvres et n’a pas besoin d’une fertilisation importante.",
+      "hardiness": "Annuelle rustique : elle termine son cycle en une saison et peut se ressemer spontanément si quelques fleurs montent en graines.",
+      "pruning": "Pas de taille. Récolter les capitules lorsqu’ils sont ouverts et laisser quelques fleurs sécher sur pied pour favoriser le semis spontané."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    sources: [{"title":"RHS – How to grow chamomile","url":"https://www.rhs.org.uk/herbs/chamomile/grow-your-own?type=h"}],
   },
   "aromatiques-036-sanguisorba-minor": {
-    summary: "Pimprenelle (Sanguisorba minor) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    summary: "La pimprenelle est une vivace rustique en rosette, aux petites feuilles arrondies au goût légèrement concombré. Elle se plaît au soleil dans un sol drainé et peut être récoltée feuille à feuille.",
+    care:     {
+      "exposure": "plein-soleil",
+      "watering": "Arroser à la plantation puis lors des sécheresses prolongées. Une fois installée, elle tolère assez bien les sols secs ; en pot, surveiller davantage l’humidité.",
+      "soil": "Sol léger à ordinaire, bien drainé, même calcaire et peu fertile. Éviter les terres lourdes gorgées d’eau en hiver.",
+      "hardiness": "Vivace rustique. Le feuillage peut ralentir ou disparaître partiellement en hiver selon le climat, puis repartir au printemps.",
+      "pruning": "Couper les hampes florales si l’on souhaite privilégier la production de feuilles. Retirer les feuilles abîmées et nettoyer la touffe en fin d’hiver."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing"}],
   },
   "aromatiques-037-agastache-foeniculum": {
-    summary: "Agastache anisée (Agastache foeniculum) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    summary: "L’agastache fenouil est une vivace aromatique dressée, aux feuilles anisées et aux longs épis de fleurs mauves très attractifs pour les pollinisateurs. Elle demande du soleil et un sol drainant.",
+    care:     {
+      "exposure": "plein-soleil",
+      "watering": "Arroser régulièrement la première saison pour favoriser l’enracinement, puis seulement lors des périodes sèches. Éviter les excès d’eau en hiver.",
+      "soil": "Sol léger, fertile sans excès, et surtout bien drainé. En terre lourde, incorporer des matériaux drainants ou planter sur butte.",
+      "hardiness": "Rusticité variable selon le drainage et les conditions hivernales. Le froid humide peut faire dépérir la souche ; protéger les pots et éviter l’eau stagnante.",
+      "pruning": "Supprimer les fleurs fanées pour prolonger l’aspect décoratif. Rabattre les tiges sèches en fin d’hiver ou au début du printemps, lorsque les nouvelles pousses apparaissent."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing"}],
   },
   "aromatiques-038-perilla-frutescens": {
-    summary: "Périlla (Perilla frutescens) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    summary: "Le shiso (Perilla frutescens) est une aromatique annuelle cultivée pour ses feuilles très parfumées, vertes ou pourpres selon les formes. Il apprécie la chaleur et un sol frais mais drainé.",
+    care:     {
+      "exposure": "soleil-mi-ombre",
+      "watering": "Maintenir le substrat légèrement frais pendant la croissance, surtout en pot et par temps chaud. Arroser au pied lorsque la surface commence à sécher.",
+      "soil": "Sol humifère, fertile et drainant, qui conserve une certaine fraîcheur. Éviter l’engorgement et les substrats qui sèchent complètement.",
+      "hardiness": "Plante annuelle gélive : installer dehors après les dernières gelées et récolter avant les premiers froids.",
+      "pruning": "Pincer les extrémités pour favoriser la ramification et retarder la floraison. Récolter régulièrement les feuilles ; laisser monter quelques plants en graines uniquement si l’on souhaite les semer."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing"}],
   },
   "aromatiques-039-armoracia-rusticana": {
-    summary: "Raifort (Armoracia rusticana) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    summary: "Le raifort est une vivace très rustique cultivée pour sa grosse racine charnue et piquante. Il développe de grandes feuilles et s’étend facilement à partir de fragments de racines : choisir soigneusement son emplacement.",
+    care:     {
+      "exposure": "soleil-mi-ombre",
+      "watering": "Arroser en période sèche pour obtenir des racines bien développées, surtout en sol léger. Maintenir une humidité régulière sans laisser le terrain saturé.",
+      "soil": "Sol profond, meuble, fertile et bien drainé, sans cailloux gênant le développement des racines. Ameublir profondément avant plantation.",
+      "hardiness": "Vivace très rustique, qui reste en place au jardin et repart chaque année.",
+      "pruning": "Supprimer les feuilles abîmées. Récolter les racines à partir de l’automne, généralement après le ralentissement de la végétation ; contenir les repousses si la plante s’étend trop."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing"}],
   },
   "aromatiques-040-allium-ursinum": {
-    summary: "Ail des ours (Allium ursinum) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    summary: "L’ail des ours est une vivace bulbeuse de sous-bois, qui pousse au printemps et entre en dormance en été. Il préfère une exposition ombragée et un sol riche en humus, frais au printemps.",
+    care:     {
+      "exposure": "ombre",
+      "watering": "Maintenir le sol frais pendant la croissance printanière, surtout en période sèche. Réduire les arrosages lorsque le feuillage jaunit et que la plante entre en dormance.",
+      "soil": "Sol humifère, riche en matière organique, frais et bien drainé, à l’image d’un sous-bois. Incorporer du compost mûr et pailler avec des feuilles.",
+      "hardiness": "Vivace bulbeuse rustique. Le feuillage disparaît naturellement en été ; les bulbes restent au repos dans le sol.",
+      "pruning": "Ne pas tailler le feuillage avant son jaunissement naturel : il recharge les bulbes. Supprimer les hampes florales uniquement si l’on veut limiter les semis."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing"}],
   },
-  "rosiers-006-rosa-bonica": {
-    summary: "Rosier 'Bonica' (Rosa 'Bonica') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-007-rosa-sally-holmes": {
-    summary: "Rosier 'Sally Holmes' (Rosa 'Sally Holmes') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-008-rosa-new-dawn": {
-    summary: "Rosier 'New Dawn' (Rosa 'New Dawn') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-009-rosa-mme-alfred-carrière": {
-    summary: "Rosier 'Mme Alfred Carrière' (Rosa 'Mme Alfred Carrière') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-010-rosa-pierre-arditi": {
-    summary: "Rosier 'Pierre Arditi' (Rosa 'Pierre Arditi') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-011-rosa-papa-meilland": {
-    summary: "Rosier 'Papa Meilland' (Rosa 'Papa Meilland') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-012-rosa-eden-rose": {
-    summary: "Rosier 'Eden Rose' (Rosa 'Eden Rose') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-013-rosa-westerland": {
-    summary: "Rosier 'Westerland' (Rosa 'Westerland') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-014-rosa-leonardo-da-vinci": {
-    summary: "Rosier 'Leonardo da Vinci' (Rosa 'Leonardo da Vinci') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-015-rosa-ballerina": {
-    summary: "Rosier 'Ballerina' (Rosa 'Ballerina') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-016-rosa-félicité-et-perpétue": {
-    summary: "Rosier 'Félicité et Perpétue' (Rosa 'Félicité et Perpétue') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-017-rosa-albertine": {
-    summary: "Rosier 'Albertine' (Rosa 'Albertine') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-018-rosa-veilchenblau": {
-    summary: "Rosier 'Veilchenblau' (Rosa 'Veilchenblau') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-019-rosa-ghislaine-de-féligonde": {
-    summary: "Rosier 'Ghislaine de Féligonde' (Rosa 'Ghislaine de Féligonde') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-020-rosa-albéric-barbier": {
-    summary: "Rosier 'Alberic Barbier' (Rosa 'Albéric Barbier') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-021-rosa-sombreuil": {
-    summary: "Rosier 'Sombreuil' (Rosa 'Sombreuil') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-022-rosa-zéphirine-drouhin": {
-    summary: "Rosier 'Zéphirine Drouhin' (Rosa 'Zéphirine Drouhin') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-023-rosa-madame-isaac-pereire": {
-    summary: "Rosier 'Madame Isaac Pereire' (Rosa 'Madame Isaac Pereire') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-024-rosa-charles-de-mills": {
-    summary: "Rosier 'Charles de Mills' (Rosa 'Charles de Mills') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-025-rosa-cardinal-de-richelieu": {
-    summary: "Rosier 'Cardinal de Richelieu' (Rosa 'Cardinal de Richelieu') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-026-rosa-jacques-cartier": {
-    summary: "Rosier 'Jacques Cartier' (Rosa 'Jacques Cartier') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-027-rosa-comte-de-chambord": {
-    summary: "Rosier 'Comte de Chambord' (Rosa 'Comte de Chambord') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-028-rosa-reine-des-violettes": {
-    summary: "Rosier 'Reine des Violettes' (Rosa 'Reine des Violettes') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-029-rosa-rose-de-rescht": {
-    summary: "Rosier 'Rose de Rescht' (Rosa 'Rose de Rescht') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-030-rosa-ferdinand-pichard": {
-    summary: "Rosier 'Ferdinand Pichard' (Rosa 'Ferdinand Pichard') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-031-rosa-paul-s-himalayan-musk": {
-    summary: "Rosier 'Paul's Himalayan Musk' (Rosa 'Paul's Himalayan Musk') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-032-rosa-wedding-day": {
-    summary: "Rosier 'Wedding Day' (Rosa 'Wedding Day') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-033-rosa-gloire-de-dijon": {
-    summary: "Rosier 'Gloire de Dijon' (Rosa 'Gloire de Dijon') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-034-rosa-mme-hardy": {
-    summary: "Rosier 'Mme Hardy' (Rosa 'Mme Hardy') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-035-rosa-stanwell-perpetual": {
-    summary: "Rosier 'Stanwell Perpetual' (Rosa 'Stanwell Perpetual') est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-036-rosa-rugosa": {
-    summary: "Rosier rugueux (Rosa rugosa) est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-037-rosa-spinosissima": {
-    summary: "Rosier pimprenelle (Rosa spinosissima) est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-038-rosa-gallica": {
-    summary: "Rosier de France (Rosa gallica) est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-039-rosa-moschata": {
-    summary: "Rosier musqué (Rosa moschata) est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  },
-  "rosiers-040-rosa-canina": {
-    summary: "Rosier des chiens (Rosa canina) est un rosier de jardin. Prévoir une exposition ensoleillée, un sol profond et drainé, puis adapter la taille à son port et à son caractère remontant ou non.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser au pied lors de la plantation puis pendant les périodes sèches, surtout les deux premières années et en pot. Éviter de mouiller le feuillage et pailler le sol pour limiter l'évaporation.",
-          "soil": "Sol profond, fertile et bien drainé, enrichi de matière organique mûre. Éviter les sols durablement détrempés et les plantations trop proches des racines concurrentes.",
-          "hardiness": "La plupart des rosiers de jardin sont rustiques, mais la résistance varie selon le groupe et le cultivar. Protéger les sujets en pot lors des fortes gelées.",
-          "pruning": "La période et l'intensité de taille dépendent du type de rosier. Pour les rosiers remontants, tailler généralement en fin d'hiver ; pour les rosiers non remontants et lianes, tailler après floraison en respectant leur mode de floraison."
-    },
-    sources: [{"title":"RHS – Roses: growing guide","url":"https://www.rhs.org.uk/plants/roses/growing-guide"}],
-  }
 };
 
 const draftSheetIds = new Set(entries.slice(75).map((entry) => entry.id));
