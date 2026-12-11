@@ -4263,7 +4263,7 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
       watering: "Arroser au pied durant la première année et en période sèche. Pailler le sol pour conserver la fraîcheur ; éviter de mouiller régulièrement le feuillage.",
       soil: "Sol profond, fertile et bien drainé, enrichi en compost mûr. Prévoir un support solide et de l’espace pour ses longues pousses.",
       hardiness: "Grimpant ancien généralement rustique. Les jeunes pousses et les sujets en pot restent plus sensibles aux épisodes de gel marqué.",
-      pruning: "Pal iss er les branches principales plutôt à l’horizontale pour favoriser les rameaux florifères. Après la floraison, supprimer le bois mort et les vieilles tiges devenues improductives ; raccourcir les latérales en conservant la charpente."
+      pruning: "Palissez les branches principales plutôt à l’horizontale pour favoriser les rameaux florifères. Après la floraison, supprimer le bois mort et les vieilles tiges devenues improductives ; raccourcir les latérales en conservant la charpente."
     },
     sources: [{ title: "World Federation of Rose Societies – Hall of Fame", url: "https://www.worldrose.org/hall-of-fame/" }, { title: "Mediterranean Gardening France – Roses", url: "https://mediterraneangardening.fr/mgftest/roses/" }]
   },
