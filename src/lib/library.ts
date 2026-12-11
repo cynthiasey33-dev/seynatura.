@@ -2349,15 +2349,24 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     ]
   },
   "aromatiques-011-mentha-piperita": {
-    summary: "Menthe vivace très aromatique, issue d'un hybride, utilisée en cuisine et en infusion. Ses rhizomes s'étendent rapidement ; la culture en pot permet de limiter son expansion.",
-    care: {
-      exposure: "mi-ombre",
-      watering: "Maintenir le sol frais, surtout en pot et pendant les périodes chaudes. Arroser lorsque la surface commence à sécher.",
-      soil: "Sol riche, humifère et frais. En pot, utiliser un terreau fertile dans un contenant percé.",
-      hardiness: "Vivace rustique ; les tiges peuvent disparaître en hiver puis repartir depuis les rhizomes.",
-      pruning: "Récolter régulièrement les tiges et rabattre après floraison ou lorsque la touffe devient trop dense.",
+    "summary": "La menthe poivrée est une vivace aromatique issue d'un hybride de menthes, reconnaissable à son parfum puissant. Elle aime les sols frais et riches et s'étend par rhizomes ; un pot permet de la contenir.",
+    "care": {
+      "exposure": "mi-ombre",
+      "watering": "Maintenir le sol frais, surtout en été et en pot. Arroser lorsque la surface commence à sécher, sans laisser la motte se dessécher complètement.",
+      "soil": "Sol riche, humifère et frais, mais drainé. En pot, choisir un contenant assez large et surveiller l'envahissement des racines.",
+      "hardiness": "Vivace rustique ; les parties aériennes peuvent disparaître en hiver puis repartir de souche au printemps.",
+      "pruning": "Récolter régulièrement les tiges et rabattre après floraison pour favoriser de jeunes pousses. Diviser la touffe lorsqu'elle devient trop dense."
     },
-    sources: [{ title: "RHS – How to grow mint", url: "https://www.rhs.org.uk/herbs/mint/grow-your-own" }],
+    "sources": [
+      {
+        "title": "RHS – Mint: grow your own",
+        "url": "https://www.rhs.org.uk/herbs/mint/grow-your-own"
+      },
+      {
+        "title": "University of Minnesota Extension – Growing mint",
+        "url": "https://extension.umn.edu/vegetables/growing-mint"
+      }
+    ]
   },
 
   "interieur-014-anthurium-andraeanum": {
@@ -3749,103 +3758,184 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
     ]
   },
   "aromatiques-012-mentha-piperita-chocolate": {
-    summary: "Menthe chocolat (Mentha × piperita 'Chocolate') est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    "summary": "La menthe chocolat est un cultivar de menthe poivrée au parfum évoquant le chocolat et la menthe. Ses exigences de culture sont celles des menthes : sol frais, riche et une expansion vigoureuse par rhizomes.",
+    "care": {
+      "exposure": "mi-ombre",
+      "watering": "Garder le substrat frais, particulièrement pendant les fortes chaleurs. Arroser dès que la surface sèche et éviter les longues périodes de sécheresse.",
+      "soil": "Terre riche, humifère et fraîche, avec un bon drainage. La culture en pot est utile pour limiter les rhizomes traçants.",
+      "hardiness": "Vivace rustique qui repart généralement de souche au printemps. En pot, protéger le contenant des gels prolongés.",
+      "pruning": "Pincer et récolter fréquemment pour garder une touffe compacte ; rabattre les tiges défleuries et diviser si nécessaire."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    "sources": [
+      {
+        "title": "RHS – Mint: grow your own",
+        "url": "https://www.rhs.org.uk/herbs/mint/grow-your-own"
+      },
+      {
+        "title": "University of Minnesota Extension – Growing mint",
+        "url": "https://extension.umn.edu/vegetables/growing-mint"
+      }
+    ]
   },
   "aromatiques-013-mentha-spicata-var-crispa": {
-    summary: "Menthe marocaine (Mentha spicata var. crispa) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    "summary": "La menthe marocaine est une forme de menthe verte à feuilles gaufrées, traditionnellement utilisée en infusion. Elle préfère un sol frais et fertile et peut devenir envahissante lorsqu'elle est installée en pleine terre.",
+    "care": {
+      "exposure": "mi-ombre",
+      "watering": "Arroser régulièrement pour conserver une terre fraîche, surtout en pot et en été. Éviter le dessèchement prolongé.",
+      "soil": "Sol riche, humifère et frais, mais non asphyxiant. Cultiver en pot ou installer une barrière anti-rhizomes pour contenir la touffe.",
+      "hardiness": "Vivace rustique ; le feuillage peut disparaître en hiver et repousser au printemps.",
+      "pruning": "Récolter les extrémités régulièrement et rabattre après floraison pour stimuler les jeunes feuilles. Diviser les touffes au printemps si elles s'épuisent."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    "sources": [
+      {
+        "title": "RHS – Mint: grow your own",
+        "url": "https://www.rhs.org.uk/herbs/mint/grow-your-own"
+      },
+      {
+        "title": "University of Minnesota Extension – Growing mint",
+        "url": "https://extension.umn.edu/vegetables/growing-mint"
+      }
+    ]
   },
   "aromatiques-014-petroselinum-crispum": {
-    summary: "Persil plat (Petroselinum crispum) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    "summary": "Le persil plat est une plante bisannuelle généralement cultivée comme une annuelle pour ses feuilles. Il préfère une terre fertile, fraîche et une exposition lumineuse sans chaleur excessive.",
+    "care": {
+      "exposure": "soleil-mi-ombre",
+      "watering": "Maintenir une humidité régulière, surtout en pot et pendant les périodes chaudes. Arroser au pied lorsque la surface sèche, sans détremper le sol.",
+      "soil": "Sol profond, meuble, riche en matière organique et restant frais. En pot, choisir un contenant assez profond.",
+      "hardiness": "Assez rustique ; le feuillage peut ralentir ou souffrir lors de fortes gelées, mais la plante peut repartir selon les conditions.",
+      "pruning": "Couper les tiges extérieures au ras de la base pour stimuler de nouvelles feuilles. Supprimer la hampe florale lorsque l'on souhaite prolonger la récolte."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    "sources": [
+      {
+        "title": "RHS – Parsley: grow your own",
+        "url": "https://www.rhs.org.uk/herbs/parsley/grow-your-own"
+      },
+      {
+        "title": "University of Minnesota Extension – Growing parsley",
+        "url": "https://extension.umn.edu/vegetables/growing-parsley"
+      }
+    ]
   },
   "aromatiques-015-petroselinum-crispum-var-crispum": {
-    summary: "Persil frisé (Petroselinum crispum var. crispum) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    "summary": "Le persil frisé est une forme de persil cultivée pour son feuillage très découpé et frisé. Ses besoins sont proches du persil plat : une terre riche et fraîche, une lumière suffisante et des arrosages réguliers.",
+    "care": {
+      "exposure": "soleil-mi-ombre",
+      "watering": "Arroser régulièrement pour maintenir le sol frais, particulièrement en pot. Ne pas laisser la motte sécher complètement et assurer un bon écoulement de l'eau.",
+      "soil": "Terre profonde, fertile, humifère et fraîche, mais bien drainée. En pot, préférer un contenant profond.",
+      "hardiness": "Bisannuel assez rustique ; protéger les pots des gels intenses et prolongés.",
+      "pruning": "Récolter les feuilles extérieures en coupant les pétioles à la base. Retirer les hampes florales si l'on souhaite prolonger la production de feuillage."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    "sources": [
+      {
+        "title": "RHS – Parsley: grow your own",
+        "url": "https://www.rhs.org.uk/herbs/parsley/grow-your-own"
+      },
+      {
+        "title": "University of Minnesota Extension – Growing parsley",
+        "url": "https://extension.umn.edu/vegetables/growing-parsley"
+      }
+    ]
   },
   "aromatiques-016-allium-schoenoprasum": {
-    summary: "Ciboulette (Allium schoenoprasum) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    "summary": "La ciboulette est une vivace bulbeuse formant des touffes de feuilles fines et creuses, avec une floraison mauve comestible. Elle pousse bien au soleil doux ou à mi-ombre dans une terre fertile qui reste fraîche.",
+    "care": {
+      "exposure": "soleil-mi-ombre",
+      "watering": "Arroser pour maintenir une légère fraîcheur, surtout en pot et en période sèche. Laisser égoutter et éviter l'humidité stagnante.",
+      "soil": "Sol fertile, humifère et frais, mais drainé. En pot, utiliser un terreau riche dans un contenant percé.",
+      "hardiness": "Très rustique ; le feuillage peut disparaître en hiver puis repartir au printemps.",
+      "pruning": "Couper les feuilles à quelques centimètres du sol pour provoquer une repousse. Diviser les touffes tous les deux à trois ans si elles deviennent trop denses."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    "sources": [
+      {
+        "title": "RHS – Chives: grow your own",
+        "url": "https://www.rhs.org.uk/herbs/chives/grow-your-own"
+      },
+      {
+        "title": "University of Minnesota Extension – Growing chives",
+        "url": "https://extension.umn.edu/vegetables/growing-chives"
+      }
+    ]
   },
   "aromatiques-017-allium-tuberosum": {
-    summary: "Ciboule de Chine (Allium tuberosum) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    "summary": "La ciboule de Chine, ou ciboulette à l'ail, est une vivace en touffe aux feuilles plates au goût aillé et aux fleurs blanches étoilées. Elle apprécie le soleil, une terre fertile et une humidité régulière.",
+    "care": {
+      "exposure": "soleil",
+      "watering": "Arroser régulièrement en période de croissance pour éviter le dessèchement, surtout en pot. Réduire les apports en hiver lorsque la plante entre en repos.",
+      "soil": "Sol fertile, humifère et bien drainé. En pot, choisir un contenant percé et suffisamment profond.",
+      "hardiness": "Vivace assez rustique ; le feuillage peut disparaître en hiver et réapparaître au printemps.",
+      "pruning": "Récolter les feuilles au fur et à mesure en laissant une base pour la repousse. Supprimer les fleurs fanées si l'on veut limiter les semis spontanés."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    "sources": [
+      {
+        "title": "NC State Extension – Allium tuberosum",
+        "url": "https://plants.ces.ncsu.edu/plants/allium-tuberosum/"
+      },
+      {
+        "title": "Kew – Allium tuberosum",
+        "url": "https://powo.science.kew.org/results?q=Allium%20tuberosum"
+      }
+    ]
   },
   "aromatiques-018-coriandrum-sativum": {
-    summary: "Coriandre (Coriandrum sativum) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    "summary": "La coriandre est une annuelle à croissance rapide, cultivée pour ses feuilles et ses graines. Elle monte facilement en fleurs par temps chaud ou en cas de stress hydrique ; des semis échelonnés permettent de prolonger la récolte.",
+    "care": {
+      "exposure": "soleil-mi-ombre",
+      "watering": "Maintenir le sol frais par des arrosages réguliers, sans excès. La sécheresse et la chaleur accélèrent la montée en graines.",
+      "soil": "Sol léger, fertile et drainant. Semer directement en place car la coriandre supporte mal le repiquage de sa racine pivotante.",
+      "hardiness": "Annuelle de saison fraîche à tempérée ; protéger les jeunes plants des fortes gelées et privilégier les semis hors périodes de chaleur.",
+      "pruning": "Récolter les feuilles extérieures avant la floraison. Laisser quelques plants monter en graines pour récolter les graines mûres."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    "sources": [
+      {
+        "title": "RHS – Coriander: grow your own",
+        "url": "https://www.rhs.org.uk/herbs/coriander/grow-your-own"
+      },
+      {
+        "title": "University of Minnesota Extension – Growing cilantro",
+        "url": "https://extension.umn.edu/vegetables/growing-cilantro"
+      }
+    ]
   },
   "aromatiques-019-anethum-graveolens": {
-    summary: "Aneth (Anethum graveolens) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    "summary": "L'aneth est une annuelle aromatique à feuillage fin, cultivée pour ses feuilles et ses graines. Il préfère le soleil et une terre légère ; sa racine pivotante rend le semis direct préférable au repiquage.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser régulièrement au début de la croissance puis en période sèche, sans détremper le sol. Une humidité assez constante aide à retarder la montée en graines.",
+      "soil": "Sol léger, meuble et bien drainé, modérément fertile. Semer directement en place ou en pot profond.",
+      "hardiness": "Annuelle de saison douce ; semer après les fortes gelées et protéger les jeunes plants des froids marqués.",
+      "pruning": "Récolter les feuilles avant la floraison. Laisser les ombelles mûrir pour récolter les graines ou favoriser les semis spontanés."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    "sources": [
+      {
+        "title": "RHS – Dill: grow your own",
+        "url": "https://www.rhs.org.uk/herbs/dill/grow-your-own"
+      },
+      {
+        "title": "University of Minnesota Extension – Growing dill",
+        "url": "https://extension.umn.edu/vegetables/growing-dill"
+      }
+    ]
   },
   "aromatiques-020-foeniculum-vulgare": {
-    summary: "Fenouil doux (Foeniculum vulgare) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
-    care: {
-          "exposure": "plein-soleil",
-          "watering": "Arroser après plantation et pendant les périodes sèches, en laissant le sol ressuyer entre deux apports. Les espèces méditerranéennes demandent un sol plus sec ; les menthes et plantes à feuilles tendres apprécient davantage de fraîcheur.",
-          "soil": "Sol ordinaire à fertile, mais drainant. Adapter la richesse et l'humidité au type d'aromatique ; les plantes méditerranéennes préfèrent généralement un sol pauvre et très drainé.",
-          "hardiness": "La rusticité dépend de l'espèce. Protéger les aromatiques gélives en pot et éviter l'humidité hivernale persistante pour les espèces méditerranéennes.",
-          "pruning": "Récolter régulièrement les extrémités pour favoriser une croissance ramifiée. Éviter les tailles sévères dans le vieux bois des espèces qui repartent difficilement."
+    "summary": "Le fenouil doux est une vivace herbacée aromatique cultivée pour son feuillage anisé et ses graines. Il forme une plante haute et profonde, qui préfère le soleil et un sol fertile, drainé et suffisamment frais pendant sa croissance.",
+    "care": {
+      "exposure": "plein-soleil",
+      "watering": "Arroser régulièrement pendant l'installation et les périodes sèches, sans engorger le sol. En pot, surveiller le dessèchement car la plante développe une racine importante.",
+      "soil": "Sol profond, fertile, meuble et bien drainé. Prévoir de l'espace et éviter les sols compacts.",
+      "hardiness": "Vivace assez rustique en sol drainé, mais les jeunes pousses peuvent être sensibles aux fortes gelées selon le climat.",
+      "pruning": "Couper les tiges sèches en fin d'hiver. Récolter les feuilles au fur et à mesure et les graines lorsque les ombelles brunissent."
     },
-    sources: [{"title":"RHS – Herbs: growing guide","url":"https://www.rhs.org.uk/herbs/growing-guide"}],
+    "sources": [
+      {
+        "title": "RHS – Fennel: grow your own",
+        "url": "https://www.rhs.org.uk/herbs/fennel/grow-your-own"
+      },
+      {
+        "title": "Kew – Foeniculum vulgare",
+        "url": "https://powo.science.kew.org/results?q=Foeniculum%20vulgare"
+      }
+    ]
   },
   "aromatiques-021-artemisia-dracunculus": {
     summary: "Estragon français (Artemisia dracunculus) est une plante aromatique dont les besoins dépendent de son origine. Une récolte régulière aide à maintenir une touffe ou une ramure productive ; ajuster l'eau au type de feuillage et de sol.",
