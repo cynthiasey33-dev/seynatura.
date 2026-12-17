@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { toast } from "sonner";
 import { Download, Upload } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -7,6 +7,7 @@ import { Switch } from "@/components/ui/switch";
 import { Field, PageHeader, Panel, fieldClass } from "@/components/common";
 import { ConfirmDelete } from "@/components/ConfirmDelete";
 import { actions, exportJson, parseBackup, safeWrite, todayStr, useAppData, useHydrated } from "@/lib/storage";
+import { currentAccount, signIn, signOut, signUp, syncGarden } from "@/lib/cloud";
 
 export const Route = createFileRoute("/profil")({
   head: () => ({ meta: [{ title: "Profil — Seynatura" }, { name: "description", content: "Préférences et sauvegarde de vos données." }] }),
@@ -18,6 +19,45 @@ function ProfilePage() {
   const data = useAppData();
   const s = data.settings;
   const fileRef = useRef<HTMLInputElement>(null);
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [creating, setCreating] = useState(false);
+  const [account, setAccount] = useState(() => currentAccount());
+  const [cloudBusy, setCloudBusy] = useState(false);
+  const [cloudMessage, setCloudMessage] = useState("");
+  useEffect(() => { setAccount(currentAccount()); }, []);
+  const connectCloud = async () => {
+    setCloudBusy(true); setCloudMessage("");
+    try {
+      let user;
+      if (creating) {
+        const result = await signUp(email.trim(), password);
+        if (result.needsEmailConfirmation) {
+          setCloudMessage("Compte créé. Confirmez votre adresse e-mail, puis revenez vous connecter.");
+          return;
+        }
+        user = result.user;
+      } else {
+        user = await signIn(email.trim(), password);
+      }
+      setAccount(user);
+      const synced = await syncGarden(data);
+      actions.replaceAll(synced.data);
+      const messages = { uploaded: "Votre jardin a été sauvegardé dans le cloud.", restored: "Votre jardin cloud a été restauré sur cet appareil.", merged: "Vos jardins local et cloud ont été fusionnés et sauvegardés.", unchanged: "Jardin synchronisé." };
+      setCloudMessage(messages[synced.direction]);
+    } catch (error) {
+      setCloudMessage(error instanceof Error ? error.message : "Connexion impossible.");
+    } finally { setCloudBusy(false); }
+  };
+  const synchronize = async () => {
+    setCloudBusy(true); setCloudMessage("");
+    try {
+      const synced = await syncGarden(data);
+      actions.replaceAll(synced.data);
+      setCloudMessage(synced.direction === "restored" ? "Jardin restauré depuis le cloud." : synced.direction === "merged" ? "Jardins fusionnés et sauvegardés." : "Jardin sauvegardé dans le cloud.");
+    } catch (error) { setCloudMessage(error instanceof Error ? error.message : "Synchronisation impossible."); }
+    finally { setCloudBusy(false); }
+  };
   const set = (p: Partial<typeof s>) => safeWrite(() => actions.updateSettings(p), (m) => toast.error(m));
 
   const download = () => {
@@ -33,6 +73,27 @@ function ProfilePage() {
   return (
     <>
       <PageHeader title="Profil" subtitle="Préférences et données" />
+      <Panel title="Compte et synchronisation">
+        {account ? (
+          <div className="space-y-3">
+            <p className="text-sm">Connecté en tant que <strong>{account.email || "utilisateur Seynatura"}</strong>.</p>
+            <p className="text-sm text-muted-foreground">Vos plantes, observations, tâches et préférences peuvent être sauvegardées sur votre compte.</p>
+            <div className="flex flex-wrap gap-2">
+              <Button onClick={synchronize} disabled={cloudBusy}>{cloudBusy ? "Synchronisation…" : "Synchroniser mon jardin"}</Button>
+              <Button variant="outline" onClick={() => { signOut(); setAccount(null); setCloudMessage("Déconnecté. Les données de cet appareil sont conservées."); }}>Se déconnecter</Button>
+            </div>
+          </div>
+        ) : (
+          <div className="space-y-3">
+            <p className="text-sm text-muted-foreground">Créez un compte ou connectez-vous pour retrouver votre jardin sur vos appareils. La première synchronisation fusionne les données existantes au lieu de les effacer.</p>
+            <Field label="Adresse e-mail"><input className={fieldClass} type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} /></Field>
+            <Field label="Mot de passe"><input className={fieldClass} type="password" autoComplete={creating ? "new-password" : "current-password"} value={password} onChange={(e) => setPassword(e.target.value)} /></Field>
+            <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={creating} onChange={(e) => setCreating(e.target.checked)} /> Créer un nouveau compte</label>
+            <Button onClick={connectCloud} disabled={cloudBusy || !email.trim() || password.length < 6}>{cloudBusy ? "Connexion…" : creating ? "Créer mon compte" : "Me connecter"}</Button>
+          </div>
+        )}
+        {cloudMessage && <p role="status" className="mt-3 text-sm text-muted-foreground">{cloudMessage}</p>}
+      </Panel>
       <div className="grid gap-4 md:grid-cols-2">
         <Panel title="Préférences">
           {hydrated && (
