@@ -149,3 +149,39 @@ export async function syncGarden(localData: AppData): Promise<{ data: AppData; d
   if (!put.ok) throw new Error("La fusion a réussi localement, mais la sauvegarde cloud a échoué.");
   return { data: merged, direction: "merged" };
 }
+
+export type PremiumLibrarySheet = {
+  slug: string;
+  scientific_name: string;
+  common_names: string[];
+  description: string;
+  sunlight?: { exposure?: string };
+  watering?: { guidance?: string };
+  soil?: { guidance?: string };
+  seasonal_care?: { pruning?: string };
+  climate_notes?: { hardiness?: string };
+  sources: { title: string; url?: string }[];
+};
+
+export async function fetchPremiumLibrary(): Promise<{ premium: boolean; sheets: PremiumLibrarySheet[] }> {
+  const { url, key } = config();
+  const session = await validSession();
+  const response = await fetch(`${url}/functions/v1/premium-library`, {
+    method: "GET",
+    headers: {
+      apikey: key,
+      Authorization: `Bearer ${session.access_token}`,
+    },
+    cache: "no-store",
+  });
+  const result = await response.json().catch(() => ({}));
+  if (response.status === 403) return { premium: false, sheets: [] };
+  if (!response.ok) {
+    throw new Error(result.error || "Impossible de charger les fiches Premium.");
+  }
+  return {
+    premium: result.premium === true,
+    sheets: Array.isArray(result.sheets) ? result.sheets as PremiumLibrarySheet[] : [],
+  };
+}
+
