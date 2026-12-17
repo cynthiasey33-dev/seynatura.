@@ -77,7 +77,7 @@ function ProfilePage() {
         {account ? (
           <div className="space-y-3">
             <p className="text-sm">Connecté en tant que <strong>{account.email || "utilisateur Seynatura"}</strong>.</p>
-            <p className="text-sm text-muted-foreground">Vos plantes, observations, tâches et préférences peuvent être sauvegardées sur votre compte.</p>
+            <p className="text-sm text-muted-foreground">Vos plantes, observations, tâches et préférences sont sauvegardées automatiquement sur votre compte après chaque modification.</p>
             <div className="flex flex-wrap gap-2">
               <Button onClick={synchronize} disabled={cloudBusy}>{cloudBusy ? "Synchronisation…" : "Synchroniser mon jardin"}</Button>
               <Button variant="outline" onClick={async () => { try { await signOut(); } finally { setAccount(null); setCloudMessage("Déconnecté. Les données de cet appareil sont conservées."); } }}>Se déconnecter</Button>
@@ -111,7 +111,7 @@ function ProfilePage() {
           )}
         </Panel>
         <Panel title="Sauvegarde">
-          <p className="text-sm text-muted-foreground">Vos données restent sur cet appareil : {data.plants.length} plante(s), {data.journal.length} observation(s), {data.tasks.length} tâche(s).</p>
+          <p className="text-sm text-muted-foreground">Données sur cet appareil : {data.plants.length} plante(s), {data.journal.length} observation(s), {data.tasks.length} tâche(s).</p>
           <div className="mt-4 flex flex-col gap-2">
             <Button onClick={download}><Download /> Exporter en JSON</Button>
             <Button variant="outline" onClick={() => fileRef.current?.click()}><Upload /> Importer un fichier JSON</Button>
