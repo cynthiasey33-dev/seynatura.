@@ -20,9 +20,8 @@ describe("Bibliothèque botanique", () => {
     expect(LIBRARY.filter((plant) => plant.status === "demo")).toHaveLength(0);
   });
 
-  it("associe des conseils et des sources aux fiches vérifiées", () => {
-    const verified = LIBRARY.filter((plant) => plant.status === "verifiee");
-    expect(verified.every((plant) => Boolean(plant.care) && plant.sources.length > 0)).toBe(true);
+  it("ne livre aucun conseil détaillé ni source Premium dans le catalogue public", () => {
+    expect(LIBRARY.every((plant) => plant.care === undefined && plant.sources.length === 0)).toBe(true);
   });
 
   it("recherche les noms sans tenir compte des accents ni de la casse", () => {
