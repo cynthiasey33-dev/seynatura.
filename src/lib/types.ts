@@ -44,6 +44,7 @@ export interface JournalEntry {
   plantId: string | null;
   photo: string | null;
   createdAt: string;
+  updatedAt?: string;
 }
 
 export interface Task {
@@ -53,6 +54,7 @@ export interface Task {
   done: boolean;
   plantId: string | null;
   createdAt: string;
+  updatedAt?: string;
 }
 
 export interface Settings {
@@ -69,6 +71,7 @@ export interface AppData {
   journal: JournalEntry[];
   tasks: Task[];
   settings: Settings;
+  deleted?: { plants: string[]; journal: string[]; tasks: string[] };
 }
 
 export const categoryLabel = (id: string) => CATEGORIES.find((c) => c.id === id)?.label ?? id;
