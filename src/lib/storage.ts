@@ -19,6 +19,7 @@ export const emptyData = (): AppData => ({
   journal: [],
   tasks: [],
   settings: { ...DEFAULT_SETTINGS },
+  deleted: { plants: [], journal: [], tasks: [] },
 });
 
 const SERVER_SNAPSHOT = emptyData();
@@ -49,6 +50,7 @@ const journalSchema = z.object({
   plantId: z.string().nullable().default(null),
   photo: z.string().nullable().default(null),
   createdAt: z.string(),
+  updatedAt: z.string().optional(),
 });
 const taskSchema = z.object({
   id: z.string(),
@@ -57,6 +59,7 @@ const taskSchema = z.object({
   done: z.boolean(),
   plantId: z.string().nullable().default(null),
   createdAt: z.string(),
+  updatedAt: z.string().optional(),
 });
 const settingsSchema = z.object({
   displayName: z.string().default(""),
@@ -71,6 +74,7 @@ export const appDataSchema = z.object({
   journal: z.array(journalSchema),
   tasks: z.array(taskSchema),
   settings: settingsSchema,
+  deleted: z.object({ plants: z.array(z.string()), journal: z.array(z.string()), tasks: z.array(z.string()) }).optional(),
 });
 
 /** Parse an exported JSON string; throws a French message on invalid content. */
@@ -118,6 +122,7 @@ function load(): AppData {
 export class StorageFullError extends Error {}
 
 function save(next: AppData) {
+  next = { ...next, deleted: next.deleted ?? { plants: [], journal: [], tasks: [] } };
   const previous = window.localStorage.getItem(KEY);
   if (previous) {
     try {
@@ -145,6 +150,7 @@ function subscribe(l: () => void) {
   const onStorage = (e: StorageEvent) => {
     if (e.key === KEY || e.key === BACKUP_KEY) {
       cache = null;
+      window.dispatchEvent(new CustomEvent("seynatura:data-change"));
       l();
     }
   };
@@ -202,32 +208,35 @@ export const actions = {
     update((d) => ({
       ...d,
       plants: d.plants.filter((x) => x.id !== id),
-      journal: d.journal.map((j) => (j.plantId === id ? { ...j, plantId: null } : j)),
+      journal: d.journal.map((j) => (j.plantId === id ? { ...j, plantId: null, updatedAt: nowIso() } : j)),
       tasks: d.tasks.filter((t) => t.plantId !== id),
+      deleted: { ...(d.deleted ?? { plants: [], journal: [], tasks: [] }), plants: [...new Set([...(d.deleted?.plants ?? []), id])], tasks: [...new Set([...(d.deleted?.tasks ?? []), ...d.tasks.filter((t) => t.plantId === id).map((t) => t.id)])] },
     }));
   },
   waterPlant(id: string) {
     actions.updatePlant(id, { lastWateredAt: todayStr() });
   },
   addJournal(e: JournalInput) {
-    const entry: JournalEntry = { ...e, id: uid(), createdAt: nowIso() };
+    const t = nowIso();
+    const entry: JournalEntry = { ...e, id: uid(), createdAt: t, updatedAt: t };
     update((d) => ({ ...d, journal: [entry, ...d.journal] }));
   },
   updateJournal(id: string, e: Partial<JournalInput>) {
-    update((d) => ({ ...d, journal: d.journal.map((x) => (x.id === id ? { ...x, ...e } : x)) }));
+    update((d) => ({ ...d, journal: d.journal.map((x) => (x.id === id ? { ...x, ...e, updatedAt: nowIso() } : x)) }));
   },
   deleteJournal(id: string) {
-    update((d) => ({ ...d, journal: d.journal.filter((x) => x.id !== id) }));
+    update((d) => ({ ...d, journal: d.journal.filter((x) => x.id !== id), deleted: { ...(d.deleted ?? { plants: [], journal: [], tasks: [] }), journal: [...new Set([...(d.deleted?.journal ?? []), id])] } }));
   },
   addTask(title: string, dueDate: string | null, plantId: string | null = null) {
-    const task: Task = { id: uid(), title, dueDate, done: false, plantId, createdAt: nowIso() };
+    const t = nowIso();
+    const task: Task = { id: uid(), title, dueDate, done: false, plantId, createdAt: t, updatedAt: t };
     update((d) => ({ ...d, tasks: [...d.tasks, task] }));
   },
   toggleTask(id: string) {
-    update((d) => ({ ...d, tasks: d.tasks.map((t) => (t.id === id ? { ...t, done: !t.done } : t)) }));
+    update((d) => ({ ...d, tasks: d.tasks.map((t) => (t.id === id ? { ...t, done: !t.done, updatedAt: nowIso() } : t)) }));
   },
   deleteTask(id: string) {
-    update((d) => ({ ...d, tasks: d.tasks.filter((t) => t.id !== id) }));
+    update((d) => ({ ...d, tasks: d.tasks.filter((t) => t.id !== id), deleted: { ...(d.deleted ?? { plants: [], journal: [], tasks: [] }), tasks: [...new Set([...(d.deleted?.tasks ?? []), id])] } }));
   },
   updateSettings(s: Partial<Settings>) {
     update((d) => ({ ...d, settings: { ...d.settings, ...s } }));
