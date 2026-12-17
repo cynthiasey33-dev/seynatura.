@@ -34,7 +34,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           ))}
         </nav>
         <p className="mt-auto text-xs text-sidebar-foreground/60">
-          Données enregistrées uniquement sur cet appareil.
+          Données conservées sur cet appareil et synchronisées sur votre compte si vous êtes connecté.
         </p>
       </aside>
 
