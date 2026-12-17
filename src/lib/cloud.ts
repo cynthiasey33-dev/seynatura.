@@ -108,7 +108,8 @@ export async function syncGarden(localData: AppData): Promise<{ data: AppData; d
   if (!response.ok) throw new Error("Impossible de lire la sauvegarde cloud.");
   const rows = await response.json() as Array<{ payload: AppData; updated_at: string }>;
   const cloud = rows[0]?.payload;
-  const hasLocal = localData.plants.length + localData.journal.length + localData.tasks.length > 0;
+  const localDeleted = localData.deleted ?? { plants: [], journal: [], tasks: [] };
+  const hasLocal = localData.plants.length + localData.journal.length + localData.tasks.length + localDeleted.plants.length + localDeleted.journal.length + localDeleted.tasks.length > 0;
   if (!cloud) {
     const put = await fetch(`${url}/rest/v1/user_garden_snapshots?on_conflict=user_id`, {
       method: "POST", headers: { ...headers, Prefer: "resolution=merge-duplicates,return=minimal" },
@@ -118,21 +119,28 @@ export async function syncGarden(localData: AppData): Promise<{ data: AppData; d
     return { data: localData, direction: "uploaded" };
   }
   if (!hasLocal) return { data: cloud, direction: "restored" };
-  const mergeById = <T extends { id: string; updatedAt?: string; createdAt?: string }>(a: T[], b: T[]) => {
+  const mergeById = <T extends { id: string; updatedAt?: string; createdAt?: string }>(local: T[], remote: T[]) => {
     const map = new Map<string, T>();
-    for (const item of [...a, ...b]) {
+    // Remote first, then local: the local copy wins exact timestamp ties.
+    for (const item of [...remote, ...local]) {
       const previous = map.get(item.id);
       if (!previous || (item.updatedAt || item.createdAt || "") >= (previous.updatedAt || previous.createdAt || "")) map.set(item.id, item);
     }
     return [...map.values()];
   };
+  const deleted = {
+    plants: [...new Set([...(localDeleted.plants ?? []), ...(cloud.deleted?.plants ?? [])])],
+    journal: [...new Set([...(localDeleted.journal ?? []), ...(cloud.deleted?.journal ?? [])])],
+    tasks: [...new Set([...(localDeleted.tasks ?? []), ...(cloud.deleted?.tasks ?? [])])],
+  };
   const merged: AppData = {
     version: 1,
-    plants: mergeById(localData.plants, cloud.plants),
-    journal: mergeById(localData.journal, cloud.journal),
-    tasks: mergeById(localData.tasks, cloud.tasks),
+    plants: mergeById(localData.plants, cloud.plants).filter((item) => !deleted.plants.includes(item.id)),
+    journal: mergeById(localData.journal, cloud.journal).filter((item) => !deleted.journal.includes(item.id)),
+    tasks: mergeById(localData.tasks, cloud.tasks).filter((item) => !deleted.tasks.includes(item.id)),
     settings: Object.values(localData.settings).some((v) => v !== "" && v !== false && v !== "nord")
       ? localData.settings : cloud.settings,
+    deleted,
   };
   const put = await fetch(`${url}/rest/v1/user_garden_snapshots?on_conflict=user_id`, {
     method: "POST", headers: { ...headers, Prefer: "resolution=merge-duplicates,return=minimal" },
