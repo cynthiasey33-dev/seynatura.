@@ -61,7 +61,41 @@ export async function signIn(email: string, password: string) {
   writeSession({ ...result, expires_at: Math.floor(Date.now() / 1000) + (result.expires_in || 3600) });
   return result.user as AuthUser;
 }
-export function signOut() { writeSession(null); }
+export async function signOut() {
+  const session = readSession();
+  try {
+    if (session?.access_token) {
+      const { url, key } = config();
+      await fetch(`${url}/auth/v1/logout`, {
+        method: "POST",
+        headers: { apikey: key, Authorization: `Bearer ${session.access_token}` },
+      });
+    }
+  } finally {
+    writeSession(null);
+  }
+}
+
+export async function saveGardenSnapshot(data: AppData): Promise<void> {
+  const { url, key } = config();
+  const session = await validSession();
+  const response = await fetch(`${url}/rest/v1/user_garden_snapshots?on_conflict=user_id`, {
+    method: "POST",
+    headers: {
+      apikey: key,
+      Authorization: `Bearer ${session.access_token}`,
+      "Content-Type": "application/json",
+      Prefer: "resolution=merge-duplicates,return=minimal",
+    },
+    body: JSON.stringify({
+      user_id: session.user.id,
+      payload: data,
+      schema_version: 1,
+      updated_at: new Date().toISOString(),
+    }),
+  });
+  if (!response.ok) throw new Error("La sauvegarde cloud automatique a échoué.");
+}
 export async function syncGarden(localData: AppData): Promise<{ data: AppData; direction: "uploaded" | "restored" | "merged" | "unchanged" }> {
   const { url, key } = config();
   const session = await validSession();
