@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "Seynatura — Carnet de jardin",
+  "short_name": "Seynatura",
+  "description": "Votre carnet de jardin botanique : plantes, calendrier, journal et conseils.",
+  "lang": "fr-FR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f1e7",
+  "theme_color": "#203d2d",
+  "icons": [
+    { "src": "/pwa-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
