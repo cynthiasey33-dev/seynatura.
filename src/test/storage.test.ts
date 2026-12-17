@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it } from "vitest";
-import { actions, exportJson, parseBackup, useAppData } from "@/lib/storage";
+import { actions, exportJson, parseBackup } from "@/lib/storage";
 import type { PlantInput } from "@/lib/storage";
 
 const plantInput: PlantInput = {
