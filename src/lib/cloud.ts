@@ -1,0 +1,109 @@
+import type { AppData } from "./types";
+
+type AuthUser = { id: string; email?: string };
+type AuthSession = {
+  access_token: string;
+  refresh_token: string;
+  expires_at?: number;
+  user: AuthUser;
+};
+const SESSION_KEY = "seynatura:auth:v1";
+const API_URL = import.meta.env.VITE_SUPABASE_URL as string | undefined;
+const API_KEY = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined;
+
+function config() {
+  if (!API_URL || !API_KEY) throw new Error("La connexion cloud n'est pas encore configurée.");
+  return { url: API_URL.replace(/\/$/, ""), key: API_KEY };
+}
+function readSession(): AuthSession | null {
+  try {
+    const raw = localStorage.getItem(SESSION_KEY);
+    return raw ? JSON.parse(raw) as AuthSession : null;
+  } catch { return null; }
+}
+function writeSession(session: AuthSession | null) {
+  if (session) localStorage.setItem(SESSION_KEY, JSON.stringify(session));
+  else localStorage.removeItem(SESSION_KEY);
+}
+async function authFetch(path: string, body: unknown) {
+  const { url, key } = config();
+  const response = await fetch(`${url}/auth/v1/${path}`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", apikey: key },
+    body: JSON.stringify(body),
+  });
+  const result = await response.json().catch(() => ({}));
+  if (!response.ok) throw new Error(result.msg || result.message || result.error_description || "Connexion impossible.");
+  return result;
+}
+async function validSession(): Promise<AuthSession> {
+  const session = readSession();
+  if (!session) throw new Error("Connectez-vous pour synchroniser votre jardin.");
+  if (session.expires_at && session.expires_at > Math.floor(Date.now() / 1000) + 60) return session;
+  const refreshed = await authFetch("token?grant_type=refresh_token", { refresh_token: session.refresh_token });
+  const next = { ...refreshed, expires_at: Math.floor(Date.now() / 1000) + (refreshed.expires_in || 3600) };
+  writeSession(next);
+  return next;
+}
+export function currentAccount() {
+  const session = readSession();
+  return session?.user ?? null;
+}
+export async function signUp(email: string, password: string) {
+  const result = await authFetch("signup", { email, password });
+  if (result.access_token && result.refresh_token) {
+    writeSession({ ...result, expires_at: Math.floor(Date.now() / 1000) + (result.expires_in || 3600) });
+  }
+  return { user: result.user as AuthUser, needsEmailConfirmation: !result.access_token };
+}
+export async function signIn(email: string, password: string) {
+  const result = await authFetch("token?grant_type=password", { email, password });
+  writeSession({ ...result, expires_at: Math.floor(Date.now() / 1000) + (result.expires_in || 3600) });
+  return result.user as AuthUser;
+}
+export function signOut() { writeSession(null); }
+export async function syncGarden(localData: AppData): Promise<{ data: AppData; direction: "uploaded" | "restored" | "merged" | "unchanged" }> {
+  const { url, key } = config();
+  const session = await validSession();
+  const headers = {
+    apikey: key,
+    Authorization: `Bearer ${session.access_token}`,
+    "Content-Type": "application/json",
+  };
+  const response = await fetch(`${url}/rest/v1/user_garden_snapshots?select=payload,updated_at&user_id=eq.${session.user.id}`, { headers });
+  if (!response.ok) throw new Error("Impossible de lire la sauvegarde cloud.");
+  const rows = await response.json() as Array<{ payload: AppData; updated_at: string }>;
+  const cloud = rows[0]?.payload;
+  const hasLocal = localData.plants.length + localData.journal.length + localData.tasks.length > 0;
+  if (!cloud) {
+    const put = await fetch(`${url}/rest/v1/user_garden_snapshots?on_conflict=user_id`, {
+      method: "POST", headers: { ...headers, Prefer: "resolution=merge-duplicates,return=minimal" },
+      body: JSON.stringify({ user_id: session.user.id, payload: localData, schema_version: 1 }),
+    });
+    if (!put.ok) throw new Error("Impossible d'enregistrer le jardin dans le cloud.");
+    return { data: localData, direction: "uploaded" };
+  }
+  if (!hasLocal) return { data: cloud, direction: "restored" };
+  const mergeById = <T extends { id: string; updatedAt?: string; createdAt?: string }>(a: T[], b: T[]) => {
+    const map = new Map<string, T>();
+    for (const item of [...a, ...b]) {
+      const previous = map.get(item.id);
+      if (!previous || (item.updatedAt || item.createdAt || "") >= (previous.updatedAt || previous.createdAt || "")) map.set(item.id, item);
+    }
+    return [...map.values()];
+  };
+  const merged: AppData = {
+    version: 1,
+    plants: mergeById(localData.plants, cloud.plants),
+    journal: mergeById(localData.journal, cloud.journal),
+    tasks: mergeById(localData.tasks, cloud.tasks),
+    settings: Object.values(localData.settings).some((v) => v !== "" && v !== false && v !== "nord")
+      ? localData.settings : cloud.settings,
+  };
+  const put = await fetch(`${url}/rest/v1/user_garden_snapshots?on_conflict=user_id`, {
+    method: "POST", headers: { ...headers, Prefer: "resolution=merge-duplicates,return=minimal" },
+    body: JSON.stringify({ user_id: session.user.id, payload: merged, schema_version: 1 }),
+  });
+  if (!put.ok) throw new Error("La fusion a réussi localement, mais la sauvegarde cloud a échoué.");
+  return { data: merged, direction: "merged" };
+}
