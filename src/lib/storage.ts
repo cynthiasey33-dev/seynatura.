@@ -137,6 +137,7 @@ function save(next: AppData) {
   }
   cache = next;
   listeners.forEach((l) => l());
+  window.dispatchEvent(new CustomEvent("seynatura:data-change"));
 }
 
 function subscribe(l: () => void) {
