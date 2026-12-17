@@ -185,3 +185,25 @@ export async function fetchPremiumLibrary(): Promise<{ premium: boolean; sheets:
   };
 }
 
+export type PremiumPlan = "premium_monthly" | "premium_yearly" | "lifetime";
+
+export async function createCheckoutSession(plan: PremiumPlan): Promise<string> {
+  const { url, key } = config();
+  const session = await validSession();
+  const response = await fetch(`${url}/functions/v1/create-checkout`, {
+    method: "POST",
+    headers: {
+      apikey: key,
+      Authorization: `Bearer ${session.access_token}`,
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({ plan }),
+    cache: "no-store",
+  });
+  const result = await response.json().catch(() => ({}));
+  if (!response.ok || typeof result.url !== "string") {
+    throw new Error(result.error || "Impossible de préparer le paiement.");
+  }
+  return result.url;
+}
+
