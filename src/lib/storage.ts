@@ -155,6 +155,8 @@ function subscribe(l: () => void) {
   };
 }
 
+export function getAppData(): AppData { return load(); }
+
 export function useAppData(): AppData {
   return useSyncExternalStore(subscribe, load, () => SERVER_SNAPSHOT);
 }
