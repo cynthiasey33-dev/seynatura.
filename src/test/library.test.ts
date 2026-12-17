@@ -14,9 +14,15 @@ describe("Bibliothèque botanique", () => {
     expect(new Set(LIBRARY.map((plant) => plant.id)).size).toBe(LIBRARY.length);
   });
 
-  it("garde les fiches non vérifiées en statut de démonstration", () => {
-    expect(LIBRARY.every((plant) => plant.status === "demo")).toBe(true);
-    expect(LIBRARY.every((plant) => plant.sources.length === 0)).toBe(true);
+  it("identifie correctement les 180 fiches documentées et les 20 fiches à compléter", () => {
+    expect(LIBRARY.filter((plant) => plant.status === "verifiee")).toHaveLength(180);
+    expect(LIBRARY.filter((plant) => plant.status === "a_verifier")).toHaveLength(20);
+    expect(LIBRARY.filter((plant) => plant.status === "demo")).toHaveLength(0);
+  });
+
+  it("associe des conseils et des sources aux fiches vérifiées", () => {
+    const verified = LIBRARY.filter((plant) => plant.status === "verifiee");
+    expect(verified.every((plant) => Boolean(plant.care) && plant.sources.length > 0)).toBe(true);
   });
 
   it("recherche les noms sans tenir compte des accents ni de la casse", () => {
