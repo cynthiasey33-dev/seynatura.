@@ -80,7 +80,7 @@ function ProfilePage() {
             <p className="text-sm text-muted-foreground">Vos plantes, observations, tâches et préférences peuvent être sauvegardées sur votre compte.</p>
             <div className="flex flex-wrap gap-2">
               <Button onClick={synchronize} disabled={cloudBusy}>{cloudBusy ? "Synchronisation…" : "Synchroniser mon jardin"}</Button>
-              <Button variant="outline" onClick={() => { signOut(); setAccount(null); setCloudMessage("Déconnecté. Les données de cet appareil sont conservées."); }}>Se déconnecter</Button>
+              <Button variant="outline" onClick={async () => { try { await signOut(); } finally { setAccount(null); setCloudMessage("Déconnecté. Les données de cet appareil sont conservées."); } }}>Se déconnecter</Button>
             </div>
           </div>
         ) : (
