@@ -2422,7 +2422,7 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
   "interieur-018-crassula-ovata": {
     summary: "Plante succulente arbustive aux feuilles charnues, adaptée à une pièce très lumineuse. Elle stocke l'eau dans ses feuilles et redoute surtout les excès d'arrosage.",
     care: {
-      exposure: "soleil",
+      exposure: "plein-soleil",
       watering: "Laisser sécher presque entièrement le substrat entre deux arrosages ; arroser moins souvent en hiver.",
       soil: "Terreau pour plantes grasses et cactus, très drainant, avec un pot percé.",
       hardiness: "Gélive ; possible sortie estivale progressive, puis rentrée avant les nuits froides.",
@@ -2433,7 +2433,7 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
   "interieur-019-aloe-vera": {
     summary: "Succulente en rosette dont les feuilles épaisses retiennent l'eau. Elle demande beaucoup de lumière et un substrat minéral drainant, avec des arrosages espacés.",
     care: {
-      exposure: "soleil",
+      exposure: "plein-soleil",
       watering: "Laisser sécher complètement le substrat avant d'arroser ; réduire fortement les apports en hiver et ne pas remplir le cœur de la rosette.",
       soil: "Mélange pour cactus et succulentes, enrichi en éléments minéraux drainants.",
       hardiness: "Non rustique ; protéger du gel et rentrer la plante avant les températures froides.",
@@ -2455,7 +2455,7 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
   "interieur-021-echeveria-elegans": {
     summary: "Succulente formant une rosette compacte de feuilles pâles. Une lumière très abondante aide à conserver une forme régulière et un port dense.",
     care: {
-      exposure: "soleil",
+      exposure: "plein-soleil",
       watering: "Arroser à fond puis laisser sécher complètement le substrat ; éviter de mouiller durablement le cœur de la rosette.",
       soil: "Substrat pour cactus et succulentes, très drainant et plutôt minéral.",
       hardiness: "Résistance au froid limitée ; protéger du gel et hiverner au sec dans un endroit lumineux.",
@@ -2650,7 +2650,7 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
   "interieur-039-ceropegia-woodii": {
     summary: "Plante succulente retombante aux petites feuilles en forme de cœur, adaptée aux suspensions et aux endroits lumineux.",
     care: {
-      exposure: "lumiere-vive",
+      exposure: "lumiere-indirecte",
       watering: "Laisser sécher largement le substrat entre deux arrosages. En hiver, arroser peu et toujours vider l'excédent d'eau.",
       soil: "Mélange pour cactus et succulentes, très drainant, dans un contenant percé.",
       hardiness: "Plante frileuse ; garder à l'intérieur et éviter les températures basses.",
@@ -2660,7 +2660,7 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
   "interieur-040-hoya-carnosa": {
     summary: "Liane tropicale persistante aux feuilles charnues et aux bouquets de fleurs cireuses et parfumées. Elle fleurit mieux avec une bonne luminosité.",
     care: {
-      exposure: "lumiere-vive",
+      exposure: "lumiere-indirecte",
       watering: "Laisser sécher une partie du substrat entre les arrosages. Réduire en hiver et éviter de déplacer la plante lorsque les boutons floraux apparaissent.",
       soil: "Substrat très aéré et drainant, de type mélange pour plantes épiphytes.",
       hardiness: "Non rustique ; cultiver en intérieur et protéger du froid.",
@@ -2670,7 +2670,7 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
   "interieur-041-hoya-lanceolata-subsp-bella": {
     summary: "Petit hoya retombant aux feuilles fines et aux fleurs étoilées. Il apprécie une lumière vive filtrée et un substrat aéré.",
     care: {
-      exposure: "lumiere-vive",
+      exposure: "lumiere-indirecte",
       watering: "Arroser lorsque le substrat a commencé à sécher en surface. Ne pas laisser le pot dans l'eau et réduire les apports en hiver.",
       soil: "Mélange léger, aéré et très drainant, adapté aux hoyas.",
       hardiness: "Plante tropicale frileuse à conserver en intérieur.",
@@ -2711,7 +2711,7 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
   "interieur-045-tradescantia-zebrina": {
     summary: "Plante retombante aux feuilles striées de vert, d'argent et de pourpre. Une bonne luminosité conserve ses couleurs.",
     care: {
-      exposure: "lumiere-vive",
+      exposure: "lumiere-indirecte",
       watering: "Arroser lorsque la surface du terreau sèche. Réduire les arrosages en hiver et éviter l'eau stagnante.",
       soil: "Terreau pour plantes d'intérieur avec un bon drainage.",
       hardiness: "Ne supporte pas le gel ; garder à l'intérieur ou sortir seulement lorsque les nuits sont douces.",
@@ -2722,7 +2722,7 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
   "interieur-046-tradescantia-pallida": {
     summary: "Plante vivace tendre au feuillage pourpre intense, souvent cultivée en pot ou en suspension pour son port retombant.",
     care: {
-      exposure: "lumiere-vive",
+      exposure: "lumiere-indirecte",
       watering: "Arroser modérément lorsque le substrat sèche en surface. Laisser égoutter et espacer en hiver.",
       soil: "Terreau léger et drainant pour plantes d'intérieur.",
       hardiness: "Gélive ; protéger du froid et cultiver en pot à rentrer avant les nuits fraîches.",
@@ -2754,7 +2754,7 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
   "interieur-051-gardenia-jasminoides": {
     summary: "Arbuste persistant aux fleurs blanches très parfumées. Il demande une lumière vive, une humidité régulière et un substrat acide.",
     care: {
-      exposure: "lumiere-vive",
+      exposure: "lumiere-indirecte",
       watering: "Maintenir le substrat frais sans le saturer d'eau. Employer si possible une eau peu calcaire et éviter les alternances de sécheresse et d'excès.",
       soil: "Substrat pour plantes acidophiles, humifère et bien drainé.",
       hardiness: "Sensible au froid ; en pot, hiverner dans une pièce lumineuse et fraîche hors gel.",
@@ -2765,7 +2765,7 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
   "interieur-052-stephanotis-floribunda": {
     summary: "Liane tropicale persistante aux fleurs blanches cireuses et parfumées. Elle apprécie une situation lumineuse et une certaine stabilité.",
     care: {
-      exposure: "lumiere-vive",
+      exposure: "lumiere-indirecte",
       watering: "Arroser régulièrement pendant la croissance lorsque la surface sèche légèrement. Réduire en hiver sans laisser la motte se dessécher complètement.",
       soil: "Terreau fertile, humifère et drainant, dans un pot percé.",
       hardiness: "Plante frileuse à conserver en intérieur ; éviter les déplacements répétés pendant la formation des boutons.",
@@ -4248,7 +4248,7 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
   "rosiers-007-rosa-sally-holmes": {
     summary: "Sally Holmes est un rosier arbustif hybride de musc, vigoureux et presque inerme, qui porte de grandes grappes de fleurs simples crème à blanc, avec des étamines jaunes. Il tolère une légère ombre.",
     care: {
-      exposure: "soleil-mi-ombre",
+      exposure: "mi-ombre",
       watering: "Arroser au pied pendant l’installation et les sécheresses prolongées. Une fois établi, il demande des apports modérés ; éviter l’humidité permanente au niveau des racines.",
       soil: "Sol de jardin ordinaire, fertile et drainé. Incorporer du compost mûr à la plantation si la terre est pauvre.",
       hardiness: "Rosier arbustif adapté au jardin tempéré. Dans les régions froides, protéger les jeunes sujets et surtout les rosiers cultivés en pot.",
@@ -4270,7 +4270,7 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
   "rosiers-009-rosa-mme-alfred-carrière": {
     summary: "Mme Alfred Carrière est un rosier noisette grimpant ancien, très vigoureux, aux grandes fleurs doubles blanc crème teinté de rose et au parfum prononcé. Sa floraison est remontante et ses longues branches conviennent aux arches et façades.",
     care: {
-      exposure: "soleil-mi-ombre",
+      exposure: "mi-ombre",
       watering: "Arroser au pied pendant l’enracinement puis lors des sécheresses prolongées. Une fois établi, il supporte des périodes plus sèches, mais fleurit mieux avec un sol qui ne dessèche pas durablement.",
       soil: "Sol profond, ordinaire à fertile et bien drainé. Il s’accommode d’une exposition légèrement ombragée, notamment contre un mur, tout en ayant besoin de lumière pour fleurir.",
       hardiness: "Rosier ancien vigoureux adapté aux jardins tempérés. Choisir un emplacement abrité des vents froids et protéger les jeunes plants en cas de gel sévère.",
@@ -4337,7 +4337,7 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
   "rosiers-015-rosa-ballerina": {
     summary: "Ballerina est un rosier arbustif hybride de musc, au port souple, couvert de bouquets de petites fleurs simples rose tendre à cœur blanc. Il fleurit abondamment et tolère une ombre légère.",
     care: {
-      exposure: "soleil-mi-ombre",
+      exposure: "mi-ombre",
       watering: "Arroser après plantation puis pendant les longues périodes sèches. Une fois établi, il demande peu d’eau supplémentaire ; pailler le pied en été si le sol sèche vite.",
       soil: "Sol ordinaire, humifère et bien drainé. Il s’adapte à différents sols de jardin et préfère éviter les terres durablement détrempées.",
       hardiness: "Arbuste rustique adapté aux jardins tempérés. Les sujets en pot sont plus sensibles au gel au niveau des racines.",
@@ -4370,7 +4370,7 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
   "rosiers-018-rosa-veilchenblau": {
     summary: "Veilchenblau est un rosier liane ancien, presque sans épines, aux bouquets de fleurs semi-doubles violet pourpré qui évoluent vers le mauve puis le gris-lilas. Sa floraison est unique en début d’été.",
     care: {
-      exposure: "soleil-mi-ombre",
+      exposure: "mi-ombre",
       watering: "Arroser au pied pendant l’enracinement et les sécheresses prolongées. Une fois installé, il supporte une certaine sécheresse ; éviter toutefois un dessèchement prolongé en pot.",
       soil: "Sol ordinaire, profond et bien drainé. Laisser suffisamment d’espace aux longues tiges et prévoir un support adapté.",
       hardiness: "Rosier liane ancien rustique. Il convient à la pleine terre dans la plupart des jardins tempérés.",
@@ -4381,7 +4381,7 @@ const verifiedSheets: Record<string, Pick<LibrarySheet, "summary" | "care" | "so
   "rosiers-019-rosa-ghislaine-de-féligonde": {
     summary: "Ghislaine de Féligonde est un rosier liane souple, presque sans épines, portant de nombreux petits bouquets de fleurs qui passent du jaune abricot au crème puis au blanc. Il peut être conduit en grimpant ou en grand arbuste et présente une bonne remontée.",
     care: {
-      exposure: "soleil-mi-ombre",
+      exposure: "mi-ombre",
       watering: "Arroser à la plantation puis lors des sécheresses prolongées. Il tolère une exposition ombragée et des conditions assez variées ; en pot, surveiller davantage l’humidité.",
       soil: "Peu exigeant, il accepte de nombreux sols de jardin à condition qu’ils soient drainés. Enrichir à la plantation avec du compost mûr.",
       hardiness: "Rosier liane décrit comme très rustique et robuste. Il s’adapte à différentes expositions, y compris au nord, même si la floraison peut être moins remontante.",
