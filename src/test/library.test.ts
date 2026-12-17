@@ -14,9 +14,9 @@ describe("Bibliothèque botanique", () => {
     expect(new Set(LIBRARY.map((plant) => plant.id)).size).toBe(LIBRARY.length);
   });
 
-  it("identifie correctement les 110 fiches sourcées et les 90 fiches à compléter", () => {
-    expect(LIBRARY.filter((plant) => plant.status === "verifiee")).toHaveLength(110);
-    expect(LIBRARY.filter((plant) => plant.status === "a_verifier")).toHaveLength(90);
+  it("identifie correctement les 180 fiches sourcées et les 20 fiches à compléter", () => {
+    expect(LIBRARY.filter((plant) => plant.status === "verifiee")).toHaveLength(180);
+    expect(LIBRARY.filter((plant) => plant.status === "a_verifier")).toHaveLength(20);
     expect(LIBRARY.filter((plant) => plant.status === "demo")).toHaveLength(0);
   });
 
