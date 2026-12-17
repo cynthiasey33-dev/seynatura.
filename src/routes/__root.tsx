@@ -13,6 +13,8 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { AppShell } from "@/components/AppShell";
+import { currentAccount, saveGardenSnapshot } from "@/lib/cloud";
+import { useAppData } from "@/lib/storage";
 import { Toaster } from "@/components/ui/sonner";
 
 function NotFoundComponent() {
@@ -134,6 +136,29 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+
+  const appData = useAppData();
+
+  useEffect(() => {
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    let active = true;
+    const queueSave = () => {
+      if (!currentAccount()) return;
+      if (timer) clearTimeout(timer);
+      timer = setTimeout(() => {
+        if (!active || !currentAccount()) return;
+        void saveGardenSnapshot(appData).catch(() => {
+          // Local data remains safe; a later edit or manual sync retries.
+        });
+      }, 1200);
+    };
+    window.addEventListener("seynatura:data-change", queueSave);
+    return () => {
+      active = false;
+      window.removeEventListener("seynatura:data-change", queueSave);
+      if (timer) clearTimeout(timer);
+    };
+  }, [appData]);
 
   useEffect(() => {
     if ("serviceWorker" in navigator) {
