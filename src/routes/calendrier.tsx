@@ -112,7 +112,7 @@ function CalendarPage() {
           <p className="text-sm text-muted-foreground">Aucun rappel prévu ce jour.</p>
         ) : (
           <div className="space-y-3">
-            {tasksOn.map((task) => <div key={task.id} className="flex items-start gap-2 text-sm"><span className="mt-0.5 size-2 rounded-full bg-primary" /><div><strong>{task.title}</strong>{task.description && <p className="text-muted-foreground">{task.description}</p>}</div></div>)}
+            {tasksOn.map((task) => <div key={task.id} className="flex items-start gap-2 text-sm"><span className="mt-0.5 size-2 rounded-full bg-primary" /><div><strong>{task.title}</strong></div></div>)}
             {wateringOn.map((plant) => <div key={plant.id} className="flex items-start gap-2 text-sm"><Droplets className="mt-0.5 size-4 text-primary" /><div><strong>Vérifier l'arrosage : {plant.name}</strong><p className="text-xs text-muted-foreground">Vérifiez l'humidité du terreau avant d'arroser, surtout en pot.</p></div></div>)}
             {completedOn.map((task) => <div key={task.id} className="text-sm text-muted-foreground line-through">Terminé : {task.title}</div>)}
           </div>
