@@ -160,6 +160,7 @@ export type PremiumLibrarySheet = {
   soil?: { guidance?: string };
   seasonal_care?: { pruning?: string; seasonal_advice?: string };
   climate_notes?: { hardiness?: string };
+  toxicity?: { pets?: string };
   sources: { title: string; url?: string }[];
 };
 
