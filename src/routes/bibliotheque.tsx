@@ -86,6 +86,7 @@ function Bibliotheque() {
                   {detail.watering?.guidance && <p><strong>Arrosage :</strong> {detail.watering.guidance}</p>}
                   {detail.soil?.guidance && <p><strong>Sol / substrat :</strong> {detail.soil.guidance}</p>}
                   {detail.climate_notes?.hardiness && <p><strong>Rusticité :</strong> {detail.climate_notes.hardiness}</p>}
+                  {detail.seasonal_care?.seasonal_advice && <p><strong>Conseils saisonniers :</strong> {detail.seasonal_care.seasonal_advice}</p>}
                   {detail.seasonal_care?.pruning && <p><strong>Taille :</strong> {detail.seasonal_care.pruning}</p>}
                 </div>
               ) : (
