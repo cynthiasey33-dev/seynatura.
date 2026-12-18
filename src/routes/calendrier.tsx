@@ -48,7 +48,7 @@ function CalendarPage() {
     if (!plant.lastWateredAt) return selectedDate === today;
     const last = fromKey(plant.lastWateredAt);
     const elapsed = Math.round((selected.getTime() - last.getTime()) / DAY);
-    return elapsed >= plant.wateringIntervalDays && (selectedDate === today || key === today || elapsed % plant.wateringIntervalDays === 0);
+    return elapsed >= plant.wateringIntervalDays && (selectedDate === today || elapsed % plant.wateringIntervalDays === 0);
   });
   const cur = currentSeason(now, data.settings.hemisphere);
   const markers = [...yearMarkers(now.getFullYear(), data.settings.hemisphere), ...yearMarkers(now.getFullYear() + 1, data.settings.hemisphere)].filter((marker) => marker.date >= now).slice(0, 4);
@@ -77,7 +77,7 @@ function CalendarPage() {
               if (!plant.wateringIntervalDays) return false;
               if (!plant.lastWateredAt) return key === today;
               const elapsed = Math.round((day.getTime() - fromKey(plant.lastWateredAt).getTime()) / DAY);
-              return elapsed >= plant.wateringIntervalDays && elapsed % plant.wateringIntervalDays === 0;
+              return elapsed >= plant.wateringIntervalDays && (key === today || elapsed % plant.wateringIntervalDays === 0);
             }).length;
             const active = key === selectedDate;
             return (
