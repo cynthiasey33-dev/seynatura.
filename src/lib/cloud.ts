@@ -57,6 +57,15 @@ export async function signUp(email: string, password: string) {
   }
   return { user: result.user as AuthUser, needsEmailConfirmation: !result.access_token };
 }
+export async function resendSignupConfirmation(email: string) {
+  const redirectTo = `${window.location.origin}/profil`;
+  await authFetch("resend", {
+    type: "signup",
+    email,
+    options: { emailRedirectTo: redirectTo },
+  });
+}
+
 export async function signIn(email: string, password: string) {
   const result = await authFetch("token?grant_type=password", { email, password });
   writeSession({ ...result, expires_at: Math.floor(Date.now() / 1000) + (result.expires_in || 3600) });
