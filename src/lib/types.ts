@@ -32,8 +32,8 @@ export interface Plant {
   wateringIntervalDays: number | null;
   lastWateredAt: string | null; // YYYY-MM-DD
   photo: string | null; // data URL
-  mapX: number | null; // position sur le plan, en pourcentage
-  mapY: number | null; // position sur le plan, en pourcentage
+  mapX?: number | null; // position sur le plan, en pourcentage
+  mapY?: number | null; // position sur le plan, en pourcentage
   createdAt: string;
   updatedAt: string;
 }
@@ -65,9 +65,9 @@ export interface Settings {
   region: string;
   gardenType: string;
   showLunar: boolean;
-  soilTexture: "inconnu" | "argileux" | "limoneux" | "sableux" | "calcaire";
-  soilDrainage: "inconnu" | "bon" | "moyen" | "lent";
-  soilPh: "inconnu" | "acide" | "neutre" | "calcaire";
+  soilTexture?: "inconnu" | "argileux" | "limoneux" | "sableux" | "calcaire";
+  soilDrainage?: "inconnu" | "bon" | "moyen" | "lent";
+  soilPh?: "inconnu" | "acide" | "neutre" | "calcaire";
 }
 
 export interface AppData {
