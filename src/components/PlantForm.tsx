@@ -10,7 +10,7 @@ import { actions, safeWrite, type PlantInput } from "@/lib/storage";
 export const blankPlant = (): PlantInput => ({
   name: "", species: "", variety: "", category: "interieur", location: "", culture: "pot",
   exposure: "lumiere-indirecte", acquiredAt: "", notes: "", careNotes: "",
-  wateringIntervalDays: null, lastWateredAt: null, photo: null,
+  wateringIntervalDays: null, lastWateredAt: null, photo: null, mapX: null, mapY: null,
 });
 
 export function PlantForm({
