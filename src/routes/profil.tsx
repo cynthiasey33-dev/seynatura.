@@ -106,10 +106,10 @@ function ProfilePage() {
         {cloudMessage && <p role="status" className="mt-3 text-sm text-muted-foreground">{cloudMessage}</p>}
       </Panel>
       <Panel title="Seynatura Premium">
-        <p className="mb-4 text-sm text-muted-foreground">Débloquez les fiches botaniques détaillées, leurs conseils saisonniers et leurs sources. Le montant exact sera affiché et confirmé sur la page de paiement sécurisée.</p>
+        <p className="mb-4 text-sm text-muted-foreground">Débloquez les fiches botaniques détaillées, leurs conseils saisonniers et leurs sources. Offre de lancement : 0,99 € par mois pour l’abonnement mensuel. Les autres formules seront précisées avant leur activation.</p>
         <div className="grid gap-3 sm:grid-cols-3">
           {([
-            { id: "premium_monthly", title: "Mensuel", detail: "Renouvellement chaque mois" },
+            { id: "premium_monthly", title: "Mensuel", detail: "0,99 € / mois · sans engagement" },
             { id: "premium_yearly", title: "Annuel", detail: "Renouvellement chaque année" },
             { id: "lifetime", title: "Accès à vie", detail: "Paiement unique" },
           ] as const).map((offer) => (
