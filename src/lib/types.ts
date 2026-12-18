@@ -32,6 +32,8 @@ export interface Plant {
   wateringIntervalDays: number | null;
   lastWateredAt: string | null; // YYYY-MM-DD
   photo: string | null; // data URL
+  mapX: number | null; // position sur le plan, en pourcentage
+  mapY: number | null; // position sur le plan, en pourcentage
   createdAt: string;
   updatedAt: string;
 }
