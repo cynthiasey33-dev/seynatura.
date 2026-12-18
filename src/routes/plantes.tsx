@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import { toast } from "sonner";
 import { Compass, Droplets, MapPin, Pencil, Plus, Sprout, Trash2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Badge } from "@/components/ui/badge";
 import { Empty, PageHeader, fieldClass, fmtDay } from "@/components/common";
 import { PlantForm, blankPlant } from "@/components/PlantForm";
@@ -29,6 +30,9 @@ function Plantes() {
   const [cat, setCat] = useState("toutes");
   const [q, setQ] = useState("");
   const [mapPlantId, setMapPlantId] = useState("");
+  const [taskPlantId, setTaskPlantId] = useState<string | null>(null);
+  const [taskTitle, setTaskTitle] = useState("");
+  const [taskDue, setTaskDue] = useState("");
 
   useEffect(() => {
     if (!depuis) return;
@@ -195,7 +199,10 @@ function Plantes() {
                 </dl>
                 {p.careNotes && <p className="text-sm"><span className="font-medium">Entretien : </span>{p.careNotes}</p>}
                 {p.notes && <p className="line-clamp-3 text-sm text-muted-foreground">{p.notes}</p>}
-                <div className="mt-auto flex gap-2 pt-2">
+                <div className="mt-auto flex flex-wrap gap-2 pt-2">
+                  <Button size="sm" variant="outline" onClick={() => { setTaskPlantId(p.id); setTaskTitle(""); setTaskDue(""); }}>
+                    Ajouter un rappel
+                  </Button>
                   {p.wateringIntervalDays && (
                     <Button size="sm" variant="outline" onClick={() => safeWrite(() => actions.waterPlant(p.id), (m) => toast.error(m)) && toast.success(`${p.name} arrosée`)}>
                       <Droplets /> Arrosé
@@ -214,6 +221,30 @@ function Plantes() {
           );
         })}
       </ul>
+
+      {taskPlantId && (
+        <Dialog open onOpenChange={(open) => !open && setTaskPlantId(null)}>
+          <DialogContent>
+            <DialogHeader><DialogTitle>Ajouter un rappel pour {data.plants.find((plant) => plant.id === taskPlantId)?.name ?? "cette plante"}</DialogTitle></DialogHeader>
+            <form className="flex flex-col gap-3" onSubmit={(event) => {
+              event.preventDefault();
+              if (!taskTitle.trim()) return;
+              if (safeWrite(() => actions.addTask(taskTitle.trim(), taskDue || null, taskPlantId), (m) => toast.error(m))) {
+                toast.success("Rappel ajouté au calendrier");
+                setTaskPlantId(null);
+              }
+            }}>
+              <label className="text-sm font-medium">Intervention
+                <input className={`${fieldClass} mt-1`} value={taskTitle} onChange={(event) => setTaskTitle(event.target.value)} placeholder="Ex. Engrais, taille, rempotage…" required />
+              </label>
+              <label className="text-sm font-medium">Date prévue
+                <input type="date" className={`${fieldClass} mt-1`} value={taskDue} onChange={(event) => setTaskDue(event.target.value)} />
+              </label>
+              <Button type="submit">Enregistrer le rappel</Button>
+            </form>
+          </DialogContent>
+        </Dialog>
+      )}
 
       {editing && (
         <PlantForm key={editing.key} open onOpenChange={(o) => !o && setEditing(null)} {...(editing.plant ? { plant: editing.plant } : {})} {...(editing.initial ? { initial: editing.initial } : {})} />
