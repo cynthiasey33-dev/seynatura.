@@ -88,6 +88,7 @@ function Bibliotheque() {
                   {detail.climate_notes?.hardiness && <p><strong>Rusticité :</strong> {detail.climate_notes.hardiness}</p>}
                   {detail.seasonal_care?.seasonal_advice && <p><strong>Conseils saisonniers :</strong> {detail.seasonal_care.seasonal_advice}</p>}
                   {detail.seasonal_care?.pruning && <p><strong>Taille :</strong> {detail.seasonal_care.pruning}</p>}
+                  {detail.toxicity?.pets ? <p><strong>Animaux :</strong> {detail.toxicity.pets}</p> : <p><strong>Précaution :</strong> toxicité non documentée pour cette espèce ; ne pas la considérer comme sans danger pour les animaux ou les enfants.</p>}
                 </div>
               ) : (
                 <p className="flex items-center gap-2 rounded-xl bg-secondary/50 p-3 text-xs text-muted-foreground">
