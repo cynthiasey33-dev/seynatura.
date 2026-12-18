@@ -196,6 +196,34 @@ export async function fetchPremiumLibrary(): Promise<{ premium: boolean; sheets:
   };
 }
 
+export async function fetchPremiumStatus(): Promise<boolean> {
+  const { url, key } = config();
+  const session = await validSession();
+  const response = await fetch(`${url}/functions/v1/create-portal-session`, {
+    method: "GET",
+    headers: { apikey: key, Authorization: `Bearer ${session.access_token}` },
+    cache: "no-store",
+  });
+  const result = await response.json().catch(() => ({}));
+  if (!response.ok) throw new Error(result.error || "Impossible de vérifier l'abonnement.");
+  return result.active === true;
+}
+
+export async function createBillingPortalSession(): Promise<string> {
+  const { url, key } = config();
+  const session = await validSession();
+  const response = await fetch(`${url}/functions/v1/create-portal-session`, {
+    method: "POST",
+    headers: { apikey: key, Authorization: `Bearer ${session.access_token}` },
+    cache: "no-store",
+  });
+  const result = await response.json().catch(() => ({}));
+  if (!response.ok || typeof result.url !== "string") {
+    throw new Error(result.error || "Impossible d'ouvrir la gestion de l'abonnement.");
+  }
+  return result.url;
+}
+
 export type PremiumPlan = "premium_monthly" | "premium_yearly" | "lifetime";
 
 export async function createCheckoutSession(plan: PremiumPlan): Promise<string> {
