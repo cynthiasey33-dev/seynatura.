@@ -66,6 +66,58 @@ export async function resendSignupConfirmation(email: string) {
   });
 }
 
+export async function requestPasswordReset(email: string) {
+  const { url, key } = config();
+  const redirectTo = `${window.location.origin}/profil`;
+  const response = await fetch(`${url}/auth/v1/recover?redirect_to=${encodeURIComponent(redirectTo)}`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", apikey: key },
+    body: JSON.stringify({ email }),
+  });
+  const result = await response.json().catch(() => ({}));
+  if (!response.ok) throw new Error(result.msg || result.message || "Impossible d'envoyer le lien de réinitialisation.");
+}
+
+export function handleRecoveryRedirect(): boolean {
+  const params = new URLSearchParams(window.location.hash.replace(/^#/, ""));
+  if (params.get("type") !== "recovery") return false;
+  const access_token = params.get("access_token");
+  const refresh_token = params.get("refresh_token");
+  if (!access_token || !refresh_token) return false;
+  const expiresIn = Number(params.get("expires_in") || 3600);
+  const userId = (() => {
+    try {
+      const payload = JSON.parse(atob(access_token.split(".")[1].replace(/-/g, "+").replace(/_/g, "/")));
+      return typeof payload.sub === "string" ? payload.sub : "";
+    } catch { return ""; }
+  })();
+  if (!userId) return false;
+  writeSession({
+    access_token,
+    refresh_token,
+    expires_at: Math.floor(Date.now() / 1000) + expiresIn,
+    user: { id: userId },
+  });
+  window.history.replaceState(null, "", window.location.pathname + window.location.search);
+  return true;
+}
+
+export async function updateAccountPassword(password: string) {
+  const { url, key } = config();
+  const session = await validSession();
+  const response = await fetch(`${url}/auth/v1/user`, {
+    method: "PUT",
+    headers: {
+      "Content-Type": "application/json",
+      apikey: key,
+      Authorization: `Bearer ${session.access_token}`,
+    },
+    body: JSON.stringify({ password }),
+  });
+  const result = await response.json().catch(() => ({}));
+  if (!response.ok) throw new Error(result.msg || result.message || "Impossible de modifier le mot de passe.");
+}
+
 export async function signIn(email: string, password: string) {
   const result = await authFetch("token?grant_type=password", { email, password });
   writeSession({ ...result, expires_at: Math.floor(Date.now() / 1000) + (result.expires_in || 3600) });
