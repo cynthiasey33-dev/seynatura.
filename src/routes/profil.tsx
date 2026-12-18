@@ -7,7 +7,7 @@ import { Switch } from "@/components/ui/switch";
 import { Field, PageHeader, Panel, fieldClass } from "@/components/common";
 import { ConfirmDelete } from "@/components/ConfirmDelete";
 import { actions, exportJson, parseBackup, safeWrite, todayStr, useAppData, useHydrated } from "@/lib/storage";
-import { createBillingPortalSession, createCheckoutSession, currentAccount, fetchPremiumStatus, resendSignupConfirmation, signIn, signOut, signUp, syncGarden, type PremiumPlan } from "@/lib/cloud";
+import { createBillingPortalSession, createCheckoutSession, currentAccount, fetchPremiumStatus, handleRecoveryRedirect, requestPasswordReset, resendSignupConfirmation, signIn, signOut, signUp, syncGarden, updateAccountPassword, type PremiumPlan } from "@/lib/cloud";
 
 export const Route = createFileRoute("/profil")({
   head: () => ({ meta: [{ title: "Profil — Seynatura" }, { name: "description", content: "Préférences et sauvegarde de vos données." }] }),
@@ -25,6 +25,11 @@ function ProfilePage() {
   const [account, setAccount] = useState(() => currentAccount());
   const [cloudBusy, setCloudBusy] = useState(false);
   const [resendBusy, setResendBusy] = useState(false);
+  const [resetBusy, setResetBusy] = useState(false);
+  const [resetRequested, setResetRequested] = useState(false);
+  const [recoveryMode, setRecoveryMode] = useState(false);
+  const [newPassword, setNewPassword] = useState("");
+  const [confirmPassword, setConfirmPassword] = useState("");
   const [cloudMessage, setCloudMessage] = useState("");
   const [billingPlan, setBillingPlan] = useState<PremiumPlan | null>(null);
   const [premiumActive, setPremiumActive] = useState(false);
@@ -39,7 +44,12 @@ function ProfilePage() {
       toast.error(error instanceof Error ? error.message : "Le paiement n’est pas encore disponible.");
     } finally { setBillingPlan(null); }
   };
-  useEffect(() => { setAccount(currentAccount()); }, []);
+  useEffect(() => {
+    const recovered = handleRecoveryRedirect();
+    setRecoveryMode(recovered);
+    setAccount(currentAccount());
+    if (recovered) setCloudMessage("Choisissez votre nouveau mot de passe ci-dessous.");
+  }, []);
   useEffect(() => {
     let cancelled = false;
     if (!account) {
@@ -84,6 +94,33 @@ function ProfilePage() {
     } catch (error) {
       setCloudMessage(error instanceof Error ? error.message : "Connexion impossible.");
     } finally { setCloudBusy(false); }
+  };
+  const sendPasswordReset = async () => {
+    setResetBusy(true);
+    setCloudMessage("");
+    try {
+      await requestPasswordReset(email.trim());
+      setResetRequested(true);
+      setCloudMessage("Si un compte correspond à cette adresse, un lien de réinitialisation vient d'être envoyé. Vérifiez aussi vos courriers indésirables.");
+    } catch (error) {
+      setCloudMessage(error instanceof Error ? error.message : "Impossible d'envoyer le lien pour le moment.");
+    } finally { setResetBusy(false); }
+  };
+  const saveNewPassword = async () => {
+    if (newPassword.length < 8) { setCloudMessage("Le mot de passe doit contenir au moins 8 caractères."); return; }
+    if (newPassword !== confirmPassword) { setCloudMessage("Les deux mots de passe ne correspondent pas."); return; }
+    setResetBusy(true);
+    setCloudMessage("");
+    try {
+      await updateAccountPassword(newPassword);
+      setRecoveryMode(false);
+      setNewPassword("");
+      setConfirmPassword("");
+      setCloudMessage("Mot de passe modifié. Vous êtes connecté à votre compte.");
+      setAccount(currentAccount());
+    } catch (error) {
+      setCloudMessage(error instanceof Error ? error.message : "Impossible de modifier le mot de passe.");
+    } finally { setResetBusy(false); }
   };
   const resendConfirmation = async () => {
     setResendBusy(true);
@@ -138,9 +175,21 @@ function ProfilePage() {
             <Field label="Mot de passe"><input className={fieldClass} type="password" autoComplete={creating ? "new-password" : "current-password"} value={password} onChange={(e) => setPassword(e.target.value)} /></Field>
             <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={creating} onChange={(e) => setCreating(e.target.checked)} /> Créer un nouveau compte</label>
             <Button onClick={connectCloud} disabled={cloudBusy || !email.trim() || password.length < 6}>{cloudBusy ? "Connexion…" : creating ? "Créer mon compte" : "Me connecter"}</Button>
+            {!creating && <Button type="button" variant="ghost" onClick={sendPasswordReset} disabled={resetBusy || !email.trim()}>
+              {resetBusy ? "Envoi…" : "Mot de passe oublié ?"}
+            </Button>}
+            {resetRequested && <p className="text-xs text-muted-foreground">Le lien vous ramènera ici pour choisir un nouveau mot de passe.</p>}
             <Button type="button" variant="outline" onClick={resendConfirmation} disabled={resendBusy || !email.trim()}>
               {resendBusy ? "Envoi…" : "Renvoyer le mail de confirmation"}
             </Button>
+          </div>
+        )}
+        {recoveryMode && (
+          <div className="mt-4 space-y-3 rounded-xl border p-4">
+            <h3 className="font-semibold">Nouveau mot de passe</h3>
+            <Field label="Nouveau mot de passe"><input className={fieldClass} type="password" autoComplete="new-password" value={newPassword} onChange={(e) => setNewPassword(e.target.value)} /></Field>
+            <Field label="Confirmer le mot de passe"><input className={fieldClass} type="password" autoComplete="new-password" value={confirmPassword} onChange={(e) => setConfirmPassword(e.target.value)} /></Field>
+            <Button onClick={saveNewPassword} disabled={resetBusy || newPassword.length < 8 || !confirmPassword}>{resetBusy ? "Modification…" : "Enregistrer le nouveau mot de passe"}</Button>
           </div>
         )}
         {cloudMessage && <p role="status" className="mt-3 text-sm text-muted-foreground">{cloudMessage}</p>}
