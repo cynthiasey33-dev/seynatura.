@@ -1,26 +1,52 @@
 # Seynatura
 
-Application de jardinage en français : suivi des plantes, bibliothèque botanique, journal, calendrier et diagnostic d'observation.
+Application web de jardinage en français : suivi des plantes, plan du jardin, diagnostic simple du sol, bibliothèque botanique, journal, calendrier mensuel, rappels et diagnostic des symptômes.
 
-- Application publiée : https://seynatura.lovable.app
-- Dépôt source : https://github.com/cynthiasey33-dev/seynatura
+- **Application en production :** https://seynatura.vercel.app
+- **Dépôt source :** https://github.com/cynthiasey33-dev/seynatura.
+- **Hébergement :** Vercel
+- **Authentification, synchronisation et base botanique :** Supabase
+- **Paiement Premium :** Stripe Checkout et webhook
 
-## Sauvegarde du code
+## Fonctionnalités
 
-Le code source exporté depuis Lovable est conservé dans ce dépôt. Les données des utilisateurs restent stockées localement dans leur navigateur (clé `seynatura:v1`) ; ne pas réinitialiser ce stockage ni migrer les données sans décision explicite.
+- Gestion des plantes, de leur exposition, de leur emplacement et de leur arrosage.
+- Plan du jardin avec positionnement manuel des plantes.
+- Diagnostic indicatif de la texture, du drainage et du pH du sol.
+- Calendrier mensuel avec tâches, rappels d'arrosage, saisons, équinoxes, solstices, Sainte-Catherine et phases lunaires facultatives.
+- Journal d'observations avec photos.
+- Diagnostic guidé des symptômes des plantes.
+- Export et import JSON des données.
+- Sauvegarde locale et synchronisation cloud sur le compte de l'utilisateur.
 
 ## Bibliothèque botanique
 
-Le catalogue initial comprend 200 entrées :
+Le catalogue contient 200 entrées :
 - 80 plantes d'intérieur
 - 40 agrumes
 - 40 plantes aromatiques
 - 40 rosiers
 
-Les entrées sont actuellement marquées `demo`. Elles servent de catalogue de départ ; les conseils d'entretien, de toxicité et les données horticoles détaillées ne doivent pas être présentés comme vérifiés avant validation sur des sources fiables.
+Les 20 dernières fiches de rosiers restent signalées « À vérifier ». Certaines informations de toxicité ne sont pas encore documentées : l'interface affiche alors une précaution explicite et ne présente pas la plante comme sans danger.
+
+Les fiches détaillées sont servies par la fonction Supabase authentifiée `premium-library`, après vérification d'un abonnement actif.
+
+## Premium et paiements
+
+- Offre mensuelle de lancement : **0,99 € TTC / mois**, sans engagement.
+- Les formules annuelle et à vie restent désactivées tant qu'elles ne sont pas configurées.
+- La création de session passe par `create-checkout`.
+- Les abonnements sont synchronisés par `stripe-webhook`.
+
+Ne jamais enregistrer de clé Stripe, de clé Supabase secrète ou de secret webhook dans Git. Les secrets restent dans les paramètres Supabase Edge Functions.
 
 ## Développement
 
-Scripts disponibles : `bun run dev`, `bun run build`, `bun run lint`, `bun run test`.
+Scripts disponibles :
 
-Source exportée depuis le projet Lovable au commit initial `e789f82dc5125a0fc144752ff86e2c2a366c03a5`.
+- `bun run dev`
+- `bun run build`
+- `bun run lint`
+- `bun run test`
+
+Le fichier `src/lib/storage.ts` conserve une validation rétrocompatible des sauvegardes locales. Toute évolution du modèle doit préserver les sauvegardes existantes.
