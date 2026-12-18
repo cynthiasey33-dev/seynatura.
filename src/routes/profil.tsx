@@ -7,7 +7,7 @@ import { Switch } from "@/components/ui/switch";
 import { Field, PageHeader, Panel, fieldClass } from "@/components/common";
 import { ConfirmDelete } from "@/components/ConfirmDelete";
 import { actions, exportJson, parseBackup, safeWrite, todayStr, useAppData, useHydrated } from "@/lib/storage";
-import { createCheckoutSession, currentAccount, signIn, signOut, signUp, syncGarden, type PremiumPlan } from "@/lib/cloud";
+import { createCheckoutSession, currentAccount, resendSignupConfirmation, signIn, signOut, signUp, syncGarden, type PremiumPlan } from "@/lib/cloud";
 
 export const Route = createFileRoute("/profil")({
   head: () => ({ meta: [{ title: "Profil — Seynatura" }, { name: "description", content: "Préférences et sauvegarde de vos données." }] }),
@@ -24,6 +24,7 @@ function ProfilePage() {
   const [creating, setCreating] = useState(false);
   const [account, setAccount] = useState(() => currentAccount());
   const [cloudBusy, setCloudBusy] = useState(false);
+  const [resendBusy, setResendBusy] = useState(false);
   const [cloudMessage, setCloudMessage] = useState("");
   const [billingPlan, setBillingPlan] = useState<PremiumPlan | null>(null);
   const startPremiumCheckout = async (plan: PremiumPlan) => {
@@ -59,6 +60,18 @@ function ProfilePage() {
     } catch (error) {
       setCloudMessage(error instanceof Error ? error.message : "Connexion impossible.");
     } finally { setCloudBusy(false); }
+  };
+  const resendConfirmation = async () => {
+    setResendBusy(true);
+    setCloudMessage("");
+    try {
+      await resendSignupConfirmation(email.trim());
+      setCloudMessage("Demande de renvoi effectuée. Vérifiez votre boîte de réception et vos courriers indésirables.");
+    } catch (error) {
+      setCloudMessage(error instanceof Error ? error.message : "Impossible de renvoyer le mail pour le moment.");
+    } finally {
+      setResendBusy(false);
+    }
   };
   const synchronize = async () => {
     setCloudBusy(true); setCloudMessage("");
@@ -101,6 +114,9 @@ function ProfilePage() {
             <Field label="Mot de passe"><input className={fieldClass} type="password" autoComplete={creating ? "new-password" : "current-password"} value={password} onChange={(e) => setPassword(e.target.value)} /></Field>
             <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={creating} onChange={(e) => setCreating(e.target.checked)} /> Créer un nouveau compte</label>
             <Button onClick={connectCloud} disabled={cloudBusy || !email.trim() || password.length < 6}>{cloudBusy ? "Connexion…" : creating ? "Créer mon compte" : "Me connecter"}</Button>
+            <Button type="button" variant="outline" onClick={resendConfirmation} disabled={resendBusy || !email.trim()}>
+              {resendBusy ? "Envoi…" : "Renvoyer le mail de confirmation"}
+            </Button>
           </div>
         )}
         {cloudMessage && <p role="status" className="mt-3 text-sm text-muted-foreground">{cloudMessage}</p>}
