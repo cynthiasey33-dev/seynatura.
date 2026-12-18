@@ -68,7 +68,7 @@ Deno.serve(async (req: Request) => {
     .from("plant_species")
     .select("slug,scientific_name,common_names,description,sunlight,watering,soil,seasonal_care,climate_notes,toxicity,sources")
     .eq("is_premium", true)
-    .eq("editorial_status", "published")
+    .in("editorial_status", ["published", "review"])
     .order("slug", { ascending: true });
 
   if (sheetsError) return json({ error: "Impossible de charger les fiches botaniques." }, 500);
