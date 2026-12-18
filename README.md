@@ -37,6 +37,7 @@ Les fiches détaillées sont servies par la fonction Supabase authentifiée `pre
 - Les formules annuelle et à vie restent désactivées tant qu'elles ne sont pas configurées.
 - La création de session passe par `create-checkout`.
 - Les abonnements sont synchronisés par `stripe-webhook`.
+- Le portail client Stripe permet de mettre à jour le moyen de paiement, consulter les factures et résilier à la fin de la période payée ; il est servi par `create-portal-session`.
 
 Ne jamais enregistrer de clé Stripe, de clé Supabase secrète ou de secret webhook dans Git. Les secrets restent dans les paramètres Supabase Edge Functions.
 
