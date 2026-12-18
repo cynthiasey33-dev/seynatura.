@@ -11,6 +11,9 @@ export const DEFAULT_SETTINGS: Settings = {
   region: "",
   gardenType: "",
   showLunar: false,
+  soilTexture: "inconnu",
+  soilDrainage: "inconnu",
+  soilPh: "inconnu",
 };
 
 export const emptyData = (): AppData => ({
@@ -39,6 +42,8 @@ const plantSchema = z.object({
   wateringIntervalDays: z.number().int().positive().nullable().default(null),
   lastWateredAt: z.string().nullable().default(null),
   photo: z.string().nullable().default(null),
+  mapX: z.number().min(0).max(100).nullable().default(null),
+  mapY: z.number().min(0).max(100).nullable().default(null),
   createdAt: z.string(),
   updatedAt: z.string(),
 });
@@ -67,6 +72,9 @@ const settingsSchema = z.object({
   region: z.string().default(""),
   gardenType: z.string().default(""),
   showLunar: z.boolean().default(false),
+  soilTexture: z.enum(["inconnu", "argileux", "limoneux", "sableux", "calcaire"]).default("inconnu"),
+  soilDrainage: z.enum(["inconnu", "bon", "moyen", "lent"]).default("inconnu"),
+  soilPh: z.enum(["inconnu", "acide", "neutre", "calcaire"]).default("inconnu"),
 });
 export const appDataSchema = z.object({
   version: z.literal(1),
