@@ -158,7 +158,7 @@ export type PremiumLibrarySheet = {
   sunlight?: { exposure?: string };
   watering?: { guidance?: string };
   soil?: { guidance?: string };
-  seasonal_care?: { pruning?: string };
+  seasonal_care?: { pruning?: string; seasonal_advice?: string };
   climate_notes?: { hardiness?: string };
   sources: { title: string; url?: string }[];
 };
