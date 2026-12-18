@@ -7,7 +7,7 @@ import { Switch } from "@/components/ui/switch";
 import { Field, PageHeader, Panel, fieldClass } from "@/components/common";
 import { ConfirmDelete } from "@/components/ConfirmDelete";
 import { actions, exportJson, parseBackup, safeWrite, todayStr, useAppData, useHydrated } from "@/lib/storage";
-import { currentAccount, signIn, signOut, signUp, syncGarden } from "@/lib/cloud";
+import { createCheckoutSession, currentAccount, signIn, signOut, signUp, syncGarden, type PremiumPlan } from "@/lib/cloud";
 
 export const Route = createFileRoute("/profil")({
   head: () => ({ meta: [{ title: "Profil — Seynatura" }, { name: "description", content: "Préférences et sauvegarde de vos données." }] }),
@@ -25,6 +25,17 @@ function ProfilePage() {
   const [account, setAccount] = useState(() => currentAccount());
   const [cloudBusy, setCloudBusy] = useState(false);
   const [cloudMessage, setCloudMessage] = useState("");
+  const [billingPlan, setBillingPlan] = useState<PremiumPlan | null>(null);
+  const startPremiumCheckout = async (plan: PremiumPlan) => {
+    if (!account) { setCloudMessage("Connectez-vous à votre compte pour souscrire à Seynatura Premium."); return; }
+    setBillingPlan(plan);
+    try {
+      const url = await createCheckoutSession(plan);
+      window.location.assign(url);
+    } catch (error) {
+      toast.error(error instanceof Error ? error.message : "Le paiement n’est pas encore disponible.");
+    } finally { setBillingPlan(null); }
+  };
   useEffect(() => { setAccount(currentAccount()); }, []);
   const connectCloud = async () => {
     setCloudBusy(true); setCloudMessage("");
@@ -93,6 +104,25 @@ function ProfilePage() {
           </div>
         )}
         {cloudMessage && <p role="status" className="mt-3 text-sm text-muted-foreground">{cloudMessage}</p>}
+      </Panel>
+      <Panel title="Seynatura Premium">
+        <p className="mb-4 text-sm text-muted-foreground">Débloquez les fiches botaniques détaillées, leurs conseils saisonniers et leurs sources. Le montant exact sera affiché et confirmé sur la page de paiement sécurisée.</p>
+        <div className="grid gap-3 sm:grid-cols-3">
+          {([
+            { id: "premium_monthly", title: "Mensuel", detail: "Renouvellement chaque mois" },
+            { id: "premium_yearly", title: "Annuel", detail: "Renouvellement chaque année" },
+            { id: "lifetime", title: "Accès à vie", detail: "Paiement unique" },
+          ] as const).map((offer) => (
+            <div key={offer.id} className="rounded-xl border p-4">
+              <h3 className="font-semibold">{offer.title}</h3>
+              <p className="mb-3 mt-1 text-xs text-muted-foreground">{offer.detail}</p>
+              <Button className="w-full" variant={offer.id === "premium_yearly" ? "default" : "outline"} disabled={!account || billingPlan !== null} onClick={() => startPremiumCheckout(offer.id)}>
+                {billingPlan === offer.id ? "Préparation…" : "Choisir"}
+              </Button>
+            </div>
+          ))}
+        </div>
+        {!account && <p className="mt-3 text-xs text-muted-foreground">Connectez-vous pour accéder au paiement Premium.</p>}
       </Panel>
       <div className="grid gap-4 md:grid-cols-2">
         <Panel title="Préférences">
