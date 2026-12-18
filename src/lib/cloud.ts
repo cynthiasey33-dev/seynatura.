@@ -50,7 +50,8 @@ export function currentAccount() {
   return session?.user ?? null;
 }
 export async function signUp(email: string, password: string) {
-  const result = await authFetch("signup", { email, password });
+  const redirectTo = `${window.location.origin}/profil`;
+  const result = await authFetch(`signup?redirect_to=${encodeURIComponent(redirectTo)}`, { email, password });
   if (result.access_token && result.refresh_token) {
     writeSession({ ...result, expires_at: Math.floor(Date.now() / 1000) + (result.expires_in || 3600) });
   }
