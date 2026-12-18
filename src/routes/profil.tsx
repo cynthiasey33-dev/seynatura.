@@ -7,7 +7,7 @@ import { Switch } from "@/components/ui/switch";
 import { Field, PageHeader, Panel, fieldClass } from "@/components/common";
 import { ConfirmDelete } from "@/components/ConfirmDelete";
 import { actions, exportJson, parseBackup, safeWrite, todayStr, useAppData, useHydrated } from "@/lib/storage";
-import { createCheckoutSession, currentAccount, resendSignupConfirmation, signIn, signOut, signUp, syncGarden, type PremiumPlan } from "@/lib/cloud";
+import { createBillingPortalSession, createCheckoutSession, currentAccount, fetchPremiumStatus, resendSignupConfirmation, signIn, signOut, signUp, syncGarden, type PremiumPlan } from "@/lib/cloud";
 
 export const Route = createFileRoute("/profil")({
   head: () => ({ meta: [{ title: "Profil — Seynatura" }, { name: "description", content: "Préférences et sauvegarde de vos données." }] }),
@@ -27,6 +27,8 @@ function ProfilePage() {
   const [resendBusy, setResendBusy] = useState(false);
   const [cloudMessage, setCloudMessage] = useState("");
   const [billingPlan, setBillingPlan] = useState<PremiumPlan | null>(null);
+  const [premiumActive, setPremiumActive] = useState(false);
+  const [portalBusy, setPortalBusy] = useState(false);
   const startPremiumCheckout = async (plan: PremiumPlan) => {
     if (!account) { setCloudMessage("Connectez-vous à votre compte pour souscrire à Seynatura Premium."); return; }
     setBillingPlan(plan);
@@ -38,6 +40,28 @@ function ProfilePage() {
     } finally { setBillingPlan(null); }
   };
   useEffect(() => { setAccount(currentAccount()); }, []);
+  useEffect(() => {
+    let cancelled = false;
+    if (!account) {
+      setPremiumActive(false);
+      return;
+    }
+    fetchPremiumStatus()
+      .then((active) => { if (!cancelled) setPremiumActive(active); })
+      .catch(() => { if (!cancelled) setPremiumActive(false); });
+    return () => { cancelled = true; };
+  }, [account]);
+  const managePremium = async () => {
+    setPortalBusy(true);
+    try {
+      const url = await createBillingPortalSession();
+      window.location.assign(url);
+    } catch (error) {
+      toast.error(error instanceof Error ? error.message : "Impossible d'ouvrir la gestion de l'abonnement.");
+    } finally {
+      setPortalBusy(false);
+    }
+  };
   const connectCloud = async () => {
     setCloudBusy(true); setCloudMessage("");
     try {
@@ -139,6 +163,20 @@ function ProfilePage() {
           ))}
         </div>
         {!account && <p className="mt-3 text-xs text-muted-foreground">Connectez-vous pour accéder au paiement Premium.</p>}
+        {account && (
+          <div className="mt-4 rounded-xl bg-secondary/60 p-3">
+            {premiumActive ? (
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <p className="text-sm font-medium">Votre abonnement Premium est actif.</p>
+                <Button variant="outline" onClick={managePremium} disabled={portalBusy}>
+                  {portalBusy ? "Ouverture…" : "Gérer ou résilier"}
+                </Button>
+              </div>
+            ) : (
+              <p className="text-xs text-muted-foreground">Après souscription, vous pourrez gérer votre moyen de paiement et résilier votre abonnement depuis cette page.</p>
+            )}
+          </div>
+        )}
       </Panel>
       <div className="grid gap-4 md:grid-cols-2">
         <Panel title="Préférences">
