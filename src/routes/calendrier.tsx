@@ -48,7 +48,7 @@ function CalendarPage() {
     if (!plant.lastWateredAt) return selectedDate === today;
     const last = fromKey(plant.lastWateredAt);
     const elapsed = Math.round((selected.getTime() - last.getTime()) / DAY);
-    return elapsed >= plant.wateringIntervalDays && elapsed % plant.wateringIntervalDays === 0;
+    return elapsed >= plant.wateringIntervalDays && (selectedDate === today || key === today || elapsed % plant.wateringIntervalDays === 0);
   });
   const cur = currentSeason(now, data.settings.hemisphere);
   const markers = [...yearMarkers(now.getFullYear(), data.settings.hemisphere), ...yearMarkers(now.getFullYear() + 1, data.settings.hemisphere)].filter((marker) => marker.date >= now).slice(0, 4);
@@ -63,9 +63,9 @@ function CalendarPage() {
       <PageHeader title="Calendrier" subtitle={`Hémisphère ${data.settings.hemisphere} · modifiable dans le Profil`} />
       <Panel title="Mon calendrier du jardin">
         <div className="mb-4 flex items-center justify-between gap-3">
-          <button type="button" className="rounded-lg border p-2 hover:bg-muted" aria-label="Mois précédent" onClick={() => setMonth(new Date(y, m - 1, 1))}><ChevronLeft className="size-5" /></button>
+          <button type="button" className="rounded-lg border p-2 hover:bg-muted" aria-label="Mois précédent" onClick={() => { const nextMonth = new Date(y, m - 1, 1); setMonth(nextMonth); setSelectedDate(dateKey(nextMonth)); }}><ChevronLeft className="size-5" /></button>
           <h2 className="text-xl font-semibold capitalize text-primary">{monthLabel}</h2>
-          <button type="button" className="rounded-lg border p-2 hover:bg-muted" aria-label="Mois suivant" onClick={() => setMonth(new Date(y, m + 1, 1))}><ChevronRight className="size-5" /></button>
+          <button type="button" className="rounded-lg border p-2 hover:bg-muted" aria-label="Mois suivant" onClick={() => { const nextMonth = new Date(y, m + 1, 1); setMonth(nextMonth); setSelectedDate(dateKey(nextMonth)); }}><ChevronRight className="size-5" /></button>
         </div>
         <div className="grid grid-cols-7 gap-1">
           {weekdayLabels.map((label) => <div key={label} className="py-2 text-center text-xs font-semibold text-muted-foreground">{label}</div>)}
@@ -86,7 +86,7 @@ function CalendarPage() {
                 type="button"
                 aria-pressed={active}
                 aria-label={`${day.toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" })}, ${taskCount} tâche(s), ${waterCount} rappel(s) d'arrosage`}
-                onClick={() => setSelectedDate(key)}
+                onClick={() => { setSelectedDate(key); if (!inMonth) setMonth(new Date(day.getFullYear(), day.getMonth(), 1)); }}
                 className={`min-h-16 rounded-lg border p-1 text-left transition-colors sm:min-h-20 sm:p-2 ${active ? "border-primary bg-primary/10 ring-1 ring-primary" : "border-transparent hover:border-border hover:bg-muted"} ${inMonth ? "text-foreground" : "text-muted-foreground/50"} ${key === today ? "font-bold" : ""}`}
               >
                 <span className="text-sm">{day.getDate()}</span>
