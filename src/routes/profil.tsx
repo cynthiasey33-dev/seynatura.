@@ -122,7 +122,7 @@ function ProfilePage() {
         {cloudMessage && <p role="status" className="mt-3 text-sm text-muted-foreground">{cloudMessage}</p>}
       </Panel>
       <Panel title="Seynatura Premium">
-        <p className="mb-4 text-sm text-muted-foreground">Débloquez les fiches botaniques détaillées, leurs conseils saisonniers et leurs sources. Offre de lancement : 0,99 € par mois pour l’abonnement mensuel. Les autres formules seront précisées avant leur activation.</p>
+        <p className="mb-4 text-sm text-muted-foreground">Débloquez les fiches botaniques détaillées, leurs conseils saisonniers et leurs sources. Offre de lancement : 0,99 € par mois, sans engagement.</p>
         <div className="grid gap-3 sm:grid-cols-3">
           {([
             { id: "premium_monthly", title: "Mensuel", detail: "0,99 € / mois · sans engagement" },
@@ -131,9 +131,9 @@ function ProfilePage() {
           ] as const).map((offer) => (
             <div key={offer.id} className="rounded-xl border p-4">
               <h3 className="font-semibold">{offer.title}</h3>
-              <p className="mb-3 mt-1 text-xs text-muted-foreground">{offer.detail}</p>
-              <Button className="w-full" variant={offer.id === "premium_yearly" ? "default" : "outline"} disabled={!account || billingPlan !== null} onClick={() => startPremiumCheckout(offer.id)}>
-                {billingPlan === offer.id ? "Préparation…" : "Choisir"}
+              <p className="mb-3 mt-1 text-xs text-muted-foreground">{offer.id === "premium_monthly" ? offer.detail : "Bientôt disponible"}</p>
+              <Button className="w-full" variant="outline" disabled={offer.id !== "premium_monthly" || !account || billingPlan !== null} onClick={() => startPremiumCheckout(offer.id)}>
+                {offer.id !== "premium_monthly" ? "Bientôt" : billingPlan === offer.id ? "Préparation…" : "Choisir"}
               </Button>
             </div>
           ))}
