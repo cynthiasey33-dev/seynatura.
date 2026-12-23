@@ -45,6 +45,14 @@ export function AppShell({ children }: { children: ReactNode }) {
 
       <main className="mx-auto w-full max-w-5xl px-4 pb-28 pt-6 sm:px-6 lg:px-10 lg:pb-12 lg:pt-10">
         {children}
+        <footer className="mt-10 border-t border-border pt-5 text-xs text-muted-foreground">
+          <nav aria-label="Informations et conditions" className="flex flex-wrap gap-x-4 gap-y-2">
+            <Link to="/informations-legales" className="underline underline-offset-4 hover:text-foreground">Informations légales</Link>
+            <Link to="/confidentialite" className="underline underline-offset-4 hover:text-foreground">Confidentialité</Link>
+            <Link to="/conditions" className="underline underline-offset-4 hover:text-foreground">Conditions d’utilisation et de vente</Link>
+          </nav>
+          <p className="mt-3">Seynatura · Cultiver le vivant.</p>
+        </footer>
       </main>
 
       <nav
