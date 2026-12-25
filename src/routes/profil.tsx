@@ -187,6 +187,7 @@ function ProfilePage() {
                   try {
                     await signIn(account.email!, deletePassword);
                     await deleteAccount();
+                    actions.reset();
                     setAccount(null);
                     setDeletePhrase("");
                     setDeletePassword("");
