@@ -298,3 +298,19 @@ export async function createCheckoutSession(plan: PremiumPlan): Promise<string> 
   return result.url;
 }
 
+
+/** Permanently deletes the authenticated account and its cloud data. */
+export async function deleteAccount(): Promise<void> {
+  const { url, key } = config();
+  const session = await validSession();
+  const response = await fetch(`${url}/functions/v1/delete-account`, {
+    method: "POST",
+    headers: { apikey: key, Authorization: `Bearer ${session.access_token}`, "Content-Type": "application/json" },
+    body: JSON.stringify({ confirm: "DELETE_MY_ACCOUNT" }),
+    cache: "no-store",
+  });
+  const result = await response.json().catch(() => ({}));
+  if (!response.ok || result.deleted !== true) throw new Error(result.error || "La suppression du compte a échoué.");
+  writeSession(null);
+  try { localStorage.removeItem("seynatura:v1"); localStorage.removeItem("seynatura:v1:backup"); } catch { /* Account already deleted server-side. */ }
+}
