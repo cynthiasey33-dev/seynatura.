@@ -1,13 +1,13 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import { toast } from "sonner";
-import { Download, Upload } from "lucide-react";
+import { Download, Upload, Trash2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Switch } from "@/components/ui/switch";
 import { Field, PageHeader, Panel, fieldClass } from "@/components/common";
 import { ConfirmDelete } from "@/components/ConfirmDelete";
 import { actions, exportJson, parseBackup, safeWrite, todayStr, useAppData, useHydrated } from "@/lib/storage";
-import { createBillingPortalSession, createCheckoutSession, currentAccount, fetchPremiumStatus, handleRecoveryRedirect, requestPasswordReset, resendSignupConfirmation, signIn, signOut, signUp, syncGarden, updateAccountPassword, type PremiumPlan } from "@/lib/cloud";
+import { createBillingPortalSession, createCheckoutSession, currentAccount, fetchPremiumStatus, handleRecoveryRedirect, requestPasswordReset, resendSignupConfirmation, signIn, signOut, signUp, syncGarden, updateAccountPassword, deleteAccount, type PremiumPlan } from "@/lib/cloud";
 
 export const Route = createFileRoute("/profil")({
   head: () => ({ meta: [{ title: "Profil — Seynatura" }, { name: "description", content: "Préférences et sauvegarde de vos données." }] }),
@@ -34,6 +34,9 @@ function ProfilePage() {
   const [billingPlan, setBillingPlan] = useState<PremiumPlan | null>(null);
   const [premiumActive, setPremiumActive] = useState(false);
   const [portalBusy, setPortalBusy] = useState(false);
+  const [deletePhrase, setDeletePhrase] = useState("");
+  const [deletePassword, setDeletePassword] = useState("");
+  const [deleteBusy, setDeleteBusy] = useState(false);
   const startPremiumCheckout = async (plan: PremiumPlan) => {
     if (!account) { setCloudMessage("Connectez-vous à votre compte pour souscrire à Seynatura Premium."); return; }
     setBillingPlan(plan);
@@ -166,6 +169,37 @@ function ProfilePage() {
             <div className="flex flex-wrap gap-2">
               <Button onClick={synchronize} disabled={cloudBusy}>{cloudBusy ? "Synchronisation…" : "Synchroniser mon jardin"}</Button>
               <Button variant="outline" onClick={async () => { try { await signOut(); } finally { setAccount(null); setCloudMessage("Déconnecté. Les données de cet appareil sont conservées."); } }}>Se déconnecter</Button>
+            </div>
+            <div className="mt-4 rounded-xl border border-destructive/40 p-4">
+              <h3 className="font-semibold text-destructive">Supprimer définitivement mon compte</h3>
+              <p className="mt-1 text-sm text-muted-foreground">Cette action supprime votre compte, votre jardin synchronisé et les données associées. Elle est irréversible. Exportez d’abord votre sauvegarde JSON si vous souhaitez la conserver. Tout abonnement Stripe encore en cours doit être résilié avant la suppression.</p>
+              <div className="mt-3 space-y-3">
+                <Field label="Mot de passe actuel (confirmation de sécurité)">
+                  <input className={fieldClass} type="password" autoComplete="current-password" value={deletePassword} onChange={(e) => setDeletePassword(e.target.value)} />
+                </Field>
+                <Field label="Tapez SUPPRIMER pour confirmer">
+                  <input className={fieldClass} value={deletePhrase} onChange={(e) => setDeletePhrase(e.target.value)} autoComplete="off" />
+                </Field>
+                <Button variant="destructive" disabled={deleteBusy || deletePhrase !== "SUPPRIMER" || !deletePassword || !account.email} onClick={async () => {
+                  if (!window.confirm("Confirmer la suppression définitive du compte et de toutes les données synchronisées ?")) return;
+                  setDeleteBusy(true);
+                  setCloudMessage("");
+                  try {
+                    await signIn(account.email!, deletePassword);
+                    await deleteAccount();
+                    setAccount(null);
+                    setDeletePhrase("");
+                    setDeletePassword("");
+                    setCloudMessage("Compte et données synchronisées supprimés. Les données locales Seynatura de cet appareil ont également été effacées.");
+                  } catch (error) {
+                    setCloudMessage(error instanceof Error ? error.message : "Suppression impossible.");
+                  } finally {
+                    setDeleteBusy(false);
+                  }
+                }}>
+                  <Trash2 /> {deleteBusy ? "Suppression…" : "Supprimer mon compte"}
+                </Button>
+              </div>
             </div>
           </div>
         ) : (
