@@ -42,7 +42,7 @@ function Privacy() {
       </Panel>
       <Panel title="Vos droits">
         <p className="text-sm">Dans les conditions prévues par le RGPD, vous pouvez demander l’accès, la rectification, l’effacement, la limitation, la portabilité ou vous opposer à certains traitements. Adressez votre demande à [E-MAIL À COMPLÉTER]. Vous pouvez également introduire une réclamation auprès de la CNIL.</p>
-        <p className="mt-2 text-sm">Avant lancement, l’éditeur doit mettre en place une procédure effective d’export et de suppression des données du compte et de ses sauvegardes. La suppression de l’application sur votre téléphone n’efface pas à elle seule une copie synchronisée.</p>
+        <p className="mt-2 text-sm">Vous pouvez exporter votre carnet au format JSON depuis votre profil. Depuis le même écran, un utilisateur connecté peut demander la suppression définitive de son compte après confirmation par son mot de passe et saisie du mot « SUPPRIMER ». La suppression efface le compte d’authentification, les données personnelles synchronisées associées et les copies locales Seynatura présentes sur l’appareil utilisé. Les éventuelles obligations légales de conservation de certaines données de facturation doivent être respectées. La suppression de l’application seule n’efface pas une copie synchronisée.</p>
       </Panel>
       <Panel title="Cookies et stockage local">
         <p className="text-sm">Seynatura utilise le stockage local du navigateur pour conserver le carnet et une copie de secours. Le service utilise également un service worker pour mettre en cache certaines ressources de l’application. La liste exhaustive des cookies, traceurs et services tiers doit être vérifiée avant publication.</p>
