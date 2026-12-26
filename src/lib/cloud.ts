@@ -1,4 +1,5 @@
 import type { AppData } from "./types";
+import { clearLocalData } from "./storage";
 
 type AuthUser = { id: string; email?: string };
 type AuthSession = {
@@ -312,5 +313,5 @@ export async function deleteAccount(): Promise<void> {
   const result = await response.json().catch(() => ({}));
   if (!response.ok || result.deleted !== true) throw new Error(result.error || "La suppression du compte a échoué.");
   writeSession(null);
-  try { localStorage.removeItem("seynatura:v1"); localStorage.removeItem("seynatura:v1:backup"); } catch { /* Account already deleted server-side. */ }
+  clearLocalData();
 }
