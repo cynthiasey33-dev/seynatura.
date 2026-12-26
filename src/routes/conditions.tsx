@@ -21,7 +21,7 @@ function Terms() {
         <p className="text-sm">L’utilisateur est responsable de l’exactitude des informations fournies pour son compte et de la confidentialité de ses identifiants. Le carnet est conservé localement sur l’appareil ; la synchronisation nécessite un compte connecté. Il est recommandé d’exporter régulièrement une sauvegarde depuis le profil.</p>
       </Panel>
       <Panel title="Offre Premium">
-        <p className="text-sm">Le projet d’offre Premium prévoit un abonnement mensuel à 0,99 € TTC. Le prix, la périodicité, la date de facturation, les modalités de renouvellement automatique, les conditions de résiliation et les éventuelles taxes doivent être confirmés dans le parcours de commande avant l’ouverture des ventes.</p>
+        <p className="text-sm">L’offre Premium est configurée à 0,99 € TTC par mois. L’abonnement est récurrent. Avant toute validation de commande, le parcours doit présenter clairement la périodicité, le renouvellement, la date de prélèvement et les modalités de résiliation applicables.</p>
         <p className="mt-2 text-sm">Les paiements sont opérés par Stripe. La gestion et la résiliation de l’abonnement sont accessibles via le portail de facturation lorsqu’il est disponible.</p>
       </Panel>
       <Panel title="Rétractation et réclamations">
