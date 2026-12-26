@@ -15,7 +15,7 @@ function Privacy() {
         <strong>Politique à finaliser avant commercialisation.</strong> L’identité et les coordonnées du responsable de traitement, la durée de conservation et la région d’hébergement doivent être confirmées et complétées.
       </div>
       <Panel title="Responsable du traitement">
-        <p className="text-sm">[IDENTITÉ ET COORDONNÉES DE L’ÉDITEUR À COMPLÉTER]. Pour toute demande relative aux données personnelles : [E-MAIL DE CONTACT À COMPLÉTER].</p>
+        <p className="text-sm">Chloé Seynat. Pour toute demande relative aux données personnelles, utilisez le formulaire « Nous contacter » accessible en bas de chaque page.</p>
       </Panel>
       <Panel title="Données traitées">
         <ul className="list-disc space-y-2 pl-5 text-sm">
@@ -41,7 +41,7 @@ function Privacy() {
         <p className="text-sm">Les durées exactes doivent être définies par catégorie de données avant lancement : compte, carnet synchronisé, facturation, journaux de sécurité et demandes adressées au support. [DURÉES À COMPLÉTER ET À VALIDER].</p>
       </Panel>
       <Panel title="Vos droits">
-        <p className="text-sm">Dans les conditions prévues par le RGPD, vous pouvez demander l’accès, la rectification, l’effacement, la limitation, la portabilité ou vous opposer à certains traitements. Adressez votre demande à [E-MAIL À COMPLÉTER]. Vous pouvez également introduire une réclamation auprès de la CNIL.</p>
+        <p className="text-sm">Dans les conditions prévues par le RGPD, vous pouvez demander l’accès, la rectification, l’effacement, la limitation, la portabilité ou vous opposer à certains traitements. Adressez votre demande au moyen du formulaire « Nous contacter ». Vous pouvez également introduire une réclamation auprès de la CNIL.</p>
         <p className="mt-2 text-sm">Vous pouvez exporter votre carnet au format JSON depuis votre profil. Depuis le même écran, un utilisateur connecté peut demander la suppression définitive de son compte après confirmation par son mot de passe et saisie du mot « SUPPRIMER ». La suppression efface le compte d’authentification, les données personnelles synchronisées associées et les copies locales Seynatura présentes sur l’appareil utilisé. Les éventuelles obligations légales de conservation de certaines données de facturation doivent être respectées. La suppression de l’application seule n’efface pas une copie synchronisée.</p>
       </Panel>
       <Panel title="Cookies et stockage local">
