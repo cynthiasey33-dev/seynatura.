@@ -169,6 +169,16 @@ function subscribe(l: () => void) {
   };
 }
 
+export function clearLocalData(): void {
+  try {
+    window.localStorage.removeItem(KEY);
+    window.localStorage.removeItem(BACKUP_KEY);
+  } catch { /* Continue clearing the in-memory copy even if storage is unavailable. */ }
+  cache = emptyData();
+  listeners.forEach((listener) => listener());
+  window.dispatchEvent(new CustomEvent("seynatura:data-change"));
+}
+
 export function getAppData(): AppData { return load(); }
 
 export function useAppData(): AppData {
