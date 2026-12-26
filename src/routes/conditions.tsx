@@ -26,7 +26,7 @@ function Terms() {
       </Panel>
       <Panel title="Rétractation et réclamations">
         <p className="text-sm">Les règles applicables aux contrats conclus à distance et à la fourniture de contenu ou service numérique doivent être déterminées selon le parcours de commande réellement proposé. Les informations précontractuelles, le formulaire de rétractation lorsqu’il est requis et les modalités de consentement à l’exécution immédiate doivent être affichés avant validation de la commande.</p>
-        <p className="mt-2 text-sm">Vendeur : [IDENTITÉ ET ADRESSE À COMPLÉTER]. Réclamations : [E-MAIL À COMPLÉTER]. Médiateur de la consommation compétent : [À DÉSIGNER ET À COMPLÉTER SI APPLICABLE].</p>
+        <p className="mt-2 text-sm">Vendeur : [IDENTITÉ ET ADRESSE À COMPLÉTER]. Réclamations : formulaire « Nous contacter » accessible en bas de chaque page. Médiateur de la consommation compétent : [À DÉSIGNER ET À COMPLÉTER SI APPLICABLE].</p>
       </Panel>
       <Panel title="Disponibilité et responsabilité">
         <p className="text-sm">L’éditeur met en œuvre des moyens raisonnables pour maintenir le service, sans garantir une disponibilité ininterrompue. L’utilisateur reste responsable de vérifier les besoins de ses plantes et de prendre les précautions nécessaires, notamment en présence d’enfants ou d’animaux.</p>
