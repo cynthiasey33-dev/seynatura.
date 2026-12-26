@@ -12,7 +12,7 @@ function LegalNotice() {
     <div className="space-y-5">
       <PageHeader title="Informations légales" subtitle="Éditeur, hébergement et contact" />
       <div role="alert" className="rounded-xl border border-wood/50 bg-accent/40 p-4 text-sm">
-        <strong>Document à compléter avant ouverture commerciale.</strong> Les champs entre crochets doivent être remplacés par les informations exactes de l’éditeur et de l’hébergeur.
+        <strong>Document à compléter avant ouverture commerciale.</strong> Les champs entre crochets doivent être remplacés par les informations exactes de l’éditeur et de l’hébergeur avant toute commercialisation.
       </div>
       <Panel title="Éditeur du service">
         <dl className="space-y-2 text-sm">
