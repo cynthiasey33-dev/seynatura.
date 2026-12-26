@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
-import type { ReactNode } from "react";
-import { BookOpen, CalendarDays, Home, Leaf, NotebookPen, Sprout, Stethoscope, UserRound } from "lucide-react";
+import type { FormEvent, ReactNode } from "react";
+import { useState } from "react";
+import { BookOpen, CalendarDays, Home, Leaf, NotebookPen, Sprout, Stethoscope, UserRound, X, Mail } from "lucide-react";
 
 const NAV = [
   { to: "/", label: "Accueil", icon: Home },
@@ -12,7 +13,44 @@ const NAV = [
   { to: "/profil", label: "Profil", icon: UserRound },
 ] as const;
 
+function ContactDialog({ onClose }: { onClose: () => void }) {
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [message, setMessage] = useState("");
+  const [error, setError] = useState("");
+  function submit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (!name.trim() || !email.trim() || !message.trim()) {
+      setError("Merci de remplir les trois champs.");
+      return;
+    }
+    const subject = encodeURIComponent("Message depuis Seynatura");
+    const body = encodeURIComponent(`Nom : ${name.trim()}\nE-mail : ${email.trim()}\n\nMessage :\n${message.trim()}`);
+    window.location.href = `mailto:juriste.ds.cs@gmail.com?subject=${subject}&body=${body}`;
+    onClose();
+  }
+  return (
+    <div className="fixed inset-0 z-[70] flex items-center justify-center bg-black/55 p-4" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) onClose(); }}>
+      <section role="dialog" aria-modal="true" aria-labelledby="contact-title" className="w-full max-w-lg rounded-2xl border border-border bg-background p-5 shadow-2xl">
+        <div className="mb-4 flex items-center justify-between gap-3">
+          <div><h2 id="contact-title" className="font-serif text-2xl font-semibold text-foreground">Nous contacter</h2><p className="mt-1 text-sm text-muted-foreground">Une question ? Écrivez-nous.</p></div>
+          <button type="button" onClick={onClose} aria-label="Fermer" className="rounded-full p-2 text-muted-foreground hover:bg-muted"><X className="size-5" /></button>
+        </div>
+        <form onSubmit={submit} className="space-y-4">
+          <div><label htmlFor="contact-name" className="mb-1 block text-sm font-medium">Votre nom</label><input id="contact-name" required maxLength={100} value={name} onChange={(e) => setName(e.target.value)} className="w-full rounded-lg border border-input bg-background px-3 py-2 text-sm" /></div>
+          <div><label htmlFor="contact-email" className="mb-1 block text-sm font-medium">Votre e-mail</label><input id="contact-email" type="email" required maxLength={254} value={email} onChange={(e) => setEmail(e.target.value)} className="w-full rounded-lg border border-input bg-background px-3 py-2 text-sm" /></div>
+          <div><label htmlFor="contact-message" className="mb-1 block text-sm font-medium">Votre message</label><textarea id="contact-message" required maxLength={5000} rows={5} value={message} onChange={(e) => setMessage(e.target.value)} className="w-full resize-y rounded-lg border border-input bg-background px-3 py-2 text-sm" /></div>
+          {error && <p role="alert" className="text-sm text-destructive">{error}</p>}
+          <p className="text-xs text-muted-foreground">Votre application de messagerie s’ouvrira avec le message préparé. Il vous restera à appuyer sur « Envoyer ».</p>
+          <div className="flex justify-end gap-2"><button type="button" onClick={onClose} className="rounded-lg border border-border px-4 py-2 text-sm">Annuler</button><button type="submit" className="inline-flex items-center gap-2 rounded-lg bg-forest px-4 py-2 text-sm font-medium text-white"><Mail className="size-4" /> Préparer l’envoi</button></div>
+        </form>
+      </section>
+    </div>
+  );
+}
+
 export function AppShell({ children }: { children: ReactNode }) {
+  const [contactOpen, setContactOpen] = useState(false);
   return (
     <div className="min-h-screen lg:grid lg:grid-cols-[16rem_minmax(0,1fr)]">
       <aside className="sticky top-0 hidden h-screen flex-col bg-forest p-6 text-sidebar-foreground lg:flex">
@@ -51,9 +89,10 @@ export function AppShell({ children }: { children: ReactNode }) {
             <Link to="/confidentialite" className="underline underline-offset-4 hover:text-foreground">Confidentialité</Link>
             <Link to="/conditions" className="underline underline-offset-4 hover:text-foreground">Conditions d’utilisation et de vente</Link>
           </nav>
-          <p className="mt-3">Seynatura · Cultiver le vivant.</p>
+          <div className="mt-3 flex flex-wrap items-center justify-between gap-3"><p>Seynatura · Cultiver le vivant.</p><button type="button" onClick={() => setContactOpen(true)} className="inline-flex items-center gap-1.5 underline underline-offset-4 hover:text-foreground"><Mail className="size-3.5" /> Nous contacter</button></div>
         </footer>
       </main>
+      {contactOpen && <ContactDialog onClose={() => setContactOpen(false)} />}
 
       <nav
         aria-label="Navigation principale"
