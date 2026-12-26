@@ -12,7 +12,7 @@ function Privacy() {
     <div className="space-y-5">
       <PageHeader title="Confidentialité" subtitle="Données personnelles et fonctionnement du service" />
       <div role="alert" className="rounded-xl border border-wood/50 bg-accent/40 p-4 text-sm">
-        <strong>Politique à finaliser avant commercialisation.</strong> L’identité et les coordonnées du responsable de traitement, la durée de conservation et la région d’hébergement doivent être confirmées et complétées.
+        <strong>Politique à finaliser avant commercialisation.</strong> Les coordonnées complètes du responsable de traitement, les durées de conservation et les garanties applicables aux transferts internationaux doivent être confirmées avant commercialisation.
       </div>
       <Panel title="Responsable du traitement">
         <p className="text-sm">Chloé Seynat. Pour toute demande relative aux données personnelles, utilisez le formulaire « Nous contacter » accessible en bas de chaque page.</p>
@@ -27,7 +27,7 @@ function Privacy() {
       </Panel>
       <Panel title="Stockage et synchronisation">
         <p className="text-sm">Le carnet est conservé dans le stockage local du navigateur sur l’appareil utilisé. Si vous vous connectez, une copie de synchronisation de votre carnet est enregistrée dans Supabase afin de retrouver vos données sur vos appareils. La synchronisation est déclenchée après vos modifications et peut également être lancée depuis votre profil.</p>
-        <p className="mt-2 text-sm">Les paiements et abonnements Premium sont gérés par Stripe selon ses propres conditions et sa politique de confidentialité. Les services tiers effectivement utilisés et leurs lieux d’hébergement doivent être vérifiés avant publication.</p>
+        <p className="mt-2 text-sm">Les paiements et abonnements Premium sont gérés par Stripe selon ses propres conditions et sa politique de confidentialité. Le projet de base de données Supabase est hébergé dans la région eu-west-1 (Union européenne). Le déploiement applicatif Vercel utilise actuellement la région iad1 (États-Unis) pour son exécution serveur. Les transferts éventuels hors de l’Espace économique européen et les garanties contractuelles applicables doivent être documentés avant commercialisation.</p>
       </Panel>
       <Panel title="Finalités et bases légales">
         <ul className="list-disc space-y-2 pl-5 text-sm">
