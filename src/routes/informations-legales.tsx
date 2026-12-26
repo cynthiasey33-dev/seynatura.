@@ -16,12 +16,12 @@ function LegalNotice() {
       </div>
       <Panel title="Éditeur du service">
         <dl className="space-y-2 text-sm">
-          <div><dt className="font-semibold">Nom / raison sociale</dt><dd>[À COMPLÉTER]</dd></div>
+          <div><dt className="font-semibold">Nom de l’éditrice</dt><dd>Chloé Seynat</dd></div>
           <div><dt className="font-semibold">Forme juridique</dt><dd>[À COMPLÉTER]</dd></div>
           <div><dt className="font-semibold">Adresse du siège</dt><dd>[À COMPLÉTER]</dd></div>
           <div><dt className="font-semibold">SIREN / RCS</dt><dd>[À COMPLÉTER OU « NON APPLICABLE »]</dd></div>
-          <div><dt className="font-semibold">Directeur ou directrice de publication</dt><dd>[À COMPLÉTER]</dd></div>
-          <div><dt className="font-semibold">Contact</dt><dd>[ADRESSE E-MAIL DE CONTACT À COMPLÉTER]</dd></div>
+          <div><dt className="font-semibold">Directrice de publication</dt><dd>Chloé Seynat</dd></div>
+          <div><dt className="font-semibold">Contact</dt><dd>Formulaire « Nous contacter » accessible depuis le bas de chaque page.</dd></div>
         </dl>
       </Panel>
       <Panel title="Hébergement">
