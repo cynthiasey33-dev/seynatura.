@@ -1,9 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
+import { toast } from "sonner";
+import { Check, RotateCcw } from "lucide-react";
 import { ChevronLeft, ChevronRight, Droplets, Moon, Sun } from "lucide-react";
 import { PageHeader, Panel } from "@/components/common";
 import { SEASON_LABEL, currentSeason, fmtDate, fmtDateTime, moonPhase, nextSainteCatherine, yearMarkers } from "@/lib/astro";
-import { useAppData, useHydrated, todayStr } from "@/lib/storage";
+import { actions, safeWrite, useAppData, useHydrated, todayStr } from "@/lib/storage";
 
 export const Route = createFileRoute("/calendrier")({
   head: () => ({ meta: [{ title: "Calendrier — Seynatura" }, { name: "description", content: "Calendrier mensuel du jardin, rappels, saisons, équinoxes, solstices et phases lunaires." }] }),
@@ -124,10 +126,17 @@ function CalendarPage() {
           <div className="space-y-3">
             {tasksOn.map((task) => {
               const linkedPlant = data.plants.find((plant) => plant.id === task.plantId);
-              return <div key={task.id} className="flex items-start gap-2 text-sm"><span className="mt-0.5 size-2 rounded-full bg-primary" /><div><strong>{task.title}</strong>{linkedPlant && <p className="text-xs text-muted-foreground">Pour {linkedPlant.name}</p>}</div></div>;
+              return <div key={task.id} className="flex items-center gap-2 text-sm">
+                <span className="mt-0.5 size-2 shrink-0 rounded-full bg-primary" />
+                <div className="min-w-0 flex-1"><strong>{task.title}</strong>{linkedPlant && <p className="text-xs text-muted-foreground">Pour {linkedPlant.name}</p>}</div>
+                <button type="button" className="inline-flex shrink-0 items-center gap-1 rounded-lg border px-2 py-1.5 text-xs font-medium hover:bg-muted" aria-label={`Marquer ${task.title} comme terminée`} onClick={() => { if (safeWrite(() => actions.toggleTask(task.id), (message) => toast.error(message))) toast.success("Tâche terminée"); }}><Check className="size-4" /> Terminer</button>
+              </div>;
             })}
             {wateringOn.map((plant) => <div key={plant.id} className="flex items-start gap-2 text-sm"><Droplets className="mt-0.5 size-4 text-primary" /><div><strong>Vérifier l'arrosage : {plant.name}</strong><p className="text-xs text-muted-foreground">Vérifiez l'humidité du terreau avant d'arroser, surtout en pot.</p></div></div>)}
-            {completedOn.map((task) => <div key={task.id} className="text-sm text-muted-foreground line-through">Terminé : {task.title}</div>)}
+            {completedOn.map((task) => <div key={task.id} className="flex items-center gap-2 text-sm text-muted-foreground">
+              <span className="min-w-0 flex-1 line-through">Terminé : {task.title}</span>
+              <button type="button" className="inline-flex shrink-0 items-center gap-1 rounded-lg border px-2 py-1.5 text-xs font-medium hover:bg-muted" aria-label={`Rétablir ${task.title}`} onClick={() => { if (safeWrite(() => actions.toggleTask(task.id), (message) => toast.error(message))) toast.success("Tâche réactivée"); }}><RotateCcw className="size-4" /> Rétablir</button>
+            </div>)}
           </div>
         )}
         {data.settings.showLunar && <p className="mt-4 flex items-center gap-2 border-t pt-3 text-sm text-muted-foreground"><Moon className="size-4" /> {moon.name} · {Math.round(moon.illumination * 100)} % éclairée · lune {moon.waxing ? "croissante" : "décroissante"} <span className="text-xs">(tradition)</span></p>}
