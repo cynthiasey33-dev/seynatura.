@@ -161,6 +161,16 @@ function ProfilePage() {
   return (
     <>
       <PageHeader title="Profil" subtitle="Préférences et données" />
+      <Panel title="Installer Seynatura sur votre iPhone ou iPad">
+        <p className="text-sm text-muted-foreground">Ajoutez Seynatura à votre écran d’accueil pour l’ouvrir comme une application, sans passer par l’App Store.</p>
+        <ol className="mt-3 list-decimal space-y-2 pl-5 text-sm">
+          <li>Ouvrez <strong>seynatura.vercel.app</strong> dans Safari (pas dans un navigateur intégré à une autre application).</li>
+          <li>Appuyez sur le bouton <strong>Partager</strong> — le carré avec la flèche vers le haut.</li>
+          <li>Faites défiler puis choisissez <strong>Sur l’écran d’accueil</strong>.</li>
+          <li>Activez <strong>Ouvrir comme app web</strong> si l’option apparaît, puis appuyez sur <strong>Ajouter</strong>.</li>
+        </ol>
+        <p className="mt-3 text-xs text-muted-foreground">L’icône Seynatura apparaîtra sur votre écran d’accueil. L’installation est gratuite.</p>
+      </Panel>
       <Panel title="Compte et synchronisation">
         {account ? (
           <div className="space-y-3">
