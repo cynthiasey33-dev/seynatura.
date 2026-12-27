@@ -315,3 +315,14 @@ export async function deleteAccount(): Promise<void> {
   writeSession(null);
   clearLocalData();
 }
+
+export async function sendContactMessage(input: { name: string; email: string; message: string; website?: string }): Promise<void> {
+  const { url, key } = config();
+  const response = await fetch(`${url}/functions/v1/contact-message`, {
+    method: "POST",
+    headers: { apikey: key, "Content-Type": "application/json" },
+    body: JSON.stringify(input),
+  });
+  const result = await response.json().catch(() => ({}));
+  if (!response.ok) throw new Error(result.error || "Impossible d’envoyer le message.");
+}
