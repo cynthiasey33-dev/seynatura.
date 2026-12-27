@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { sendContactMessage } from "@/lib/cloud";
 import type { FormEvent, ReactNode } from "react";
 import { useState } from "react";
-import { BookOpen, CalendarDays, Home, Leaf, NotebookPen, Sprout, Stethoscope, UserRound, X, Mail } from "lucide-react";
+import { BookOpen, CalendarDays, Home, Leaf, NotebookPen, Sprout, Stethoscope, UserRound, X, Mail, Newspaper } from "lucide-react";
 
 const NAV = [
   { to: "/", label: "Accueil", icon: Home },
@@ -10,6 +10,7 @@ const NAV = [
   { to: "/bibliotheque", label: "Bibliothèque botanique", short: "Biblio.", icon: BookOpen },
   { to: "/calendrier", label: "Calendrier", icon: CalendarDays },
   { to: "/journal", label: "Journal", icon: NotebookPen },
+  { to: "/conseils", label: "Conseils", short: "Conseils", icon: Newspaper },
   { to: "/diagnostic", label: "Diagnostic", icon: Stethoscope },
   { to: "/profil", label: "Profil", icon: UserRound },
 ] as const;
@@ -112,7 +113,7 @@ export function AppShell({ children }: { children: ReactNode }) {
 
       <nav
         aria-label="Navigation principale"
-        className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-7 border-t border-sidebar-border bg-sidebar pb-[env(safe-area-inset-bottom)] lg:hidden"
+        className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-8 border-t border-sidebar-border bg-sidebar pb-[env(safe-area-inset-bottom)] lg:hidden"
       >
         {NAV.map(({ to, label, icon: Icon, ...rest }) => (
           <Link
