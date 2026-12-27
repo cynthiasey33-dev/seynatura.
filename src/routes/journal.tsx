@@ -50,6 +50,7 @@ function JournalPage() {
                 <Button size="icon" variant="ghost" aria-label={`Modifier ${e.title}`} onClick={() => { setEditing(e); setOpen(true); }}><Pencil /></Button>
                 <ConfirmDelete title="Supprimer cette observation ?" description="Cette action est définitive." onConfirm={() => { if (safeWrite(() => actions.deleteJournal(e.id), (m) => toast.error(m))) toast.success("Observation supprimée"); }}
                   trigger={<Button size="icon" variant="ghost" aria-label={`Supprimer ${e.title}`}><Trash2 /></Button>} />
+                </div>
               </div>
               {e.notes && <p className="mt-1 whitespace-pre-line text-sm">{e.notes}</p>}
             </div>
