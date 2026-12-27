@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { toast } from "sonner";
-import { Plus, Trash2 } from "lucide-react";
+import { Plus, Pencil, Trash2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
@@ -9,6 +9,7 @@ import { Empty, Field, PageHeader, fieldClass, fmtDay } from "@/components/commo
 import { PhotoInput } from "@/components/PhotoInput";
 import { ConfirmDelete } from "@/components/ConfirmDelete";
 import { actions, safeWrite, todayStr, useAppData, useHydrated } from "@/lib/storage";
+import type { JournalEntry } from "@/lib/types";
 
 export const Route = createFileRoute("/journal")({
   head: () => ({ meta: [{ title: "Journal — Seynatura" }, { name: "description", content: "Vos observations de jardin, datées et illustrées." }] }),
@@ -19,6 +20,7 @@ function JournalPage() {
   const hydrated = useHydrated();
   const data = useAppData();
   const [open, setOpen] = useState(false);
+  const [editing, setEditing] = useState<JournalEntry | null>(null);
   const [filter, setFilter] = useState("toutes");
   const entries = [...data.journal]
     .filter((e) => filter === "toutes" || e.plantId === filter)
@@ -26,7 +28,7 @@ function JournalPage() {
   const plantName = (id: string | null) => data.plants.find((p) => p.id === id)?.name;
   return (
     <>
-      <PageHeader title="Journal" subtitle="Observations et interventions" action={<Button onClick={() => setOpen(true)}><Plus /> Observation</Button>} />
+      <PageHeader title="Journal" subtitle="Observations et interventions" action={<Button onClick={() => { setEditing(null); setOpen(true); }}><Plus /> Observation</Button>} />
       {data.plants.length > 0 && (
         <select aria-label="Filtrer par plante" className={`${fieldClass} mb-4 max-w-xs`} value={filter} onChange={(e) => setFilter(e.target.value)}>
           <option value="toutes">Toutes les plantes</option>
@@ -44,7 +46,9 @@ function JournalPage() {
                   <p className="text-xs text-muted-foreground">{fmtDay(e.date)}{plantName(e.plantId) ? ` · ${plantName(e.plantId)}` : ""}</p>
                   <h2 className="truncate text-2xl font-semibold text-primary">{e.title}</h2>
                 </div>
-                <ConfirmDelete title="Supprimer cette observation ?" description="Cette action est définitive." onConfirm={() => { actions.deleteJournal(e.id); toast.success("Observation supprimée"); }}
+                <div className="flex items-center gap-1">
+                <Button size="icon" variant="ghost" aria-label={`Modifier ${e.title}`} onClick={() => { setEditing(e); setOpen(true); }}><Pencil /></Button>
+                <ConfirmDelete title="Supprimer cette observation ?" description="Cette action est définitive." onConfirm={() => { if (safeWrite(() => actions.deleteJournal(e.id), (m) => toast.error(m))) toast.success("Observation supprimée"); }}
                   trigger={<Button size="icon" variant="ghost" aria-label={`Supprimer ${e.title}`}><Trash2 /></Button>} />
               </div>
               {e.notes && <p className="mt-1 whitespace-pre-line text-sm">{e.notes}</p>}
@@ -52,27 +56,29 @@ function JournalPage() {
           </li>
         ))}
       </ol>
-      {open && <EntryForm onClose={() => setOpen(false)} />}
+      {open && <EntryForm entry={editing} onClose={() => { setOpen(false); setEditing(null); }} />}
     </>
   );
 }
 
-function EntryForm({ onClose }: { onClose: () => void }) {
+function EntryForm({ onClose, entry }: { onClose: () => void; entry: JournalEntry | null }) {
   const { plants } = useAppData();
-  const [date, setDate] = useState(todayStr());
-  const [title, setTitle] = useState("");
-  const [notes, setNotes] = useState("");
-  const [plantId, setPlantId] = useState("");
-  const [photo, setPhoto] = useState<string | null>(null);
+  const [date, setDate] = useState(entry?.date ?? todayStr());
+  const [title, setTitle] = useState(entry?.title ?? "");
+  const [notes, setNotes] = useState(entry?.notes ?? "");
+  const [plantId, setPlantId] = useState(entry?.plantId ?? "");
+  const [photo, setPhoto] = useState<string | null>(entry?.photo ?? null);
   return (
     <Dialog open onOpenChange={(o) => !o && onClose()}>
       <DialogContent className="max-h-[90vh] overflow-y-auto">
-        <DialogHeader><DialogTitle>Nouvelle observation</DialogTitle></DialogHeader>
+        <DialogHeader><DialogTitle>{entry ? "Modifier l’observation" : "Nouvelle observation"}</DialogTitle></DialogHeader>
         <form className="flex flex-col gap-4" onSubmit={(ev) => {
           ev.preventDefault();
           if (!title.trim()) { toast.error("Le titre est obligatoire."); return; }
-          if (safeWrite(() => actions.addJournal({ date, title: title.trim(), notes, plantId: plantId || null, photo }), (m) => toast.error(m))) {
-            toast.success("Observation enregistrée"); onClose();
+          if (safeWrite(() => entry
+            ? actions.updateJournal(entry.id, { date, title: title.trim(), notes, plantId: plantId || null, photo })
+            : actions.addJournal({ date, title: title.trim(), notes, plantId: plantId || null, photo }), (m) => toast.error(m))) {
+            toast.success(entry ? "Observation modifiée" : "Observation enregistrée"); onClose();
           }
         }}>
           <Field label="Titre *"><input className={fieldClass} value={title} onChange={(e) => setTitle(e.target.value)} required /></Field>
