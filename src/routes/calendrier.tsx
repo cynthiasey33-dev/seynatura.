@@ -92,6 +92,8 @@ function CalendarPage() {
               return elapsed >= plant.wateringIntervalDays && (key === today || elapsed % plant.wateringIntervalDays === 0);
             }).length;
             const active = key === selectedDate;
+            const lunarDay = moonPhase(day);
+            const lunarIcon = lunarDay.name === "Nouvelle lune" ? "●" : lunarDay.name === "Pleine lune" ? "○" : lunarDay.waxing ? "◐" : "◑";
             return (
               <button
                 key={key}
@@ -101,7 +103,7 @@ function CalendarPage() {
                 onClick={() => { setSelectedDate(key); if (!inMonth) setMonth(new Date(day.getFullYear(), day.getMonth(), 1)); }}
                 className={`min-h-16 rounded-lg border p-1 text-left transition-colors sm:min-h-20 sm:p-2 ${active ? "border-primary bg-primary/10 ring-1 ring-primary" : "border-transparent hover:border-border hover:bg-muted"} ${inMonth ? "text-foreground" : "text-muted-foreground/50"} ${key === today ? "font-bold" : ""}`}
               >
-                <span className="text-sm">{day.getDate()}</span>
+                <span className="flex items-center justify-between gap-1 text-sm"><span>{day.getDate()}</span><span className="text-[10px] text-muted-foreground" title={`${lunarDay.name} · ${Math.round(lunarDay.illumination * 100)} % éclairée`}>{lunarIcon}</span></span>
                 {(taskCount > 0 || waterCount > 0) && (
                   <span className="mt-1 flex flex-wrap gap-1 text-[10px] leading-tight">
                     {taskCount > 0 && <span className="rounded bg-secondary px-1 py-0.5">• {taskCount} tâche{taskCount > 1 ? "s" : ""}</span>}
@@ -139,7 +141,7 @@ function CalendarPage() {
             </div>)}
           </div>
         )}
-        {data.settings.showLunar && <p className="mt-4 flex items-center gap-2 border-t pt-3 text-sm text-muted-foreground"><Moon className="size-4" /> {moon.name} · {Math.round(moon.illumination * 100)} % éclairée · lune {moon.waxing ? "croissante" : "décroissante"} <span className="text-xs">(tradition)</span></p>}
+        <p className="mt-4 flex items-center gap-2 border-t pt-3 text-sm text-muted-foreground"><Moon className="size-4" /> {moon.name} · {Math.round(moon.illumination * 100)} % éclairée · lune {moon.waxing ? "croissante" : "décroissante"} <span className="text-xs">(tradition)</span></p>
       </Panel>
 
       <div className="grid gap-4 md:grid-cols-2">
@@ -163,13 +165,11 @@ function CalendarPage() {
           </ul>
           <p className="mt-3 text-xs text-muted-foreground">Calcul astronomique (Meeus), précision de quelques minutes, heure locale.</p>
         </Panel>
-        {data.settings.showLunar && (
-          <Panel title="La Lune (tradition)" className="md:col-span-2">
+        <Panel title="Calendrier lunaire" className="md:col-span-2">
             <p className="text-sm">Phase du jour sélectionné : {moon.name} · {Math.round(moon.illumination * 100)} % éclairée.</p>
             <p className="mt-2 text-sm text-muted-foreground">{moonAdvice}</p>
             <p className="mt-2 text-xs text-muted-foreground">Phase approximative (± 1 jour). Le jardinage selon la Lune relève de la tradition ; ses effets ne sont pas démontrés scientifiquement.</p>
-          </Panel>
-        )}
+        </Panel>
       </div>
     </>
   );
