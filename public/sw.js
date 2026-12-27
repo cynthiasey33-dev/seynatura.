@@ -1,4 +1,4 @@
-const CACHE = "seynatura-shell-v2";
+const CACHE = "seynatura-shell-v3";
 const APP_SHELL = [
   "/",
   "/plantes",
