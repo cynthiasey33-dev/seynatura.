@@ -53,6 +53,13 @@ function CalendarPage() {
   const cur = currentSeason(now, data.settings.hemisphere);
   const markers = [...yearMarkers(now.getFullYear(), data.settings.hemisphere), ...yearMarkers(now.getFullYear() + 1, data.settings.hemisphere)].filter((marker) => marker.date >= now).slice(0, 4);
   const moon = moonPhase(selected);
+  const moonAdvice = moon.name === "Nouvelle lune"
+    ? "Tradition : période de repos ; préparez le sol et planifiez les semis."
+    : moon.name === "Pleine lune"
+      ? "Tradition : observez le jardin et privilégiez la récolte des plantes à maturité."
+      : moon.waxing
+        ? "Tradition : période dite favorable aux semis et aux cultures qui développent leurs parties aériennes."
+        : "Tradition : période dite favorable aux plantations de racines, à la taille et à l’entretien.";
   const stc = nextSainteCatherine(now);
 
   const monthLabel = month.toLocaleDateString("fr-FR", { month: "long", year: "numeric" });
@@ -64,7 +71,10 @@ function CalendarPage() {
       <Panel title="Mon calendrier du jardin">
         <div className="mb-4 flex items-center justify-between gap-3">
           <button type="button" className="rounded-lg border p-2 hover:bg-muted" aria-label="Mois précédent" onClick={() => { const nextMonth = new Date(y, m - 1, 1); setMonth(nextMonth); setSelectedDate(dateKey(nextMonth)); }}><ChevronLeft className="size-5" /></button>
-          <h2 className="text-xl font-semibold capitalize text-primary">{monthLabel}</h2>
+          <div className="flex flex-col items-center gap-1">
+            <h2 className="text-xl font-semibold capitalize text-primary">{monthLabel}</h2>
+            <button type="button" className="text-xs font-medium text-primary underline-offset-4 hover:underline" onClick={() => { const current = new Date(); setMonth(new Date(current.getFullYear(), current.getMonth(), 1)); setSelectedDate(todayStr()); }}>Revenir à aujourd’hui</button>
+          </div>
           <button type="button" className="rounded-lg border p-2 hover:bg-muted" aria-label="Mois suivant" onClick={() => { const nextMonth = new Date(y, m + 1, 1); setMonth(nextMonth); setSelectedDate(dateKey(nextMonth)); }}><ChevronRight className="size-5" /></button>
         </div>
         <div className="grid grid-cols-7 gap-1">
@@ -147,6 +157,7 @@ function CalendarPage() {
         {data.settings.showLunar && (
           <Panel title="La Lune (tradition)" className="md:col-span-2">
             <p className="text-sm">Phase du jour sélectionné : {moon.name} · {Math.round(moon.illumination * 100)} % éclairée.</p>
+            <p className="mt-2 text-sm text-muted-foreground">{moonAdvice}</p>
             <p className="mt-2 text-xs text-muted-foreground">Phase approximative (± 1 jour). Le jardinage selon la Lune relève de la tradition ; ses effets ne sont pas démontrés scientifiquement.</p>
           </Panel>
         )}
