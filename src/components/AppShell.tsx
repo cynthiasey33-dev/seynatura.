@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import { sendContactMessage } from "@/lib/cloud";
 import type { FormEvent, ReactNode } from "react";
 import { useState } from "react";
 import { BookOpen, CalendarDays, Home, Leaf, NotebookPen, Sprout, Stethoscope, UserRound, X, Mail } from "lucide-react";
@@ -17,17 +18,30 @@ function ContactDialog({ onClose }: { onClose: () => void }) {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
+  const [website, setWebsite] = useState("");
   const [error, setError] = useState("");
-  function submit(event: FormEvent<HTMLFormElement>) {
+  const [success, setSuccess] = useState(false);
+  const [sending, setSending] = useState(false);
+  async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (!name.trim() || !email.trim() || !message.trim()) {
       setError("Merci de remplir les trois champs.");
       return;
     }
-    const subject = encodeURIComponent("Message depuis Seynatura");
-    const body = encodeURIComponent(`Nom : ${name.trim()}\nE-mail : ${email.trim()}\n\nMessage :\n${message.trim()}`);
-    window.location.href = `mailto:juriste.ds.cs@gmail.com?subject=${subject}&body=${body}`;
-    onClose();
+    setError("");
+    setSending(true);
+    try {
+      await sendContactMessage({ name: name.trim(), email: email.trim(), message: message.trim(), website });
+      setSuccess(true);
+      setName("");
+      setEmail("");
+      setMessage("");
+      setWebsite("");
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Le message n’a pas pu être envoyé.");
+    } finally {
+      setSending(false);
+    }
   }
   return (
     <div className="fixed inset-0 z-[70] flex items-center justify-center bg-black/55 p-4" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) onClose(); }}>
@@ -37,12 +51,14 @@ function ContactDialog({ onClose }: { onClose: () => void }) {
           <button type="button" onClick={onClose} aria-label="Fermer" className="rounded-full p-2 text-muted-foreground hover:bg-muted"><X className="size-5" /></button>
         </div>
         <form onSubmit={submit} className="space-y-4">
+          <input type="text" name="website" value={website} onChange={(e) => setWebsite(e.target.value)} tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
           <div><label htmlFor="contact-name" className="mb-1 block text-sm font-medium">Votre nom</label><input id="contact-name" required maxLength={100} value={name} onChange={(e) => setName(e.target.value)} className="w-full rounded-lg border border-input bg-background px-3 py-2 text-sm" /></div>
           <div><label htmlFor="contact-email" className="mb-1 block text-sm font-medium">Votre e-mail</label><input id="contact-email" type="email" required maxLength={254} value={email} onChange={(e) => setEmail(e.target.value)} className="w-full rounded-lg border border-input bg-background px-3 py-2 text-sm" /></div>
           <div><label htmlFor="contact-message" className="mb-1 block text-sm font-medium">Votre message</label><textarea id="contact-message" required maxLength={5000} rows={5} value={message} onChange={(e) => setMessage(e.target.value)} className="w-full resize-y rounded-lg border border-input bg-background px-3 py-2 text-sm" /></div>
           {error && <p role="alert" className="text-sm text-destructive">{error}</p>}
-          <p className="text-xs text-muted-foreground">Votre application de messagerie s’ouvrira avec le message préparé. Il vous restera à appuyer sur « Envoyer ».</p>
-          <div className="flex justify-end gap-2"><button type="button" onClick={onClose} className="rounded-lg border border-border px-4 py-2 text-sm">Annuler</button><button type="submit" className="inline-flex items-center gap-2 rounded-lg bg-forest px-4 py-2 text-sm font-medium text-white"><Mail className="size-4" /> Préparer l’envoi</button></div>
+          {success && <p role="status" className="text-sm font-medium text-emerald-700">Votre message a bien été envoyé. Merci !</p>}
+          <p className="text-xs text-muted-foreground">Votre message sera envoyé directement à l’équipe Seynatura.</p>
+          <div className="flex justify-end gap-2"><button type="button" onClick={onClose} className="rounded-lg border border-border px-4 py-2 text-sm">Fermer</button><button type="submit" disabled={sending} className="inline-flex items-center gap-2 rounded-lg bg-forest px-4 py-2 text-sm font-medium text-white disabled:opacity-60"><Mail className="size-4" /> {sending ? "Envoi…" : "Envoyer le message"}</button></div>
         </form>
       </section>
     </div>
