@@ -1,12 +1,6 @@
-const CACHE = "seynatura-shell-v3";
+const CACHE = "seynatura-shell-v4";
 const APP_SHELL = [
   "/",
-  "/plantes",
-  "/bibliotheque",
-  "/calendrier",
-  "/journal",
-  "/diagnostic",
-  "/profil",
   "/informations-legales",
   "/confidentialite",
   "/conditions",
@@ -17,10 +11,12 @@ const APP_SHELL = [
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
-    caches
-      .open(CACHE)
-      .then((cache) => cache.addAll(APP_SHELL))
-      .then(() => self.skipWaiting()),
+    (async () => {
+      const cache = await caches.open(CACHE);
+      // A single unavailable route must not prevent the whole PWA from installing.
+      await Promise.allSettled(APP_SHELL.map((url) => cache.add(url)));
+      await self.skipWaiting();
+    })(),
   );
 });
 
@@ -46,15 +42,10 @@ self.addEventListener("fetch", (event) => {
 
   if (request.mode === "navigate") {
     event.respondWith(
-      fetch(request)
-        .then((response) => {
-          if (response.ok) {
-            const copy = response.clone();
-            void caches.open(CACHE).then((cache) => cache.put(request, copy));
-          }
-          return response;
-        })
-        .catch(async () => (await caches.match(request)) || (await caches.match("/"))),
+      fetch(request).catch(async () => {
+        // Never persist account-specific or garden data in the shared offline cache.
+        return (await caches.match(request)) || (await caches.match("/"));
+      }),
     );
     return;
   }
