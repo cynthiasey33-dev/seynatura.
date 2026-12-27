@@ -27,7 +27,7 @@ Le catalogue contient 200 entrées :
 - 40 plantes aromatiques
 - 40 rosiers
 
-Les 20 dernières fiches de rosiers restent signalées « À vérifier ». Certaines informations de toxicité ne sont pas encore documentées : l'interface affiche alors une précaution explicite et ne présente pas la plante comme sans danger.
+Les 200 fiches sont publiées dans le catalogue. Sept fiches conservent une mention « (à approfondir) » sur la toxicité lorsque les sources disponibles ne permettent pas de conclure avec certitude ; elles ne sont donc pas présentées comme garanties sans danger.
 
 Les fiches détaillées sont servies par la fonction Supabase authentifiée `premium-library`, après vérification d'un abonnement actif.
 
