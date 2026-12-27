@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as BibliothequeRouteImport } from './routes/bibliotheque'
 import { Route as CalendrierRouteImport } from './routes/calendrier'
+import { Route as ConseilsRouteImport } from './routes/conseils'
 import { Route as DiagnosticRouteImport } from './routes/diagnostic'
 import { Route as JournalRouteImport } from './routes/journal'
 import { Route as PlantesRouteImport } from './routes/plantes'
@@ -25,6 +26,11 @@ const IndexRoute = IndexRouteImport.update({
 const BibliothequeRoute = BibliothequeRouteImport.update({
   id: '/bibliotheque',
   path: '/bibliotheque',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ConseilsRoute = ConseilsRouteImport.update({
+  id: '/conseils',
+  path: '/conseils',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CalendrierRoute = CalendrierRouteImport.update({
@@ -57,6 +63,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/bibliotheque': typeof BibliothequeRoute
   '/calendrier': typeof CalendrierRoute
+  '/conseils': typeof ConseilsRoute
   '/diagnostic': typeof DiagnosticRoute
   '/journal': typeof JournalRoute
   '/plantes': typeof PlantesRoute
@@ -66,6 +73,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/bibliotheque': typeof BibliothequeRoute
   '/calendrier': typeof CalendrierRoute
+  '/conseils': typeof ConseilsRoute
   '/diagnostic': typeof DiagnosticRoute
   '/journal': typeof JournalRoute
   '/plantes': typeof PlantesRoute
@@ -76,6 +84,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/bibliotheque': typeof BibliothequeRoute
   '/calendrier': typeof CalendrierRoute
+  '/conseils': typeof ConseilsRoute
   '/diagnostic': typeof DiagnosticRoute
   '/journal': typeof JournalRoute
   '/plantes': typeof PlantesRoute
@@ -87,6 +96,7 @@ export interface FileRouteTypes {
     | '/'
     | '/bibliotheque'
     | '/calendrier'
+    | '/conseils'
     | '/diagnostic'
     | '/journal'
     | '/plantes'
@@ -96,6 +106,7 @@ export interface FileRouteTypes {
     | '/'
     | '/bibliotheque'
     | '/calendrier'
+    | '/conseils'
     | '/diagnostic'
     | '/journal'
     | '/plantes'
@@ -105,6 +116,7 @@ export interface FileRouteTypes {
     | '/'
     | '/bibliotheque'
     | '/calendrier'
+    | '/conseils'
     | '/diagnostic'
     | '/journal'
     | '/plantes'
@@ -115,6 +127,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   BibliothequeRoute: typeof BibliothequeRoute
   CalendrierRoute: typeof CalendrierRoute
+  ConseilsRoute: typeof ConseilsRoute
   DiagnosticRoute: typeof DiagnosticRoute
   JournalRoute: typeof JournalRoute
   PlantesRoute: typeof PlantesRoute
@@ -135,6 +148,13 @@ declare module '@tanstack/react-router' {
       path: '/bibliotheque'
       fullPath: '/bibliotheque'
       preLoaderRoute: typeof BibliothequeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/conseils': {
+      id: '/conseils'
+      path: '/conseils'
+      fullPath: '/conseils'
+      preLoaderRoute: typeof ConseilsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/calendrier': {
@@ -179,6 +199,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   BibliothequeRoute: BibliothequeRoute,
   CalendrierRoute: CalendrierRoute,
+  ConseilsRoute: ConseilsRoute,
   DiagnosticRoute: DiagnosticRoute,
   JournalRoute: JournalRoute,
   PlantesRoute: PlantesRoute,
